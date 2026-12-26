@@ -415,11 +415,11 @@ Rules based on [a blog post by not-the-famous Chris Perkins](https://scruffygrog
 These are slightly adjusted rules for Hit Dice. Hit points represent both a character's lifeblood and their general vitality — and healing doesn't always mean closing wounds. Losing hit points can reflect fatigue just as much as injury, and regaining them can represent rest and rejuvenation as much as recovery.
 
 > #### Hit Dice Summary:
-> - Spending HD is **1HD+CON (exploding)**
+> - Spending HD is **1HD (exploding) + CON**
 > - After a **long rest** characters do **not** get a **full heal**
 > - After a **long rest** characters **regain all HD**
 > - During a rest, spend **HD to regain HP**
-> - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, and **narrate it**
+> - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
 > - Can spend **HD to assist** another creature
 
 ### Long Rest
@@ -446,23 +446,25 @@ To spend a Hit Die, roll the character's appropriate die and add their Constitut
 
 During a short or long rest, a Hit Die can be spent to recover hit points.
 
-#### Push Yourself
+#### Dig Deep
 
-You can use your Reaction to push yourself to your limits — drawing on reserves of energy at the cost of future vitality. Spend a Hit Die as a bonus die added to a d20 roll for an attack roll or ability check.
+You can use your Reaction to dig deep — drawing on reserves of energy at the cost of future vitality. Spend a Hit Die as a bonus die added to a d20 roll for an attack roll or ability check.
 
 **Narration is part of the cost.** The player must describe what their character does to make the difference. Without that, the Hit Die can't be spent this way.
 
 Hit Dice can't be added to saving throws. That proved too powerful.
 
-*__Example:__ Brok the Brutal Barbarian is in the thick of combat against a horde of lizardfolk. He uses Action Surge to push for more attacks, hoping to finish off the lizard king. His final attack roll comes up a 2. Convinced the fight is one hit away from over, Brok the Brutal uses his Reaction to Push Yourself, spending a Hit Die and rolling a 13 (1HD+CON) — bringing the total to 15. A hit. The lizard king falls, and the remaining lizardfolk scatter. Brok can't take attacks of opportunity as they flee since his Reaction is spent — but it was worth every bit of it.*
+**Extra movement.** Instead of adding the roll to a d20, you can Dig Deep to move right away, up to 5 feet for each point of the total. It still costs a Reaction, a Hit Die, and narration.
+
+*__Example:__ Brok the Brutal Barbarian is in the thick of combat against a horde of lizardfolk. He uses Action Surge to push for more attacks, hoping to finish off the lizard king. His final attack roll comes up a 2. Convinced the fight is one hit away from over, Brok the Brutal uses his Reaction to Dig Deep, spending a Hit Die and rolling a 13 (1HD+CON) — bringing the total to 15. A hit. The lizard king falls, and the remaining lizardfolk scatter. Brok can't take attacks of opportunity as they flee since his Reaction is spent — but it was worth every bit of it.*
 
 ### Assisting Your Allies
 
-To encourage collaboration, planning, and reliance on one another, you can spend Hit Dice to assist other creatures. This includes both restoring hit points for an ally during a rest and using Push Yourself to aid another creature during an encounter. In effect, this turns every character's individual Hit Dice pool into a shared party resource to be coordinated together.
+To encourage collaboration, planning, and reliance on one another, you can spend Hit Dice to assist other creatures. This includes both restoring hit points for an ally during a rest and using Dig Deep to aid another creature during an encounter. In effect, this turns every character's individual Hit Dice pool into a shared party resource to be coordinated together.
 
 When spending Hit Dice to restore hit points during a rest, you may only benefit a single creature that your character can touch. This might mean applying pressure to a wound, wrapping injuries, pulling a spearhead from somewhere unpleasant, or simply offering an encouraging word at the right moment.
 
-*__Example:__ Cress the Courageous Cleric has one chance to stop the red wizard before he escapes through a closing gate. She swings her mace and rolls very low. Foryn the Fearless Fighter still has his Reaction available, and he knows his Fighter Hit Die (1d10+3 CON) gives Cress a better shot than her own (1d8+1 CON). He Pushes Himself, spending a Hit Die to give Cress a bonus on her attack roll. His player narrates it: "Foryn throws himself at the wizard, shield first, and drives him right into the path of Cress's mace." It works — the mace connects, and the wizard goes down just short of the gate.*
+*__Example:__ Cress the Courageous Cleric has one chance to stop the red wizard before he escapes through a closing gate. She swings her mace and rolls very low. Foryn the Fearless Fighter still has his Reaction available, and he knows his Fighter Hit Die (1d10+3 CON) gives Cress a better shot than her own (1d8+1 CON). He Digs Deep, spending a Hit Die to give Cress a bonus on her attack roll. His player narrates it: "Foryn throws himself at the wizard, shield first, and drives him right into the path of Cress's mace." It works — the mace connects, and the wizard goes down just short of the gate.*
 
 ---
 
@@ -1112,6 +1114,7 @@ Whenever the DM has to take some time to look something up or figure something o
 # Appendix A: Glossary
 
 ___
+* **Ability abbreviations:** STR, DEX, CON, INT, WIS, and CHA in capitals mean the ability *modifier*, not the score. For example, 1d8 + CON means roll 1d8 and add your Constitution modifier.
 * **Ability Point:** A DM-awarded +1 to one ability score (maximum 20), earned during play. Used in place of the Class Table's Ability Score Improvements by characters who began with Pre-Levels.
 * **ASI:** Ability Score Improvement. The standard 5e class feature that grants +2 to ability scores (or a feat) at certain levels.
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
@@ -1359,11 +1362,11 @@ ___
 
 ___
 > #### Hit Dice Summary:
-> - Spending HD is **1HD+CON (exploding)**
+> - Spending HD is **1HD (exploding) + CON**
 > - After **long rest** characters do **not** get a **full heal**
 > - After **long rest** characters **regain all HD**
 > - During a rest spend **HD to regain HPs**
-> - Use a **Reaction** and **spend HD as a bonus die** to the d20 roll for an attack or ability check, and **narrate it**
+> - Use a **Reaction** and **spend HD as a bonus die** to the d20 roll for an attack or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
 > - Can spend **HD to assist** another creature
 
 ___
