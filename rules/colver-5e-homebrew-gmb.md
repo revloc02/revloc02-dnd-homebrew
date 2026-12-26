@@ -419,7 +419,7 @@ These are slightly adjusted rules for Hit Dice. Hit points represent both a char
 > - After a **long rest** characters do **not** get a **full heal**
 > - After a **long rest** characters **regain all HD**
 > - During a rest, spend **HD to regain HP**
-> - Use a **Reaction** to **spend HD as a bonus die** on an attack, save, or check
+> - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, and **narrate it**
 > - Can spend **HD to assist** another creature
 
 ### Long Rest
@@ -448,7 +448,11 @@ During a short or long rest, a Hit Die can be spent to recover hit points.
 
 #### Push Yourself
 
-You can use your Reaction to push yourself to your limits — drawing on reserves of energy at the cost of future vitality. Spend a Hit Die as a bonus die added to a d20 roll for an attack roll, saving throw, or ability check.
+You can use your Reaction to push yourself to your limits — drawing on reserves of energy at the cost of future vitality. Spend a Hit Die as a bonus die added to a d20 roll for an attack roll or ability check.
+
+**Narration is part of the cost.** The player must describe what their character does to make the difference. Without that, the Hit Die can't be spent this way.
+
+Hit Dice can't be added to saving throws. That proved too powerful.
 
 *__Example:__ Brok the Brutal Barbarian is in the thick of combat against a horde of lizardfolk. He uses Action Surge to push for more attacks, hoping to finish off the lizard king. His final attack roll comes up a 2. Convinced the fight is one hit away from over, Brok the Brutal uses his Reaction to Push Yourself, spending a Hit Die and rolling a 13 (1HD+CON) — bringing the total to 15. A hit. The lizard king falls, and the remaining lizardfolk scatter. Brok can't take attacks of opportunity as they flee since his Reaction is spent — but it was worth every bit of it.*
 
@@ -458,7 +462,7 @@ To encourage collaboration, planning, and reliance on one another, you can spend
 
 When spending Hit Dice to restore hit points during a rest, you may only benefit a single creature that your character can touch. This might mean applying pressure to a wound, wrapping injuries, pulling a spearhead from somewhere unpleasant, or simply offering an encouraging word at the right moment.
 
-*__Example:__ Cress the Courageous Cleric is in trouble. The red wizard just hurled a fireball at her and Foryn the Fearless Fighter, and a bad saving throw could drop her to 0 HP — bad news for the whole party. She rolls very low. Foryn still has his Reaction available, and he knows his Fighter Hit Die (1d10+3 CON) gives Cress a better shot than her own (1d8+1 CON). He Pushes Himself, spending a Hit Die to give Cress a bonus on her Dexterity save. It works — she makes it, taking only half damage. In the narrative, Foryn throws himself and his shield in front of Cress as the fireball hits, protecting her from the worst of the blast. On his turn, Foryn uses his Bonus Action for Second Wind. Everyone's going to make it.*
+*__Example:__ Cress the Courageous Cleric has one chance to stop the red wizard before he escapes through a closing gate. She swings her mace and rolls very low. Foryn the Fearless Fighter still has his Reaction available, and he knows his Fighter Hit Die (1d10+3 CON) gives Cress a better shot than her own (1d8+1 CON). He Pushes Himself, spending a Hit Die to give Cress a bonus on her attack roll. His player narrates it: "Foryn throws himself at the wizard, shield first, and drives him right into the path of Cress's mace." It works — the mace connects, and the wizard goes down just short of the gate.*
 
 ---
 
@@ -1359,7 +1363,7 @@ ___
 > - After **long rest** characters do **not** get a **full heal**
 > - After **long rest** characters **regain all HD**
 > - During a rest spend **HD to regain HPs**
-> - Use a **Reaction** and **spend HD as a bonus die** to the d20 roll for an attack, save, or check
+> - Use a **Reaction** and **spend HD as a bonus die** to the d20 roll for an attack or ability check, and **narrate it**
 > - Can spend **HD to assist** another creature
 
 ___
