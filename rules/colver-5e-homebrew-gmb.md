@@ -454,7 +454,7 @@ You can use your Reaction to dig deep — drawing on reserves of energy at the c
 
 Hit Dice can't be added to saving throws. That proved too powerful.
 
-**Extra movement.** Instead of adding the roll to a d20, you can Dig Deep to move right away, up to 5 feet for each point of the total. It still costs a Reaction, a Hit Die, and narration.
+**Extra movement.** Instead of adding the roll to a d20, you can Dig Deep to move right away, up to 5 feet for each point of the total. This only moves you, never an ally. It still costs a Reaction, a Hit Die, and narration.
 
 *__Example:__ Brok the Brutal Barbarian is in the thick of combat against a horde of lizardfolk. He uses Action Surge to push for more attacks, hoping to finish off the lizard king. His final attack roll comes up a 2. Convinced the fight is one hit away from over, Brok the Brutal uses his Reaction to Dig Deep, spending a Hit Die and rolling a 13 (1HD+CON) — bringing the total to 15. A hit. The lizard king falls, and the remaining lizardfolk scatter. Brok can't take attacks of opportunity as they flee since his Reaction is spent — but it was worth every bit of it.*
 
