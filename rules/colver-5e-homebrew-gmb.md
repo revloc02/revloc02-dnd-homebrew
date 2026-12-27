@@ -1114,7 +1114,7 @@ Whenever the DM has to take some time to look something up or figure something o
 # Appendix A: Glossary
 
 ___
-* **Ability abbreviations:** STR, DEX, CON, INT, WIS, and CHA in capitals mean the ability *modifier*, not the score. For example, 1d8 + CON means roll 1d8 and add your Constitution modifier.
+* **Ability abbreviations:** STR, DEX, CON, INT, WIS, and CHA in capitals mean the ability *modifier*, not the score. The full name, capitalized, means the score. For example, 1d8 + CON means roll 1d8 and add your Constitution modifier, while "Constitution 14" is a score.
 * **Ability Point:** A DM-awarded +1 to one ability score (maximum 20), earned during play. Used in place of the Class Table's Ability Score Improvements by characters who began with Pre-Levels.
 * **ASI:** Ability Score Improvement. The standard 5e class feature that grants +2 to ability scores (or a feat) at certain levels.
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
