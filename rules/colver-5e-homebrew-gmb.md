@@ -286,7 +286,7 @@ These rules replace Death Saving Throws. Falling unconscious and rolling a singl
 >   - **Damage >= HP max:** instant death
 > - **Regain HP:** **Dying** condition removed (Exhaustion remains)
 > - **Stabilized:** actions to stabilize **restore 1 HP**
-> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 10 + target's exhaustion level**
+> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's exhaustion level**
 
 ### Zero Hit Points
 
@@ -1341,9 +1341,9 @@ ___
 >   - **Suffer Damage:** +1 Exhaustion
 >   - **Suffer Crit Hit:** +2 Exhaustion
 >   - **Damage >= HP max:** instant death
-> - **Regain HP:** **Dying** removed (Exhaustion remains)
+> - **Regain HP:** **Dying** condition removed (Exhaustion remains)
 > - **Stabilized:** actions to stabilize **restore 1 HP**
-> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 10 + targets exhaustion level**
+> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's exhaustion level**
 > 
 > #### Exhaustion
 > * 1 - Disadvantage on ability checks
@@ -1372,7 +1372,7 @@ ___
 ___
 > #### Medicine Skill
 > * Diagnose an illnesses, this is typically a role playing check (RAW).
-> * As an action on a creature you can touch, a Medicine check, DC ~15 + Exhaustion Level (DM's decision), will **stabilize** a dying character thus granting them 1 hp (HBR).
+> * As an action on a creature you can touch, a Medicine check, DC 15 + Exhaustion Level, will **stabilize** a dying character thus granting them 1 hp (HBR).
 > * Evaluate others wounds, this is typically a role playing check (HBR).
 > * Examine corpses in order determine the cause of death, this is typically a role playing check (HBR).
 > * Provide long-term care to poisoned or diseased creatures.  When a poisoned or diseased creature is cared for by > someone proficient in the Medicine skill (see _Downtime: Recuperating_, PHB, p. 187), they make their recuperation saving throws with advantage (HBR).
