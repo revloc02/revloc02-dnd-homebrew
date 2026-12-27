@@ -1,1 +1,2 @@
 * text=auto
+harness/hooks/* text eol=lf

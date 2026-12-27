@@ -1,0 +1,9 @@
+#!/bin/sh
+# Windows may only have "python" or "py", and its "python3" can be a stub.
+for python in python3 python py; do
+  if "$python" -c "import sys; sys.exit(sys.version_info < (3, 8))" >/dev/null 2>&1; then
+    exec "$python" harness/check.py pre-push "$@"
+  fi
+done
+echo "BLOCKED: the harness needs Python 3.8 or later." >&2
+exit 1

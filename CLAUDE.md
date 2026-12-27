@@ -15,6 +15,19 @@ This covers files, commit messages, branch names, issues and pull requests.
 
 If you aren't sure whether something is safe, ask Forest before committing it.
 
+## The harness
+
+`harness/check.py` backs up the rules above. Its git hooks check each commit, commit message and push. The top of the file lists the commands and explains the private word list.
+
+- If `git config core.hooksPath` prints nothing, the hooks are off. Run `python harness/check.py install`.
+- If the word list is missing or empty, stop and ask Forest for it. Don't make up entries to get past the check.
+- Never skip the hooks (`--no-verify`) or edit the word list to make a commit pass. If a block looks wrong, ask Forest.
+- When you report a block, don't repeat the private word anywhere public.
+- Hooks can't see issues or pull requests. Before posting one, run its text through `python harness/check.py text -`.
+- A pass is not proof. The harness only knows the names on the list, and only catches copied text that is in `.git/private/texts/`.
+- It also prints a note when a summary box and its copy in Appendix F of the house rules differ. Update both when a rule changes.
+- After changing the harness, run `python harness/test_check.py`.
+
 ## Recording decisions
 
 - Before finishing a task, write every rules decision into the file it belongs to. House rules go in `rules/colver-5e-homebrew-gmb.md`. Nothing decided should exist only in the chat.
