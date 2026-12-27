@@ -416,17 +416,16 @@ These are slightly adjusted rules for Hit Dice. Hit points represent both a char
 
 > #### Hit Dice Summary:
 > - Spending HD is **1HD (exploding) + CON**
-> - After a **long rest** characters do **not** get a **full heal**
-> - After a **long rest** characters **regain all HD**
+> - A **long rest** restores **half** your **HP maximum** (not a full heal) and **all HD**
 > - During a rest, spend **HD to regain HP**
 > - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
 > - Can spend **HD to assist** another creature
 
 ### Long Rest
 
-At the end of a long rest, a character **does not** automatically regain any lost hit points. During a short or long rest, a character can spend one or more Hit Dice to regain hit points. After a long rest, a character regains all spent Hit Dice and also heals a small amount naturally, regaining hit points equal to their **Constitution modifier × proficiency bonus** (minimum 1).
+At the end of a long rest, a character regains hit points equal to **half their hit point maximum** (round down) and **all spent Hit Dice**. They do not automatically heal to full. During a short or long rest, a character can also spend one or more Hit Dice to regain hit points.
 
-Removing the automatic full heal introduces more grit into the game. Characters should weigh the lasting consequences of their decisions rather than simply surviving the day and waking up fresh. Hit Dice at the start of a day represent all the natural healing and vitality available — regardless of how long the rest was.
+Removing the automatic full heal introduces more grit into the game. Characters should weigh the lasting consequences of their decisions rather than simply surviving the day and waking up fresh. Beyond the hit points a long rest restores, Hit Dice are all the natural healing and vitality a character has for the day.
 
 *__Example:__ Wyndra the Wily Wizard is 5th level with 5d6 Hit Dice, all currently available. The party has just survived a few rough encounters and is taking a short rest while Alysha tends to wounds. At the end of the rest, Wyndra the Wily spends a Hit Die (1HD+CON) to regain hit points. The roll is low, so she spends another — much better. She heads into the next encounter feeling more confident, with two spent Hit Dice and three remaining. If the next fight goes smoothly, she plans to spend those final three during her long rest.*
 
@@ -975,7 +974,7 @@ Whenever a character scores a critical hit they do **maximum damage plus one ext
 
 #### Long Rest
 
-As explained in the [Hit Dice](#hit-dice) rules, at the end of a long rest, a character **does not** automatically regain any lost hit points. During a long rest, a character can spend one or more Hit Dice to regain hit points. After a long rest, a character regains all spent Hit Dice.
+See [Long Rest](#hit-dice-long-rest) in the Hit Dice rules.
 
 #### Extended Rest
 
@@ -1363,10 +1362,9 @@ ___
 ___
 > #### Hit Dice Summary:
 > - Spending HD is **1HD (exploding) + CON**
-> - After **long rest** characters do **not** get a **full heal**
-> - After **long rest** characters **regain all HD**
-> - During a rest spend **HD to regain HPs**
-> - Use a **Reaction** and **spend HD as a bonus die** to the d20 roll for an attack or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
+> - A **long rest** restores **half** your **HP maximum** (not a full heal) and **all HD**
+> - During a rest, spend **HD to regain HP**
+> - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
 > - Can spend **HD to assist** another creature
 
 ___
