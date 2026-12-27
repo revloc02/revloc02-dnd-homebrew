@@ -1563,37 +1563,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-diamond' style='top: 679px;'></div>
  
- <div style='margin-top:120___
- ___
- > ## Monster Name
- >*Size, Alignment*
- > ___
- > - **Armor Class** AC
- > - **Hit Points** Hitpoints
- > - **Speed** Speed
- >___
- >|STR|DEX|CON|INT|WIS|CHA|
- >|:---:|:---:|:---:|:---:|:---:|:---:|
- >|Str (Mod)|Dex (Mod)|Con (Mod)|Int (Mod)|Wis (Mod)|Cha (Mod)|
- >___
- > - **Saving Throws** saving_throws
- > - **Skills** skills
- > - **Damage Vulnerabilities** damage_vulnerabilities
- > - **Damage Resistances** Resistances
- > - **Damage Immunities** Damage_Immunities
- > - **Condition Immunities** condition_Immunities
- > - **Senses** Senses
- > - **Languages** Languages
- > - **Challenge** Challenge and Xp
- > ___
- >
- > ### Actions
- > ***Multiattack.*** The Creature Name makes Number and type of attacks
- >
- > ***Ability Description.*** *Attack Style:* Attack Bonus to hit, Reach/Range, one target. *Hit* Damage Damage Type damage
- >
- > ***General Ability Description.*** General Attack Description
- px;'></div>
+ <div style='margin-top:120px;'></div>
  
  <div class='back-cover-close'> 
  
