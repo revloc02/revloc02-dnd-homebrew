@@ -864,7 +864,7 @@ You are not yet a member of a class — you are a peasant with potential. Choose
 
 #### Determine Ability Scores
 
-Roll ability scores in order (Str, Dex, Con, Int, Wis, Cha) using the formula: **8 + 1d4 − 1d4** (average 8). For greater variance, use **7 + 2d4 − 2d4** (average 7, but higher ceiling and lower floor).
+Roll ability scores in order (Strength, Dexterity, Constitution, Intelligence, Wisdom, Charisma) using the formula: **8 + 1d4 − 1d4** (average 8). For greater variance, use **7 + 2d4 − 2d4** (average 7, but higher ceiling and lower floor).
 
 ### Level Advancement
 
@@ -906,7 +906,7 @@ Pre-levels never count toward any feature or ability that uses character level a
 
 ### Example: Wren of Foresthaven
 
-**Starting out.** Wren is a farmhand with an eye on becoming a Fighter. Her player chooses Half-Orc for her race, then rolls 8 + 1d4 − 1d4 for each ability, in order, and gets Str 9, Dex 7, Con 10, Int 8, Wis 8, Cha 6. That's a total of 48, about average. Her Half-Orc increases, +2 Str and +1 Con, apply right away, which gives her Str 11 and Con 11. She begins at Pre-Level A with −500 XP and rolls a d4 for hit points, getting 3. At this stage she has no class features at all.
+**Starting out.** Wren is a farmhand with an eye on becoming a Fighter. Her player chooses Half-Orc for her race, then rolls 8 + 1d4 − 1d4 for each ability, in order, and gets Strength 9, Dexterity 7, Constitution 10, Intelligence 8, Wisdom 8, Charisma 6. That's a total of 48, about average. Her Half-Orc increases, +2 Strength and +1 Constitution, apply right away, which gives her Strength 11 and Constitution 11. She begins at Pre-Level A with −500 XP and rolls a d4 for hit points, getting 3. At this stage she has no class features at all.
 
 **Pre-Level A to B.** Wren rolls a natural 20 on a Strength (Athletics) check while hauling a mired cart out of the mud, and the DM awards her an Ability Point in Strength. After 50 XP she reaches Pre-Level B. She rolls another d4 and adds 2 HP, for 5 in total. Then she takes her first Fighter skill, Athletics, and her first Fighter weapon, the spear.
 
@@ -914,7 +914,7 @@ Pre-levels never count toward any feature or ability that uses character level a
 
 **Pre-Level C to D.** She rolls a d4 and adds 1 HP, for 10 in total. Her player chooses Second Wind as the 1st-level Fighter feature she gets early.
 
-**Reaching 1st level.** At 0 XP Wren becomes a 1st-level Fighter. Over the four pre-levels the DM has awarded her 12 Ability Points: Str +3, Con +2, Dex +2, Int +2, Wis +2, Cha +1. That gives her Str 14, Dex 9, Con 13, Int 10, Wis 10, Cha 7: a total of 63, or 60 without her racial increases. She rolls 3d10 for hit points and gets 4, 8, and 6. She keeps the 8 and adds her CON modifier of +1, so her pre-level total of 10 becomes 19 HP. She then picks up everything a 1st-level Fighter has that she still lacks:
+**Reaching 1st level.** At 0 XP Wren becomes a 1st-level Fighter. Over the four pre-levels the DM has awarded her 12 Ability Points: Strength +3, Constitution +2, Dexterity +2, Intelligence +2, Wisdom +2, Charisma +1. That gives her Strength 14, Dexterity 9, Constitution 13, Intelligence 10, Wisdom 10, Charisma 7: a total of 63, or 60 without her racial increases. She rolls 3d10 for hit points and gets 4, 8, and 6. She keeps the 8 and adds her CON modifier of +1, so her pre-level total of 10 becomes 19 HP. She then picks up everything a 1st-level Fighter has that she still lacks:
 - Strength saving throws
 - all armor, shields, and the rest of the Fighter weapons
 - her second Fighter skill
