@@ -202,13 +202,13 @@ The rules above describe what's called **Epic 10**: the highest level of achieve
 
 Because the world's ceiling is level 10, the players' characters become increasingly rare and remarkable as they grow. Every level gained, every magic item found, every feat accomplished sets them further apart from everyone around them. Other adventurers exist, but they are few, and none are destined for what these characters are. The world is the stage, and these characters are the ones the story is about.
 
-In an Epic 10 world, no spell above 5th level exists in everyday use. That means teleportation is limited, resurrection is hard to come by, advanced scrying is restricted, and wishes are extraordinarily rare. This isn't just a mechanical constraint — it means the players will encounter wonders that the rest of the world can barely imagine.
+In an Epic 10 world, no spell above Rank 5 exists in everyday use. That means teleportation is limited, resurrection is hard to come by, advanced scrying is restricted, and wishes are extraordinarily rare. This isn't just a mechanical constraint — it means the players will encounter wonders that the rest of the world can barely imagine.
 
-#### Higher Level Magic
+#### Higher Rank Magic
 
-Spells above 5th level do still exist — they're just not quick or convenient. Rather than a single caster spending a few seconds or minutes, powerful magic typically requires a coven of witches, a circle of druids, or an order of wizards working together over weeks of planning, preparation, and concentration.
+Spells above Rank 5 do still exist — they're just not quick or convenient. Rather than a single caster spending a few seconds or minutes, powerful magic typically requires a coven of witches, a circle of druids, or an order of wizards working together over weeks of planning, preparation, and concentration.
 
-Think of commissioning high-level magic like commissioning a major construction project: it's possible, but it takes time, resources, and coordination — and things can go wrong.
+Think of commissioning high-Rank magic like commissioning a major construction project: it's possible, but it takes time, resources, and coordination — and things can go wrong.
 
 
 <img src='https://www.gmbinder.com/images/vXXUhrW.png' style='position:absolute;bottom:25px;right:-60px;width:550px; mix-blend-mode:multiply;filter:brightness(100%)saturate(100%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
@@ -286,15 +286,15 @@ These rules replace Death Saving Throws. Falling unconscious and rolling a singl
 >   - **Damage >= HP max:** instant death
 > - **Regain HP:** **Dying** condition removed (Exhaustion remains)
 > - **Stabilized:** actions to stabilize **restore 1 HP**
-> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's exhaustion level**
+> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's Exhaustion Degree**
 
 ### Zero Hit Points
 
-When a character drops to zero hit points, they **do not fall unconscious**. Instead, they gain the **Dying** condition, concentration is broken, and they gain 1 level of Exhaustion. **The character can still act on their turn.** Note that the *Instant Death* rule (PHB p. 197) still applies when massive damage is taken.
+When a character drops to zero hit points, they **do not fall unconscious**. Instead, they gain the **Dying** condition, concentration is broken, and they gain 1 degree of Exhaustion. **The character can still act on their turn.** Note that the *Instant Death* rule (PHB p. 197) still applies when massive damage is taken.
 
 ### Dying Condition
 
-*The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion level 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
+*The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion Degree 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
 
 **Dying** simply means a creature has 0 hit points and is not yet dead. A creature gains the **Dying** condition immediately upon dropping to 0 hit points, and loses it as soon as they regain any hit points.
 
@@ -302,7 +302,7 @@ While **Dying**, a creature suffers **+1 Exhaustion** in three circumstances: 1)
 
 **Dying** creatures remain conscious. Spells like *Sleep* can still affect them.
 
-Exhaustion gained from the **Dying** condition does not automatically end when the condition is removed — it persists like any other Exhaustion unless the healing method specifically removes it. If a creature reaches the sixth level of Exhaustion, it dies. See *Exhaustion* in *Conditions* (PHB p. 291) for full details.
+Exhaustion gained from the **Dying** condition does not automatically end when the condition is removed — it persists like any other Exhaustion unless the healing method specifically removes it. If a creature reaches Exhaustion Degree 6, it dies. See *Exhaustion* in *Conditions* (PHB p. 291) for full details.
 
 #### Damage while Dying
 
@@ -320,17 +320,17 @@ Any effect that would normally *stabilize* a **Dying** creature instead restores
 
 ### Note: Exhaustion Removal
 
-Exhaustion levels can be removed in the following ways:
+Degrees of Exhaustion can be removed in the following ways:
 
-- *Greater Restoration* reduces the target's exhaustion level by one (RAW)
+- *Greater Restoration* reduces the target's Exhaustion by one degree (RAW)
 - *Potion of Vitality* removes all exhaustion (RAW)
-- Finishing a long rest reduces exhaustion by one level, provided the creature has eaten and drunk (RAW)
-- A Healer's Kit and a Medicine check can remove an additional Exhaustion level during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR)
+- Finishing a long rest reduces Exhaustion by one degree, provided the creature has eaten and drunk (RAW)
+- A Healer's Kit and a Medicine check can remove an additional degree of Exhaustion during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR)
 - Spending Heroic Favor (see [Heroic Favor](#heroic-favor)) can reduce Exhaustion (HBR)
 
 <div class='descriptive'>
 
-##### Exhaustion
+##### Exhaustion Degrees
 * 1 — Disadvantage on ability checks
 * 2 — Speed halved
 * 3 — Disadvantage on attack rolls and saving throws
@@ -346,9 +346,9 @@ Reference (PHB p. 291)
 
 ### Example: Farideh at the Bridge of Ashford
 
-The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and 1 level of Exhaustion — and she is still standing.
+The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and 1 degree of Exhaustion — and she is still standing.
 
-On her turn, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another level of Exhaustion — now at 2, her speed is halved. The giant swings again and connects, pushing her to Exhaustion 3. Her attack rolls are now at Disadvantage. She is fading fast.
+On her turn, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another degree of Exhaustion — now at Degree 2, her speed is halved. The giant swings again and connects, pushing her to Degree 3. Her attack rolls are now at Disadvantage. She is fading fast.
 
 Sensing the urgency, her companion Tam rushes to her side and uses his action to cast *Cure Wounds*, restoring 7 HP. The **Dying** condition is immediately removed. Farideh is back — bruised, exhausted, moving at half speed, and attacking with Disadvantage — but she is back. The Exhaustion won't vanish with a night's rest; the toll of nearly dying lingers. But she is alive, and the bridge still needs defending.
 
@@ -364,7 +364,7 @@ These rules expand the Medicine skill, Healer's Kit, and Healer Feat to make the
 
 The Medicine skill can be used in the following ways:
 
-* **Stabilize a Dying creature.** As an action, make a Medicine check (DC 15 + the target's Exhaustion level) on a creature you can touch. On a success, the creature is stabilized and regains 1 HP (HBR).
+* **Stabilize a Dying creature.** As an action, make a Medicine check (DC 15 + the target's Exhaustion Degree) on a creature you can touch. On a success, the creature is stabilized and regains 1 HP (HBR).
 * **Provide long-term care.** When a creature proficient in Medicine tends to a poisoned or diseased patient during downtime (see *Downtime: Recuperating*, PHB p. 187), that patient makes their recuperation saving throws with advantage (HBR).
 * **Roleplaying checks.** The following are typically roleplaying checks resolved by the DM:
   * Diagnose an illness (RAW)
@@ -376,8 +376,8 @@ The Medicine skill can be used in the following ways:
 A Healer's Kit can be used in the following ways:
 
 * **Stabilize a Dying creature.** As an action, expend one use to stabilize a creature at 0 HP — no Medicine check required (RAW).
-* **Heal during a short rest.** As an action, expend one use and make a Medicine check (DC 15 + the target's Exhaustion level) to restore 1d4 HP to a creature. Once per short rest per creature (HBR).
-* **Remove Exhaustion during a long rest.** As an action, expend one use and make a Medicine check (DC 23 + the target's Exhaustion level) to remove one additional level of Exhaustion. Once per long rest per creature (HBR).
+* **Heal during a short rest.** As an action, expend one use and make a Medicine check (DC 15 + the target's Exhaustion Degree) to restore 1d4 HP to a creature. Once per short rest per creature (HBR).
+* **Remove Exhaustion during a long rest.** As an action, expend one use and make a Medicine check (DC 23 + the target's Exhaustion Degree) to remove one additional degree of Exhaustion. Once per long rest per creature (HBR).
 * **Aid recovery from poison or disease.** Expend one use to treat a poisoned or diseased creature during downtime (see *Downtime: Recuperating*, PHB p. 187). The creature makes its recuperation saving throw with advantage (HBR).
 
 ### Healer Feat
@@ -388,7 +388,7 @@ You are an able physician, capable of mending wounds quickly and getting allies 
 * **Responsive stabilization.** When you use a Healer's Kit to stabilize a Dying creature, you may do so as a **bonus action**. That creature also regains 1d6 + your Medicine skill bonus in HP (HBR).
 * **Rapid treatment.** As an action, expend one use of a Healer's Kit to restore 1d6 + your Medicine skill bonus in HP to a creature, plus additional HP equal to the creature's maximum number of Hit Dice. A creature cannot benefit from this feature again until it finishes a short or long rest (RAW).
   * **NOTE: Hit Dice coordination.** A character with the Healer Feat may spend their own Hit Dice to restore hit points to an ally during a rest (see Hit Dice: Assisting Your Allies rule) in addition to — and on the same rest as — any Healer's Kit uses. These are separate resources and do not interfere with one another.
-* **Extended Exhaustion recovery.** As an action during a short rest, expend one use of a Healer's Kit and make a Medicine check (DC 23 + the target's Exhaustion level) to remove one level of Exhaustion from a creature. Once per short rest per creature (HBR).
+* **Extended Exhaustion recovery.** As an action during a short rest, expend one use of a Healer's Kit and make a Medicine check (DC 23 + the target's Exhaustion Degree) to remove one degree of Exhaustion from a creature. Once per short rest per creature (HBR).
 * **Efficient kit use.** Your Healer's Kit has additional uses equal to your proficiency bonus (HBR).
 * **Expert care.** When treating a poisoned or diseased creature during downtime, your treatment automatically succeeds on mild or moderate conditions (DM's discretion), and reduces the recuperation period from three days to one (HBR).
 
@@ -527,7 +527,7 @@ As an incentive to push through more encounters in a single day, the DM can rewa
 >   * Take an **Extra Action** (4)
 >   * **Remove Exhaustion** (5)
 >   * **Cheat Death** (6+)
->   * **Recall** a Spell or Special Ability (Lvl x2)
+>   * **Recall** a Spell or Special Ability (Rank x2)
 >   * Something **Special** (X)
 
 <img src='https://www.gmbinder.com/images/mkSmfJp.jpg' style='position:absolute;bottom:0px;right:-10px;width:430px; mix-blend-mode:multiply;filter:brightness(110%)saturate(140%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
@@ -574,7 +574,7 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 	* **Impose Saving Throw Disadvantage:** Before a creature makes a **Saving Throw**, impose **Disadvantage**.
 
 * **5 Heroic Favor**
-	* **Remove Exhaustion:** Remove **one level of Exhaustion** from yourself or another creature.
+	* **Remove Exhaustion:** Remove **one degree of Exhaustion** from yourself or another creature.
 
 ---
 
@@ -590,12 +590,12 @@ Escape certain death. The DM describes how you survive against all odds:
 
 ---
 
-### Recall (Spell Level × 2 Heroic Favor)
+### Recall (Spell Rank × 2 Heroic Favor)
 
 Regain the ability to cast a spell you've already used:
 
-- Cost is **2 Heroic Favor per spell level** (e.g., 2 points for a 1st-level spell, 18 for a 9th-level spell).
-- May also be used to regain a **daily-limited class feature**. The DM determines its spell-level equivalency.
+- Cost is **2 Heroic Favor per Spell Rank** (e.g., 2 points for a Rank 1 spell, 18 for a Rank 9 spell).
+- May also be used to regain a **daily-limited class feature**. The DM determines its equivalent Spell Rank.
 - Cannot be used for short-rest abilities.
 
 ---
@@ -1119,12 +1119,16 @@ ___
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
 * **Broken:** When a creature reaches one quarter of its hit points or less it is in the Broken state. *Narratively this means that the creature has serious injuries, broken bones, and internal damage.*
 * **Bruised:** When a creature reaches three quarters of its hit points or less it is in the Bruised state. *Narratively this means that the creature has cuts and bruises. The damage is mostly just fatigue from the strain of battle.*
+* **Degree:** Exhaustion Degree, 1 to 6. The books call it exhaustion level.
 * **DMG:** Dungeons Master's Guide.
 * **Exploding:** Or Exploding Dice. This typically means that whenever the highest value on a die is rolled you can roll it again and sum the second result with the first. This continues indefinitely as long as the highest result continues to be rolled. Also worth noting is that a die can explode on any of its values, for example exploding on a 1, and thus rerolling and summing all consecutive results as long as they continue to be 1s. If the exploding value is not noted then by default it is the die's highest result that explodes.
+* **Floor:** One story of a dungeon, counted down from the entrance: Floor 1, Floor 2. The books call it dungeon level.
 * **HBR:** Home Brew Rules. This refers to home brew rules that are included in this document.
+* **Level:** Used alone, always character level. A class level names the class, as in "Druid level". Spells have Ranks, Exhaustion has Degrees, and dungeons have Floors.
 * **NPC:** Non-Player Character. A character that is typically controlled by the DM. Sometimes a player may control an NPC, but this a usually temporary. An NPC's inclusion in the party is almost never permanent.
 * **PC:** Player Character, a player's character. A character that is owned, run, and controlled by a player.
 * **PHB:** Player's Handbook.
+* **Rank:** Spell Rank, 1 to 9, for spells and spell slots. The books call it spell level. A *Fireball* is a Rank 3 spell and uses a Rank 3 slot or higher.
 * **RAW:** Rules As Written. This refers to the standard gameplay rules precisely as they were written.
 
 <img src='https://www.gmbinder.com/images/LAr328o.jpg' style='position:absolute;bottom:38px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
@@ -1324,7 +1328,7 @@ ___
 >   * Take an **Extra Action** (4)
 >   * **Remove Exhaustion** (5)
 >   * **Cheat Death** (6+)
->   * **Recall** a Spell or Special Ability (Lvl x2)
+>   * **Recall** a Spell or Special Ability (Rank x2)
 >   * Something **Special** (X)
 
 ___
@@ -1342,9 +1346,9 @@ ___
 >   - **Damage >= HP max:** instant death
 > - **Regain HP:** **Dying** condition removed (Exhaustion remains)
 > - **Stabilized:** actions to stabilize **restore 1 HP**
-> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's exhaustion level**
+> - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's Exhaustion Degree**
 > 
-> #### Exhaustion
+> #### Exhaustion Degrees
 > * 1 - Disadvantage on ability checks
 > * 2 - Speed halved
 > * 3 - Disadvantage on attacks and saving throws
@@ -1370,7 +1374,7 @@ ___
 ___
 > #### Medicine Skill
 > * Diagnose an illnesses, this is typically a role playing check (RAW).
-> * As an action on a creature you can touch, a Medicine check, DC 15 + Exhaustion Level, will **stabilize** a dying character thus granting them 1 hp (HBR).
+> * As an action on a creature you can touch, a Medicine check, DC 15 + Exhaustion Degree, will **stabilize** a dying character thus granting them 1 hp (HBR).
 > * Evaluate others wounds, this is typically a role playing check (HBR).
 > * Examine corpses in order determine the cause of death, this is typically a role playing check (HBR).
 > * Provide long-term care to poisoned or diseased creatures.  When a poisoned or diseased creature is cared for by > someone proficient in the Medicine skill (see _Downtime: Recuperating_, PHB, p. 187), they make their recuperation saving throws with advantage (HBR).
@@ -1378,8 +1382,8 @@ ___
 ___
 > #### Healer’s Kit
 > * As an action, you can expend one use of a Healer’s Kit to **stabilize** a creature that has dropped to 0 hit points, without needing to make a Medicine check (RAW).
-> * As an action, one use of a Healer’s Kit, and a Medicine check, DC 15 + Exhaustion Level, will heal 1d4 hit points during a short rest on a character once per short rest (HBR).
-> * As an action, one use of a Healer’s Kit, and a Medicine check, DC 23 + Exhaustion Level, will remove one extra level of Exhaustion during a long rest from a character once per long rest (HBR).
+> * As an action, one use of a Healer’s Kit, and a Medicine check, DC 15 + Exhaustion Degree, will heal 1d4 hit points during a short rest on a character once per short rest (HBR).
+> * As an action, one use of a Healer’s Kit, and a Medicine check, DC 23 + Exhaustion Degree, will remove one extra degree of Exhaustion during a long rest from a character once per long rest (HBR).
 > * If you expend one use of a Healer’s Kit to treat a poisoned or diseased creature (see _Downtime: Recuperating_, PHB p, 187), they make their recuperation saving throw with advantage (HBR).
 
 ___

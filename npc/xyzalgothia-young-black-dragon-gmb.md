@@ -27,9 +27,9 @@
  >
  > Cantrip: *blade ward*, *minor illusion*, *true strike*, *chill touch*
  >
- > 1st level (4 slots): *silent image*, *disguise self*, *shield*, *fog cloud*
+ > Rank 1 (4 slots): *silent image*, *disguise self*, *shield*, *fog cloud*
  >
- > 2nd level (2 slots): *mirror image*, *web*
+ > Rank 2 (2 slots): *mirror image*, *web*
  >
  > ### Actions
  > ***Multiattack.*** The dragon makes three attacks: one with its bite and two with its claws.
