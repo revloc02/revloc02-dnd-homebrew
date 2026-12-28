@@ -554,7 +554,7 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 	* **Stunt (1+ Heroic Favor):** Declare a **Stunt** to modify any action with flair or extraordinary effect.
 		- Must be declared before attempting the action.
 		- Heroic Favor is spent regardless of success.
-		- If part of an Attack action and the attack hits, apply **one additional effect** (e.g., trip, disarm, daze).
+		- If part of a Fight Action and the attack hits, apply **one additional effect** (e.g., trip, disarm, daze).
 		- Multiple Stunts may be applied to a single action (1 point each).
 		- Final outcome is subject to DM approval. See [Appendix E](#appendix-e-stunt-examples) for examples.
 		- An **exceptional success** (e.g., natural 20 + high damage) may result in a **refunded point** at the DM's discretion.
@@ -1122,6 +1122,7 @@ ___
 * **Degree:** Exhaustion Degree, 1 to 6. The books call it exhaustion level.
 * **DMG:** Dungeons Master's Guide.
 * **Exploding:** Or Exploding Dice. This typically means that whenever the highest value on a die is rolled you can roll it again and sum the second result with the first. This continues indefinitely as long as the highest result continues to be rolled. Also worth noting is that a die can explode on any of its values, for example exploding on a 1, and thus rerolling and summing all consecutive results as long as they continue to be 1s. If the exploding value is not noted then by default it is the die's highest result that explodes.
+* **Fight Action:** The action you take to make one or more weapon or unarmed attacks. The books call it the Attack action. Each attack has its own attack roll. A 5th level Fighter takes one Fight Action to make two attacks. Casting a spell is not a Fight Action, even if the spell makes an attack.
 * **Floor:** One story of a dungeon, counted down from the entrance: Floor 1, Floor 2. The books call it dungeon level.
 * **HBR:** Home Brew Rules. This refers to home brew rules that are included in this document.
 * **Level:** Used alone, always character level. A class level names the class, as in "Druid level". Spells have Ranks, Exhaustion has Degrees, and dungeons have Floors.
