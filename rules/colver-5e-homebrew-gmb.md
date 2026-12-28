@@ -1589,7 +1589,7 @@ Contact: https://github.com/revloc02
 
  ##### Art Credits
  
- * Yeah, I probably should do this, but I don't think I'll ever publicly distribute this, so it might not get done.
+ * Artwork belongs to its artists. Most of it isn't credited individually here.
  * Dynamic Initiative: Artwork by [Eva Widermann](https://www.eva-widermann.de/ "title")
  
  ##### Special Thanks
