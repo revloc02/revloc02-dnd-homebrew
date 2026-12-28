@@ -968,7 +968,11 @@ Whenever a character scores a critical hit they do **maximum damage plus one ext
 
 ### Drinking Potions
 
-**Potions** are small and can be quaffed as a **Bonus Action**. But administering a potion to another character is an action. Any potion administered out of combat over the course of a full minute will result in maximum possible healing points (no dice roll is necessary).
+**Potions** are small. There are three ways to take one:
+
+* **Quaff:** Drink it yourself, all at once. This is a **Bonus Action**.
+* **Administer:** Help another character drink it. This is an **Action**. Just handing someone a potion is an **Interaction**.
+* **Nursed:** Out of combat, a potion sipped over a full minute heals the maximum possible HP (no dice roll is necessary). This works whether you drink it yourself or someone administers it to you.
 
 ### Resting
 
