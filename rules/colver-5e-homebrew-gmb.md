@@ -308,9 +308,9 @@ When a character drops to 0 hit points, they **do not fall unconscious**. Instea
 
 ### Dying Condition
 
-*The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion Degree 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
-
 **Dying** means a character has 0 hit points and is not yet dead.
+
+*The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion Degree 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
 
 A **Dying** character remains conscious and can act. While **Dying**, they gain Exhaustion each time one of these happens:
 
@@ -318,6 +318,16 @@ A **Dying** character remains conscious and can act. While **Dying**, they gain 
 - **They take damage:** +1 Exhaustion, or +2 if the damage is from a critical hit
 
 **Death.** A **Dying** character dies if they reach Exhaustion Degree 6, or if they take damage equal to or greater than their hit point maximum.
+
+> #### Exhaustion Degrees
+> * 1 — Disadvantage on ability checks
+> * 2 — Speed halved
+> * 3 — Disadvantage on attack rolls and saving throws
+> * 4 — Hit point maximum halved
+> * 5 — Speed reduced to 0
+> * 6 — Death
+>
+> *Standard rules, for reference (PHB p. 291)*
 
 ### Stabilizing
 
@@ -354,16 +364,6 @@ Degrees of Exhaustion can be removed in the following ways:
 - **Healer's Kit:** One use and a Medicine check can remove one additional degree during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR).
 - **Healer Feat:** A character with this feat can use a Healer's Kit and a Medicine check to remove one degree during a short rest (see [Healer Feat](#dying-medicine-and-healer)) (HBR).
 - **Heroic Favor:** Spending 5 Heroic Favor removes one additional degree when a long rest or *Greater Restoration* reduces a creature's Exhaustion, up to once per rest or casting. Heroic Favor can't remove Exhaustion on its own (see [Heroic Favor](#heroic-favor)) (HBR).
-
-> #### Exhaustion Degrees
-> * 1 — Disadvantage on ability checks
-> * 2 — Speed halved
-> * 3 — Disadvantage on attack rolls and saving throws
-> * 4 — Hit point maximum halved
-> * 5 — Speed reduced to 0
-> * 6 — Death
->
-> *Standard rules, for reference (PHB p. 291)*
 
 ---
 
@@ -1769,7 +1769,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.4.0
+  Version 1.4.1
 
  </div>
  
