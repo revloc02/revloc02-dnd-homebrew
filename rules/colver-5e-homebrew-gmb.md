@@ -44,7 +44,7 @@
 ## [Appendix A: Glossary](#appendix-a-glossary)
 ## [Appendix B: Example Aspects](#appendix-b-example-aspects)
 ## [Appendix C: Game Play Ability Point Examples](#appendix-c-game-play-ability-point-examples)
-## [Appendix D: Quirks Tables](#appendix-c-game-play-ability-point-examples-appendix-d-quirks-tables)
+## [Appendix D: Quirks Table](#appendix-d-quirks-table)
 ## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
 ## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
 ## [Appendix G: Dynamic Initiative](#appendix-g-dynamic-initiative)
@@ -731,7 +731,7 @@ As you work through those elements, also consider the following. To get the most
 
 #### Personality Quirks
 
-Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on this [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table, or inventing your own.
+Personality Quirks are unusual characteristics, weird behaviors, or peculiar habits that add flavor to a character without mechanical impact. Give your character one to three Personality Quirks by choosing, rolling on the table in [Appendix D](#appendix-d-quirks-table), or inventing your own.
 
 #### Character History
 
@@ -1240,9 +1240,165 @@ Here are some Tier 1 examples:
 
 
 
-### Appendix D: Quirks Tables
+# Appendix D: Quirks Table
 
-*To be rewritten.* Until then, make up your own quirks or roll on the [DndSpeak Personality Quirks](http://dndspeak.com/2017/12/100-personality-quirks/ "100 Personality Quirks") table.
+A quirk is a small, odd thing about your character that other people notice. Use this table to spark an idea of your own. If nothing comes to mind, roll a d100 or pick an entry you like.
+
+The words in parentheses are choices. Pick one, use them all, or swap in something better. Quirks are for roleplaying only and never change game mechanics.
+
+#### Beliefs
+
+| d100 | Quirk |
+|:---:|:---|
+| 01 | **Superstitious.** You never skip a small ritual before (a fight, a meal, or a river crossing), and you blame any bad luck on whoever interrupted it. |
+| 02 | **Usual Suspect.** Whatever goes wrong, you know who did it: (geese, the moon, or one particular goblin). |
+| 03 | **Objects Have Feelings.** You (thank doors, comfort broken chairs, or give your weapon pep talks), just in case they're listening. |
+| 04 | **Sign Reader.** You find omens in (clouds, soup, or bird droppings) and explain them with total confidence. |
+| 05 | **Homemade Scripture.** You are devoted to (a great god, a forgotten saint, or the spirit of a small pond), and you quote holy sayings nobody else has heard. |
+| 06 | **World Theory.** You're certain the world is (flat, hollow, or riding on a giant animal), and you find new proof every day. |
+| 07 | **Destined.** Someone once told you that you're fated for (greatness, a throne, or a very strange accident), and you keep thinking today is the day. |
+| 08 | **Famous Ancestor.** You claim to descend from (a dragon, a hero, or a pirate king), and the family story changes with each telling. |
+| 09 | **Meaningful Dreams.** You dream about (talking fish, a locked door, or tomorrow's lunch) and ask everyone at breakfast what it means. |
+| 10 | **Unseen Friend.** You chat with (a friendly ghost, a tiny dragon, or a very old wizard) that nobody else can see. It might even be real. |
+| 11 | **Lucky Charm.** You carry (a smooth stone, a bent coin, or a carved owl) everywhere, and everything stops if it goes missing. |
+| 12 | **Fair Is Fair.** You repay every (favor, insult, or borrowed copper) exactly, even if it takes years. |
+
+\columnbreak
+
+#### Fears and Dislikes
+
+| d100 | Quirk |
+|:---:|:---|
+| 13 | **Night Light.** You don't like the dark, so you sleep beside (a candle, a lantern, or a jar of fireflies) and have an excuse ready for anyone who asks. |
+| 14 | **Small Terror.** You would face a dragon, but not (a spider, a chicken, or a frog). |
+| 15 | **Keep It Dry.** You treat (rain, rivers, or baths) as a personal attack. |
+| 16 | **Worst Place in the World.** You can't stand (swamps, forests, or mountains), and you list the reasons the whole way through one. |
+| 17 | **Picky About Rooms.** You must sleep (on the ground floor, by a window, or next to the exit), and you'll trade almost anything to get your spot. |
+| 18 | **Germ Watch.** You inspect every (cup, blanket, or handshake) and warn people about diseases you may have invented. |
+| 19 | **That Awful Noise.** (Whistling, finger snapping, or loud chewing) sets your teeth on edge, and you can't hide it. |
+| 20 | **Stage Fright.** You're fine until everyone looks at you. Then you (freeze, babble, or bow and leave). |
+| 21 | **Too Good to Be True.** When things go well, you (check for traps, pack your bag, or stare at the ceiling, waiting for it to fall). |
+| 22 | **Wary of Magic.** You distrust (potions, scrolls, or teleporting), and you know a story about someone's cousin who ended up as a toad. |
+| 23 | **Harmless Secret.** You go to great lengths to hide that you can't (read, swim, or ride a horse). |
+| 24 | **Bad at Goodbyes.** When it's time to part, you (sneak off, drag it out for an hour, or refuse to say the word). |
+
+\pagebreakNum
+
+#### Speech
+
+| d100 | Quirk |
+|:---:|:---|
+| 25 | **Third Person.** You talk about yourself by (name, title, or a grand nickname you made up), as if describing someone more famous. |
+| 26 | **Catchphrase.** You have one saying for (good news, bad news, or the start of a fight), and you use it whether or not it fits. |
+| 27 | **Wrong Names.** You get (people, towns, or monsters) wrong the same way every time, and you're sure everyone else is mistaken. |
+| 28 | **Bad Rhymer.** You slip into rhyme when you are (nervous, proud, or trying to be polite), and you'll bend any word to make it fit. |
+| 29 | **Fancy Words.** You use long, impressive words around (nobles, strangers, or anyone holding a book), and about half of them are wrong. |
+| 30 | **Borrowed Words.** You sprinkle in bits of (Elvish, Dwarvish, or sailor talk) you picked up somewhere, and only you are sure what they mean. |
+| 31 | **Narrator.** You describe what you're doing as you do it, in the style of (a heroic ballad, a battle report, or a bedtime story). |
+| 32 | **Wrong Volume.** You (whisper in taverns, shout in libraries, or boom like an actor on a stage), and you never notice. |
+| 33 | **Few Words.** You answer most questions with (a nod, a grunt, or one word), but there is one subject that gets you talking for an hour. |
+| 34 | **The Long Way Around.** Your stories start with (the weather, your family tree, or what you had for breakfast) and wander a good while before the point. |
+| 35 | **Numbered Rules.** You live by a numbered list from (your mentor, your grandmother, or your old crew), and the numbers never come out the same twice. |
+| 36 | **Animal Sounds.** You (growl, chirp, or hiss) when you're startled, excited, or losing an argument. |
+| 37 | **Riddler.** You answer plain questions with (a riddle, a proverb, or another question), then look pleased with yourself. |
+| 38 | **Creative Cursing.** You never swear. You shout the names of (vegetables, fish, or forgotten kings) instead, and you mean every one. |
+| 39 | **Always Humming.** You hum (a lullaby, a marching song, or a tune nobody can place), and it speeds up when trouble is near. |
+
+\columnbreak
+
+#### Habits and Body
+
+| d100 | Quirk |
+|:---:|:---|
+| 40 | **Fidgeter.** When you have to wait, you (flip a coin, braid string, or drum on your armor) until someone begs you to stop. |
+| 41 | **Arranger.** You sort whatever is in reach by (size, color, or how much you like it), even when it isn't yours. |
+| 42 | **Polisher.** One thing you own must always shine, such as (your boots, your blade, or a single brass button), and you clean it at the worst times. |
+| 43 | **Nervous Tell.** When you bluff, you (tug your ear, smile too wide, or suddenly admire the ceiling). All your friends know it. |
+| 44 | **Mighty Sneeze.** (Dust, flowers, or magic) makes you sneeze loudly enough to wake a sleeping ogre. |
+| 45 | **Badly Timed Gas.** You (burp, toot, or gurgle) at the quietest moments and blame (the dog, the floorboards, or the nearest guard). |
+| 46 | **Noisy Sleeper.** At night you (snore, give speeches, or wander around), and every morning you deny it. |
+| 47 | **Embarrassing Laugh.** Your laugh sounds like (a goose, a rusty hinge, or a startled pig), so you fight hard to hold it in. |
+| 48 | **Wrong Weather.** You are always (freezing, roasting, or somehow damp), whatever the season, and you dress to match. |
+| 49 | **Signature Smell.** People know you're coming by the scent of (pine soap, old cheese, or wet dog). You think it's lovely. |
+| 50 | **Grand Entrance.** You can't just walk into a room. You (pose in the doorway, announce yourself, or pop up from an odd corner). |
+| 51 | **Morning Routine.** Your day can't start until you have (stretched, greeted the sun, or written a to-do list), even with goblins at the gate. |
+| 52 | **Odd Sitter.** Chairs confuse you. You (perch on the back, sprawl across two, or choose the floor). |
+| 53 | **Easily Distracted.** You lose the thread of any conversation when you spot (a bird, something shiny, or an interesting hat). |
+| 54 | **Counter.** You count (steps, doors, or enemies) under your breath, then announce the total as if someone had asked. |
+
+\pagebreakNum
+
+#### Around Other People
+
+| d100 | Quirk |
+|:---:|:---|
+| 55 | **Nicknamer.** You rename everyone you meet after (their hair, their worst moment, or a food they remind you of). |
+| 56 | **Caretaker.** You fuss over (friends, strangers, or captured enemies) until they are fed, warm, and wearing a scarf. |
+| 57 | **One-Upper.** Whatever someone else has done, you've done it (bigger, earlier, or blindfolded). |
+| 58 | **Peacemaker.** You try to settle every quarrel, including (tavern brawls, family squabbles, or an ambush already in progress). |
+| 59 | **Slow to Trust.** Newcomers must pass (three questions, a secret test, or a shared meal) first. After that, they're family. |
+| 60 | **No Filter.** Your honest opinion of (the cooking, a haircut, or the evil plan) is out of your mouth before you can stop it. |
+| 61 | **Leaky Secrets.** When you know a secret, you (drop hints, grin too much, or tell just one person) until everybody knows. |
+| 62 | **Gossip.** You have the latest news about (the royal court, the neighbors, or the local monsters), and you make up any missing parts. |
+| 63 | **Takes It Literally.** You miss (jokes, sarcasm, or figures of speech) and ask serious questions about them. |
+| 64 | **Sorry About That.** You apologize for things you didn't do, such as (the weather, a stranger's bad day, or the monster's bruises). |
+| 65 | **Unasked Advice.** You give expert tips on (cooking, swordplay, or raising children), none of which you have tried. |
+| 66 | **Biggest Fan.** You cheer for (tiny successes, nice shoes, or a villain's good effort), and you mean it. |
+| 67 | **Little Bets.** You'll wager (a copper, a chore, or your dessert) on anything, including which raindrop reaches the windowsill first. |
+| 68 | **Friends in High Places.** You claim to know (a queen, a famous bard, or an archmage), and you panic when that person is actually nearby. |
+| 69 | **Wrong Distance.** When you talk to people, you stand (much too close, three steps back, or half behind a friend). |
+
+\columnbreak
+
+#### Passions and Collections
+
+| d100 | Quirk |
+|:---:|:---|
+| 70 | **Collector.** You pick up (buttons, feathers, or keys that fit nothing) everywhere you go, and each one has a story, true or not. |
+| 71 | **Must Make Friends.** You try to pet every (dog, horse, or clearly dangerous beast) you meet. |
+| 72 | **Little Book.** You record everyone you meet in (sketches, short poems, or blunt notes), then leave the book where they can find it. |
+| 73 | **Useless Talent.** You practice (juggling turnips, whistling through your nose, or folding paper hats) every day, sure it will save the group someday. |
+| 74 | **Amazing Facts.** You have a fact about (animals, history, or cheese) for every occasion. Some of them are true. |
+| 75 | **Terrible Jokes.** You fill any silence with (a pun, a knock-knock joke, or a long story with no ending). |
+| 76 | **Just Looking.** You can't pass (a market stall, a blacksmith, or a hat shop) without trying something out, though you rarely buy. |
+| 77 | **Haggler.** You bargain over (prices, chores, or who takes first watch), even when the first offer was good. |
+| 78 | **Dancer.** You dance when (you win, you're nervous, or music is playing two streets away). Skill has nothing to do with it. |
+| 79 | **Festival Keeper.** You celebrate every (birthday, harvest feast, or holiday you may have invented), and everyone has to join in. |
+| 80 | **Tinkerer.** You take apart (locks, clocks, or your friends' gear) to see how it works, and there's always a piece left over. |
+| 81 | **Fashion Rule.** You always wear (one bright color, a cape, or mismatched boots), and you have firm opinions about everyone else's outfit. |
+| 82 | **Young at Heart.** You can't leave (a toy, a rope swing, or a good puddle) alone. |
+
+\pagebreakNum
+
+#### Food and Comfort
+
+| d100 | Quirk |
+|:---:|:---|
+| 83 | **Picky Eater.** You won't eat (beans, anything green, or foods that have touched each other), no matter how hungry you are. |
+| 84 | **Needs More Flavor.** You add far too much (pepper, garlic, or honey) to everything, and you always offer to cook. |
+| 85 | **Always Chewing.** You keep (a grass stem, a twig, or a strip of dried meat) in your mouth, and you say you can't think without it. |
+| 86 | **Food Critic.** You give every meal a formal review, including (trail rations, palace feasts, or prison soup). |
+| 87 | **Secret Snacks.** You hide food in (your boots, your hat, or a friend's pack), and sometimes you forget it for weeks. |
+| 88 | **Messy Eater.** You eat like (a starving wolf, an excited duck, or a toddler), and your neighbors end up wearing some of it. |
+| 89 | **Careful Drinker.** You won't drink water until you've (boiled it, strained it through a sock, or made someone else go first). |
+| 90 | **Bedtime Needs.** You can't fall asleep without (a stuffed animal, a story, or your boots on). |
+
+\columnbreak
+
+#### On the Adventure
+
+| d100 | Quirk |
+|:---:|:---|
+| 91 | **Oddly Calm.** The worse things get, the more you (yawn, smile, or start making tea). |
+| 92 | **I Dare You.** You urge your friends to (open the strange door, ring the bell, or lick the glowing mushroom). Sometimes you go first. |
+| 93 | **Worst-Case Planner.** You have a plan ready for (floods, betrayal, or bees), and you bring it up often. |
+| 94 | **Needlessly Complicated.** Every plan you suggest involves (disguises, a catapult, or a borrowed cow). |
+| 95 | **Named Moves.** You have a name for each of your (weapons, spells, or favorite punches), and you shout it every time. |
+| 96 | **Polite to Villains.** You (introduce yourself, compliment the lair, or offer a snack) before any fight. |
+| 97 | **Victory Tradition.** After every win, you (strike a pose, take a souvenir, or shake hands with whoever is still awake). |
+| 98 | **Hopelessly Lost.** You have no sense of direction, but you insist on (leading the way, holding the map, or helping strangers find the road). |
+| 99 | **Growing Legend.** Each time you retell an adventure, there are more (goblins, explosions, or cheering crowds). |
+| 100 | **Are We There Yet?** You complain about (your feet, the weather, or the walking order) all day long, but you have never once turned back. |
 
 
 
@@ -1317,7 +1473,7 @@ The following are not so much a menu to choose from as they are guidelines to in
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p30:after, .phb#p31:after { display:none; }
+   .phb#p33:after, .phb#p34:after { display:none; }
  </style>
  
 # Appendix F: House Rule Summaries
@@ -1546,7 +1702,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 \pagebreakNum
 
 <style>
-  .phb#p35:after{display:none;}
+  .phb#p38:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -1557,7 +1713,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p36:after { display:none; }
+   .phb#p39:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
