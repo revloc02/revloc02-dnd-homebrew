@@ -34,6 +34,13 @@ If you aren't sure whether something is safe, ask Forest before committing it.
 - Record what was decided and, when it isn't obvious, why. Don't record things an agent can find out by reading the files.
 - Commit each change with a clear message. Forest pushes to GitHub himself; don't push.
 
+## Checking layout in GMBinder
+
+- Test house rules layout in the unpublished GMBinder document "House Rules layout test". Don't paste over the published "revloc02 House Rules" without asking Forest.
+- Turn off "Use Default GMB Theme?" in the document settings. The file is written for the Player's Handbook theme, and a new document starts on the other one.
+- Text that doesn't fit in two columns goes into a hidden third column with no warning. After adding text to a page, check that its end still shows.
+- `.phb#pN:after` hides the footer on page N. Adding or removing a page means updating every later N.
+
 ## Git
 
 - When working through the Claude desktop app's folder access, ask for permission to delete files in the folder before running git. Without it, git can't remove its own `.lock` files, and Forest's next git command fails.
