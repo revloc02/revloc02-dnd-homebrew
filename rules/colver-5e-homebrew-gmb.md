@@ -312,6 +312,8 @@ Taking any damage while **Dying** causes **+1 Exhaustion**. A critical hit cause
 
 Any effect that would normally *stabilize* a **Dying** creature instead restores 1 hit point. Stabilization through Medicine is also possible (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
 
+\pagebreakNum
+
 ### Optional Rules
 
 **Falling Prone Instead:** When the **Dying** condition would impose **+1 Exhaustion**, the player may choose to have their character fall prone instead. This option is only available if the character hasn't already fallen prone this turn.
@@ -380,6 +382,8 @@ A Healer's Kit can be used in the following ways:
 * **Remove Exhaustion during a long rest.** As an action, expend one use and make a Medicine check (DC 23 + the target's Exhaustion Degree) to remove one additional degree of Exhaustion. Once per long rest per creature (HBR).
 * **Aid recovery from poison or disease.** Expend one use to treat a poisoned or diseased creature during downtime (see *Downtime: Recuperating*, PHB p. 187). The creature makes its recuperation saving throw with advantage (HBR).
 
+\pagebreakNum
+
 ### Healer Feat
 
 You are an able physician, capable of mending wounds quickly and getting allies back in the fight. You gain the following benefits:
@@ -435,11 +439,11 @@ Removing the automatic full heal introduces more grit into the game. Characters 
 
 </div>
 
+\pagebreakNum
+
 ### Spending a Hit Die
 
 To spend a Hit Die, roll the character's appropriate die and add their Constitution modifier, **exploding** on a maximum result (if you roll the maximum value on the die, roll it again and add the result; see Glossary). The total is applied to the purpose for which the die was spent. That Hit Die is then considered spent.
-
-\columnbreak
 
 #### Rejuvenation
 
@@ -456,6 +460,8 @@ Hit Dice can't be added to saving throws. That proved too powerful.
 **Extra movement.** Instead of adding the roll to a d20, you can Dig Deep to move right away, up to 5 feet for each point of the total. This only moves you, never an ally. It still costs a Reaction, a Hit Die, and narration.
 
 *__Example:__ Brok the Brutal Barbarian is in the thick of combat against a horde of lizardfolk. He uses Action Surge to push for more attacks, hoping to finish off the lizard king. His final attack roll comes up a 2. Convinced the fight is one hit away from over, Brok the Brutal uses his Reaction to Dig Deep, spending a Hit Die and rolling a 13 (1HD+CON) — bringing the total to 15. A hit. The lizard king falls, and the remaining lizardfolk scatter. Brok can't take attacks of opportunity as they flee since his Reaction is spent — but it was worth every bit of it.*
+
+\columnbreak
 
 ### Assisting Your Allies
 
@@ -616,7 +622,7 @@ Attempt something extraordinary. Petition the DM to try something wild and power
 
 
 <style>
-  .phb#p11:after{display:none;}
+  .phb#p14:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/sHMA5Qq.png' style='position:absolute;top:-10px;right:0px;width:814px; mix-blend-mode:multiply;' />
@@ -672,7 +678,9 @@ The following is a review of the standard Personal Characteristics.
 * **Bonds** are your character's connections to people, places, and events in the world. They tie you to your background and can inspire acts of great heroism — or lead you to act against your own interests when threatened. Whom do you care most about? What place holds special meaning? What is your most treasured possession?
 * **Flaws** are vices, compulsions, fears, or weaknesses — anything that could be exploited to bring you to ruin or cause you to act against your own interests. What enrages you? What are you terrified of? What are your vices?
 
-\columnbreak
+<img src='https://www.gmbinder.com/images/DT40zzU.jpg' style='position:absolute;bottom:38px;left:-15px;width:896px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
+
+\pagebreakNum
 
 ### Aspects
 
@@ -710,8 +718,6 @@ The DM agrees. Wren has acted on her Aspect in a way that creates tension, and s
 
 The door gives way. Behind it is a flooded cellar, and something large stirs beneath the black water. The Aspect earned the party a resource, and it also landed them in trouble. That is what a good double-edged Aspect does.
 
-
-<img src='https://www.gmbinder.com/images/DT40zzU.jpg' style='position:absolute;bottom:38px;left:-15px;width:896px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 \pagebreakNum
 
@@ -902,7 +908,7 @@ As you continue to level up, **do not** take Ability Score Improvements as liste
 
 Pre-levels never count toward any feature or ability that uses character level as part of its calculation.
 
----
+\pagebreakNum
 
 ### Example: Wren of Foresthaven
 
@@ -1240,7 +1246,7 @@ Here are some Tier 1 examples:
 
 
 
-\pagebreak
+\pagebreakNum
 
 
 
@@ -1257,6 +1263,8 @@ Assess the situation your character is in, and imagine ways to:
 * Enhance your abilities
 * Do something really heroic
 * Be Awesome!
+
+For additional combat stunts see [D&D Cinematic Stunts](https://www.dndbeyond.com/posts/203-fighting-dirty-cinematic-combat-stunts/ "Fighting Dirty: Cinematic Combat Stunts (dndbeyond)").
 
 #### Examples
 
@@ -1300,8 +1308,6 @@ The following are not so much a menu to choose from as they are guidelines to in
 * **Metamagic** – apply a metamagic effect to a spell (make it wider, longer, sticky, silent, loud, distracting, impressive, etc.)
 * **Lasso** – a creature with a rope or similar rope-like object
 
-For additional combat stunts see [D&D Cinematic Stunts](https://www.dndbeyond.com/posts/203-fighting-dirty-cinematic-combat-stunts/ "Fighting Dirty: Cinematic Combat Stunts (dndbeyond)").
-
 <img src='https://www.gmbinder.com/images/swRk6c8.jpg' style='position:absolute;bottom:30px;left:0px;width:300px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(-10deg)scaleX(-1)scaleY(1);' />
 
 
@@ -1311,7 +1317,7 @@ For additional combat stunts see [D&D Cinematic Stunts](https://www.dndbeyond.co
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p25:after { display:none; }
+   .phb#p30:after, .phb#p31:after { display:none; }
  </style>
  
 # Appendix F: House Rule Summaries
@@ -1375,6 +1381,8 @@ ___
 > - During a rest, spend **HD to regain HP**
 > - Use a **Reaction** to **spend HD as a bonus die** on an attack roll or ability check, or for **extra movement**, and **narrate it** (Dig Deep)
 > - Can spend **HD to assist** another creature
+
+\pagebreakNum
 
 ___
 > #### Medicine Skill
@@ -1538,7 +1546,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 \pagebreakNum
 
 <style>
-  .phb#p29:after{display:none;}
+  .phb#p35:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -1549,7 +1557,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p30:after { display:none; }
+   .phb#p36:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
