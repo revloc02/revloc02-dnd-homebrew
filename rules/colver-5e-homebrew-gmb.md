@@ -319,13 +319,23 @@ A **Dying** character remains conscious and can act. While **Dying**, they gain 
 
 **Death.** A **Dying** character dies if they reach Exhaustion Degree 6, or if they take damage equal to or greater than their hit point maximum.
 
-**Lingering Exhaustion.** Exhaustion remains after the **Dying** condition ends, unless the healing method specifically removes it. See *Note: Exhaustion Removal* below, and *Exhaustion* in *Conditions* (PHB p. 291) for full details.
-
-#### Stabilizing a Dying Character
+#### Stabilizing
 
 Any effect that would normally *stabilize* a **Dying** character instead restores 1 hit point, which ends the condition. A character can also be stabilized with a Medicine check or a Healer's Kit (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
 
+**Lingering Exhaustion.** However the **Dying** condition ends, the Exhaustion remains unless the healing method specifically removes it. See *Note: Exhaustion Removal* below, and *Exhaustion* in *Conditions* (PHB p. 291) for full details.
+
 \pagebreakNum
+
+### Example: Farideh at the Bridge of Ashford
+
+The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and has a choice: gain 1 degree of Exhaustion, or fall prone instead. With the giant looming over her, she refuses to go down. She takes the Exhaustion — and she is still standing.
+
+The next degree of Exhaustion won't come until the end of her turn, so she has that whole turn to do something about it. She could drink a healing potion, heal herself, or get clear of the giant. Instead, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another degree of Exhaustion, and this time falling prone can't spare her — now at Degree 2, her speed is halved. The giant swings again and connects, pushing her to Degree 3. Her attack rolls are now at Disadvantage. She is fading fast.
+
+Sensing the urgency, her companion Tam rushes to her side and uses his action to cast *Cure Wounds*, restoring 7 HP. The **Dying** condition is immediately removed. Farideh is back — bruised, exhausted, moving at half speed, and attacking with Disadvantage — but she is back. The Exhaustion won't vanish with a night's rest; the toll of nearly dying lingers. But she is alive, and the bridge still needs defending.
+
+---
 
 ### Optional Rule
 
@@ -343,29 +353,15 @@ Degrees of Exhaustion can be removed in the following ways:
 - **Healer Feat:** A character with this feat can use a Healer's Kit and a Medicine check to remove one degree during a short rest (see [Healer Feat](#dying-medicine-and-healer)) (HBR).
 - **Heroic Favor:** Spending 5 Heroic Favor removes one additional degree when a long rest or *Greater Restoration* reduces a creature's Exhaustion, up to once per rest or casting. Heroic Favor can't remove Exhaustion on its own (see [Heroic Favor](#heroic-favor)) (HBR).
 
-<div class='descriptive'>
-
-##### Exhaustion Degrees
-* 1 — Disadvantage on ability checks
-* 2 — Speed halved
-* 3 — Disadvantage on attack rolls and saving throws
-* 4 — Hit point maximum halved
-* 5 — Speed reduced to 0
-* 6 — Death
-
-Reference (PHB p. 291)
-
-</div>
-
----
-
-### Example: Farideh at the Bridge of Ashford
-
-The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and has a choice: gain 1 degree of Exhaustion, or fall prone instead. With the giant looming over her, she refuses to go down. She takes the Exhaustion — and she is still standing.
-
-The next degree of Exhaustion won't come until the end of her turn, so she has that whole turn to do something about it. She could drink a healing potion, heal herself, or get clear of the giant. Instead, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another degree of Exhaustion, and this time falling prone can't spare her — now at Degree 2, her speed is halved. The giant swings again and connects, pushing her to Degree 3. Her attack rolls are now at Disadvantage. She is fading fast.
-
-Sensing the urgency, her companion Tam rushes to her side and uses his action to cast *Cure Wounds*, restoring 7 HP. The **Dying** condition is immediately removed. Farideh is back — bruised, exhausted, moving at half speed, and attacking with Disadvantage — but she is back. The Exhaustion won't vanish with a night's rest; the toll of nearly dying lingers. But she is alive, and the bridge still needs defending.
+> #### Exhaustion Degrees
+> * 1 — Disadvantage on ability checks
+> * 2 — Speed halved
+> * 3 — Disadvantage on attack rolls and saving throws
+> * 4 — Hit point maximum halved
+> * 5 — Speed reduced to 0
+> * 6 — Death
+>
+> *Standard rules, for reference (PHB p. 291)*
 
 ---
 
@@ -617,7 +613,7 @@ Escape certain death. When your character would die, they survive against all od
 - May be used to save a familiar, animal companion, eidolon, or special mount.
 - **Cannot** be used to save other player characters or NPCs.
 
-**Example:** A fatal arrow strikes your chest. Spending 6 Heroic Favor, the DM rules it pierces your holy symbol instead, deflecting the killing blow. You go down hard — but you're alive.
+*__Example:__ A fatal arrow strikes your chest. Spending 6 Heroic Favor, the DM rules it pierces your holy symbol instead, deflecting the killing blow. You go down hard — but you're alive.*
 
 ---
 
@@ -1543,12 +1539,14 @@ ___
 > - **First Aid:** Medicine check to stabilize any creature you can touch **DC = 15 + target's Exhaustion Degree**
 > 
 > #### Exhaustion Degrees
-> * 1 - Disadvantage on ability checks
-> * 2 - Speed halved
-> * 3 - Disadvantage on attacks and saving throws
-> * 4 - Hit point maximum halved
-> * 5 - Speed reduced to zero
-> * 6 - Death
+> * 1 — Disadvantage on ability checks
+> * 2 — Speed halved
+> * 3 — Disadvantage on attack rolls and saving throws
+> * 4 — Hit point maximum halved
+> * 5 — Speed reduced to 0
+> * 6 — Death
+>
+> *Standard rules, for reference (PHB p. 291)*
 
 ___
 > #### Level Advancement Summary
