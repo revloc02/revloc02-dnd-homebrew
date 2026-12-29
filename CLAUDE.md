@@ -36,12 +36,7 @@ If you aren't sure whether something is safe, ask Forest before committing it.
 
 ## House rules version number
 
-The version is on the back page of `rules/colver-5e-homebrew-gmb.md`.
-
-- Raise the last number (1.4.0 to 1.4.1) for wording, layout and typo fixes.
-- Raise the middle number and reset the last one (1.4.1 to 1.5.0) when any rule is added, removed or changed.
-- Raise it once per batch of work, just before Forest pushes, not in every commit. Otherwise agents working at the same time collide on that line. If the unpushed commits already raised it far enough, leave it alone.
-- When you finish work on the house rules, tell Forest whether the version still needs raising.
+Every commit that changes `rules/colver-5e-homebrew-gmb.md` also raises the version on its back page. Raise the middle number if a rule changed (1.4.2 to 1.5.0), otherwise the last one (1.4.2 to 1.4.3). Decide this yourself: don't ask Forest, and don't hold or batch commits for it.
 
 ## Checking layout in GMBinder
 
