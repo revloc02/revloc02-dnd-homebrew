@@ -170,18 +170,24 @@ def anchors(path, text):
     if path.endswith("-gmb.md"):
         # GMBinder joins the headings above a heading into its anchor:
         # "# Dying" then "## Medicine and Healer" is #dying-medicine-and-healer.
-        # Worked out from the contents page of the house rules.
-        parents = []
+        # When a heading follows a deeper one, GMBinder keeps the first
+        # (level - 1) headings above it, whatever their levels. So "# Hit Dice",
+        # "> #### Summary", "### Long Rest" is #hit-dice-summary-long-rest.
+        # Headings in summary boxes count like any others. This matched every
+        # heading of the house rules in GMBinder in December 2026.
+        above, last = [], 0
         for _, line in prose(text, inline_code=True):
-            plain, quoted = HEADING.match(line), QUOTED_HEADING.match(line)
-            match = plain or quoted
+            match = HEADING.match(line) or QUOTED_HEADING.match(line)
             if match:
                 level = len(match.group(1))
-                slug = re.sub(r"[\W_]+", "-", re.sub("['\u2019]", "", heading_text(match.group(2)).lower())).strip("-")
-                above = [p for p in parents if p[0] < level]
-                found.add("-".join([p[1] for p in above] + [slug]))
-                if plain:
-                    parents = above + [(level, slug)]
+                slug = re.sub(r"[\W_]+", "-", re.sub("['\u2019&]", "", heading_text(match.group(2)).lower())).strip("-")
+                if level == last:
+                    above.pop()
+                elif level < last:
+                    del above[level - 1:]
+                above.append(slug)
+                last = level
+                found.add("-".join(above))
     else:
         seen = {}
         for _, line in prose(text, inline_code=True):

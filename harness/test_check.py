@@ -129,6 +129,12 @@ class HarnessTest(unittest.TestCase):
         self.passes(self.commit("a-gmb.md", "[x](#dying-medicine)\n# Dying\n## Medicine\n"))
         self.blocked(self.commit("a-gmb.md", "[x](#dying-medicine)\n# Dying\n## Healing\n"), "no such heading")
 
+    def test_gmbinder_counts_a_summary_box_above_a_heading(self):
+        text = "[x](#%s)\n# Hit Dice\n> #### Summary\n\n### Long Rest\n### Spending\n"
+        self.passes(self.commit("a-gmb.md", text % "hit-dice-summary-long-rest"))
+        self.passes(self.commit("a-gmb.md", text % "hit-dice-summary-spending"))
+        self.blocked(self.commit("a-gmb.md", text % "hit-dice-long-rest"), "no such heading")
+
     def test_gmbinder_needs_the_long_anchor(self):
         self.blocked(self.commit("a-gmb.md", "[x](#medicine)\n# Dying\n## Medicine\n"), "no such heading")
 

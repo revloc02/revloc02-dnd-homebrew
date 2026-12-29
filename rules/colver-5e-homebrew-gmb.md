@@ -984,7 +984,7 @@ Whenever a character scores a critical hit they do **maximum damage plus one ext
 
 #### Long Rest
 
-See [Long Rest](#hit-dice-long-rest) in the Hit Dice rules.
+See [Long Rest](#hit-dice-hit-dice-summary-long-rest) in the Hit Dice rules.
 
 #### Extended Rest
 
