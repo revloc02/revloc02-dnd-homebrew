@@ -223,7 +223,7 @@ Think of commissioning high-Rank magic like commissioning a major construction p
 
 Monsters in this world are evil. When the party faces gnolls, trolls, the undead, or the servants of dark powers, there is no question of whether fighting them is right. Defeating them makes the world a better, safer place. Players should never have to wonder whether slaying an evil monster was the wrong thing to do.
 
-Humans and the good races are rarely the enemy. Bandits, cultists, and villainous people do exist, but they are the exception, not the main opposition. Their lives still matter: a defeated person can surrender, be captured, or be brought to justice. Life and decency are worth honoring, even in a game. For example, if you slaughter bandits for loot or xp, there will almost certainly be conswquences.
+Humans and the good races are rarely the enemy. Bandits, cultists, and villainous people do exist, but they are the exception, not the main opposition. Their lives still matter: a defeated person can surrender, be captured, or be brought to justice. Life and decency are worth honoring, even in a game. For example, if you slaughter bandits for loot or xp, there will almost certainly be consequences.
 
 <div class='descriptive'>
 
