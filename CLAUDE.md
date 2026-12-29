@@ -34,6 +34,15 @@ If you aren't sure whether something is safe, ask Forest before committing it.
 - Record what was decided and, when it isn't obvious, why. Don't record things an agent can find out by reading the files.
 - Commit each change with a clear message. Forest pushes to GitHub himself; don't push.
 
+## House rules version number
+
+The version is on the back page of `rules/colver-5e-homebrew-gmb.md`.
+
+- Raise the last number (1.4.0 to 1.4.1) for wording, layout and typo fixes.
+- Raise the middle number and reset the last one (1.4.1 to 1.5.0) when any rule is added, removed or changed.
+- Raise it once per batch of work, just before Forest pushes, not in every commit. Otherwise agents working at the same time collide on that line. If the unpushed commits already raised it far enough, leave it alone.
+- When you finish work on the house rules, tell Forest whether the version still needs raising.
+
 ## Checking layout in GMBinder
 
 - Test house rules layout in the unpublished GMBinder document "House Rules layout test". Don't paste over the published "revloc02 House Rules" without asking Forest.
