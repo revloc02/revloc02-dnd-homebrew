@@ -25,7 +25,7 @@
 <div style='margin-top:25px'></div>
 <div class='wide' style='width:330px'>
 
-##### _A collection of home brew rules for player driven grittier fantasy in D&D 5E_
+##### _A collection of home brew rules for player driven grittier fantasy in D&D 5E (2014 rules)_
 
 ## [Campaign World Setting](#campaign-world-setting)
 ## [Player Etiquette](#player-etiquette)
@@ -156,6 +156,8 @@
 
 # Campaign World Setting
 
+**Edition:** These house rules are built on the **2014** D&D 5e rules, not the 2024 revision. All page references are to the 2014 books.
+
 This is a **low magic, epic fantasy** setting. Magic and magic items are rare and precious — but so are the player characters. They are exceptional individuals who will grow into legends as grand as the players can imagine.
 
 ### Adventurers are Rare
@@ -270,16 +272,18 @@ D&D is a **collaborative** game — you're here to **tell a story together**. Th
 
 # Dying
 
-These rules replace Death Saving Throws. Falling unconscious and rolling a single die each turn isn't particularly fun — it sidelines a player and turns them into a spectator. These rules keep the character **free to act and make meaningful choices** even at the brink of death, which is far more engaging. The result is a grittier game than standard 5e, but far more forgiving than older editions where 0 HP meant instant death. It adds realism without adding complexity.
+These rules replace Death Saving Throws. Falling unconscious and rolling a single die each turn isn't particularly fun — it sidelines a player and turns them into a spectator. These rules keep the character **free to act and make meaningful choices** even at the brink of death, which is far more engaging. The result is a grittier game than standard 5e (2014), but far more forgiving than older editions where 0 HP meant instant death. It adds realism without adding complexity.
+
+**These rules apply only to player characters.** Monsters and NPCs that drop to 0 hit points follow the standard rules (PHB p. 198).
 
 > #### Dying Summary
 > - Death Saves are no longer used
 > - **Dropping to 0 HP:**
 >   - Gain the **Dying** condition
 >   - Concentration is broken
->   - +1 Exhaustion
+>   - **+1 Exhaustion**, or **fall prone** instead (once per combat)
 >   - Character may **continue to take actions**
-> - **Dying** condition:
+> - **While Dying** (can't fall prone to avoid this Exhaustion):
 >   - **End of turn:** +1 Exhaustion
 >   - **Suffer Damage:** +1 Exhaustion
 >   - **Suffer Crit Hit:** +2 Exhaustion
@@ -290,45 +294,54 @@ These rules replace Death Saving Throws. Falling unconscious and rolling a singl
 
 ### Zero Hit Points
 
-When a character drops to zero hit points, they **do not fall unconscious**. Instead, they gain the **Dying** condition, concentration is broken, and they gain 1 degree of Exhaustion. **The character can still act on their turn.** Note that the *Instant Death* rule (PHB p. 197) still applies when massive damage is taken.
+When a character drops to 0 hit points, they **do not fall unconscious**. Instead, the following happens:
+
+1. They gain the **Dying** condition.
+2. Their concentration is broken.
+3. They gain **1 degree of Exhaustion**, or **fall prone** instead (once per combat).
+
+**The character can still act on their turn.** Note that the *Instant Death* rule (PHB p. 197) still applies when massive damage is taken.
+
+#### Falling Prone Instead
+
+**Once per combat**, a character who gains the **Dying** condition can fall prone instead of gaining the Exhaustion. This works only at the moment they gain the condition, not for Exhaustion gained later while **Dying**. A character who is already prone can't use this option.
 
 ### Dying Condition
 
 *The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion Degree 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
 
-**Dying** simply means a creature has 0 hit points and is not yet dead. A creature gains the **Dying** condition immediately upon dropping to 0 hit points, and loses it as soon as they regain any hit points.
+**Dying** means a character has 0 hit points and is not yet dead. The condition ends as soon as the character regains any hit points.
 
-While **Dying**, a creature suffers **+1 Exhaustion** in three circumstances: 1) immediately upon gaining the condition, 2) at the end of each of their turns, and 3) whenever they take damage.
+A **Dying** character remains conscious and can act. While **Dying**, they gain Exhaustion each time one of these happens:
 
-**Dying** creatures remain conscious. Spells like *Sleep* can still affect them.
+- **Their turn ends:** +1 Exhaustion
+- **They take damage:** +1 Exhaustion, or +2 if the damage is from a critical hit
 
-Exhaustion gained from the **Dying** condition does not automatically end when the condition is removed — it persists like any other Exhaustion unless the healing method specifically removes it. If a creature reaches Exhaustion Degree 6, it dies. See *Exhaustion* in *Conditions* (PHB p. 291) for full details.
+**Death.** A **Dying** character dies if they reach Exhaustion Degree 6, or if they take damage equal to or greater than their hit point maximum.
 
-#### Damage while Dying
+**Lingering Exhaustion.** Exhaustion remains after the **Dying** condition ends, unless the healing method specifically removes it. See *Note: Exhaustion Removal* below, and *Exhaustion* in *Conditions* (PHB p. 291) for full details.
 
-Taking any damage while **Dying** causes **+1 Exhaustion**. A critical hit causes **+2 Exhaustion**. If the damage equals or exceeds your hit point maximum, you die instantly.
+#### Stabilizing a Dying Character
 
-#### Stabilizing a Dying Creature
-
-Any effect that would normally *stabilize* a **Dying** creature instead restores 1 hit point. Stabilization through Medicine is also possible (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
+Any effect that would normally *stabilize* a **Dying** character instead restores 1 hit point, which ends the condition. A character can also be stabilized with a Medicine check or a Healer's Kit (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
 
 \pagebreakNum
 
-### Optional Rules
+### Optional Rule
 
-**Falling Prone Instead:** When the **Dying** condition would impose **+1 Exhaustion**, the player may choose to have their character fall prone instead. This option is only available if the character hasn't already fallen prone this turn.
-
-**Survivor Injury:** A creature pulled back from the brink has been through something traumatic. It may be appropriate to roll on the Lingering Injuries Table (DMG ch. 9) for any creature stabilized from the **Dying** condition.
+**Survivor Injury:** A character pulled back from the brink has been through something traumatic. It may be appropriate to roll on the Lingering Injuries Table (DMG ch. 9) for any character stabilized from the **Dying** condition.
 
 ### Note: Exhaustion Removal
 
 Degrees of Exhaustion can be removed in the following ways:
 
-- *Greater Restoration* reduces the target's Exhaustion by one degree (RAW)
-- *Potion of Vitality* removes all exhaustion (RAW)
-- Finishing a long rest reduces Exhaustion by one degree, provided the creature has eaten and drunk (RAW)
-- A Healer's Kit and a Medicine check can remove an additional degree of Exhaustion during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR)
-- Spending Heroic Favor (see [Heroic Favor](#heroic-favor)) can reduce Exhaustion (HBR)
+- **Long rest:** Finishing a long rest removes one degree, provided the creature has eaten and drunk (RAW).
+- ***Greater Restoration*:** The spell removes one degree (RAW).
+- ***Potion of Vitality*:** The potion removes all Exhaustion (RAW).
+- **Raised from the dead:** Returning to life removes one degree, so a character who died at Degree 6 returns at Degree 5 (RAW, PHB errata 2018).
+- **Healer's Kit:** One use and a Medicine check can remove one additional degree during a long rest (see [Healer's Kit](#dying-medicine-and-healer)) (HBR).
+- **Healer Feat:** A character with this feat can use a Healer's Kit and a Medicine check to remove one degree during a short rest (see [Healer Feat](#dying-medicine-and-healer)) (HBR).
+- **Heroic Favor:** Spending 5 Heroic Favor removes one additional degree when a long rest or *Greater Restoration* reduces a creature's Exhaustion, up to once per rest or casting. Heroic Favor can't remove Exhaustion on its own (see [Heroic Favor](#heroic-favor)) (HBR).
 
 <div class='descriptive'>
 
@@ -348,11 +361,23 @@ Reference (PHB p. 291)
 
 ### Example: Farideh at the Bridge of Ashford
 
-The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and 1 degree of Exhaustion — and she is still standing.
+The battle at the Bridge of Ashford has gone badly. Farideh, a tiefling warlock, takes a devastating blow from a hill giant's club and drops to 0 HP. Under normal rules she'd crumple to the ground, her turn over, her fate in the dice's hands. Instead, she gains the **Dying** condition and has a choice: gain 1 degree of Exhaustion, or fall prone instead. With the giant looming over her, she refuses to go down. She takes the Exhaustion — and she is still standing.
 
-On her turn, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another degree of Exhaustion — now at Degree 2, her speed is halved. The giant swings again and connects, pushing her to Degree 3. Her attack rolls are now at Disadvantage. She is fading fast.
+The next degree of Exhaustion won't come until the end of her turn, so she has that whole turn to do something about it. She could drink a healing potion, heal herself, or get clear of the giant. Instead, battered and bleeding, Farideh uses her action to hurl an *Eldritch Blast* at the giant, buying her allies precious seconds. But the cost is steep: at the end of her turn, she suffers another degree of Exhaustion, and this time falling prone can't spare her — now at Degree 2, her speed is halved. The giant swings again and connects, pushing her to Degree 3. Her attack rolls are now at Disadvantage. She is fading fast.
 
 Sensing the urgency, her companion Tam rushes to her side and uses his action to cast *Cure Wounds*, restoring 7 HP. The **Dying** condition is immediately removed. Farideh is back — bruised, exhausted, moving at half speed, and attacking with Disadvantage — but she is back. The Exhaustion won't vanish with a night's rest; the toll of nearly dying lingers. But she is alive, and the bridge still needs defending.
+
+---
+
+### Special Cases
+
+*Optional reading. The DM decides anything not covered here.*
+
+- **The hit that drops you:** It doesn't count as damage taken while **Dying**, even on a critical hit.
+- **Multiple hits:** Each hit on a **Dying** character causes Exhaustion separately. *Magic Missile* counts as one hit per casting.
+- **Knocked out:** If an attacker chooses to knock a character out (PHB p. 198), the character is unconscious at 1 hit point, with no **Dying** condition and no Exhaustion.
+- **"Stable at 0" effects:** If an effect would leave a character stable at 0 hit points, such as a giant spider's poison, they have 1 hit point instead. The effect's other conditions still apply.
+- **Sleep:** **Dying** characters are conscious, so spells like *Sleep* can still affect them.
 
 
 
@@ -531,7 +556,7 @@ As an incentive to push through more encounters in a single day, the DM can rewa
 >   * **Act Out of Turn** (2)
 >   * Get **Revelation** (2+)
 >   * Take an **Extra Action** (4)
->   * **Remove Exhaustion** (5)
+>   * **Remove Extra Exhaustion** with a long rest or *Greater Restoration* (5)
 >   * **Cheat Death** (6+)
 >   * **Recall** a Spell or Special Ability (Rank x2)
 >   * Something **Special** (X)
@@ -580,19 +605,19 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 	* **Impose Saving Throw Disadvantage:** Before a creature makes a **Saving Throw**, impose **Disadvantage**.
 
 * **5 Heroic Favor**
-	* **Remove Exhaustion:** Remove **one degree of Exhaustion** from yourself or another creature.
+	* **Remove Exhaustion:** When a long rest or *Greater Restoration* reduces your Exhaustion or another creature's, remove **one additional degree of Exhaustion** from that creature. This can be done only once per long rest or casting for each creature. Heroic Favor can't remove Exhaustion on its own.
 
 ---
 
 ### Cheat Death (6+ Heroic Favor)
 
-Escape certain death. The DM describes how you survive against all odds:
+Escape certain death. When your character would die, they survive against all odds instead:
 
-- Typically, you drop to **0 HP but stable**, or to **1 HP and unconscious**.
+- The player and the DM **negotiate the details** when this is invoked: how the character survives, what shape they are in, and the final cost.
 - May be used to save a familiar, animal companion, eidolon, or special mount.
 - **Cannot** be used to save other player characters or NPCs.
 
-**Example:** A fatal arrow strikes your chest. Spending 6 Heroic Favor, the DM rules it pierces your holy symbol instead, deflecting the killing blow. You collapse unconscious — but you're alive.
+**Example:** A fatal arrow strikes your chest. Spending 6 Heroic Favor, the DM rules it pierces your holy symbol instead, deflecting the killing blow. You go down hard — but you're alive.
 
 ---
 
@@ -1128,7 +1153,7 @@ ___
 * **Broken:** When a creature reaches one quarter of its hit points or less it is in the Broken state. *Narratively this means that the creature has serious injuries, broken bones, and internal damage.*
 * **Bruised:** When a creature reaches three quarters of its hit points or less it is in the Bruised state. *Narratively this means that the creature has cuts and bruises. The damage is mostly just fatigue from the strain of battle.*
 * **Degree:** Exhaustion Degree, 1 to 6. The books call it exhaustion level.
-* **DMG:** Dungeons Master's Guide.
+* **DMG:** Dungeon Master's Guide (2014).
 
 \columnbreak
 
@@ -1140,9 +1165,9 @@ ___
 * **Level:** Used alone, always character level. A class level names the class, as in "Druid level". Spells have Ranks, Exhaustion has Degrees, and dungeons have Floors.
 * **NPC:** Non-Player Character. A character that is typically controlled by the DM. Sometimes a player may control an NPC, but this a usually temporary. An NPC's inclusion in the party is almost never permanent.
 * **PC:** Player Character, a player's character. A character that is owned, run, and controlled by a player.
-* **PHB:** Player's Handbook.
+* **PHB:** Player's Handbook (2014).
 * **Rank:** Spell Rank, 1 to 9, for spells and spell slots. The books call it spell level. A *Fireball* is a Rank 3 spell and uses a Rank 3 slot or higher.
-* **RAW:** Rules As Written. This refers to the standard gameplay rules precisely as they were written.
+* **RAW:** Rules As Written. This refers to the standard 2014 gameplay rules precisely as they were written.
 
 <img src='https://www.gmbinder.com/images/LAr328o.jpg' style='position:absolute;bottom:38px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
  
@@ -1495,7 +1520,7 @@ ___
 >   * **Act Out of Turn** (2)
 >   * Get **Revelation** (2+)
 >   * Take an **Extra Action** (4)
->   * **Remove Exhaustion** (5)
+>   * **Remove Extra Exhaustion** with a long rest or *Greater Restoration* (5)
 >   * **Cheat Death** (6+)
 >   * **Recall** a Spell or Special Ability (Rank x2)
 >   * Something **Special** (X)
@@ -1506,9 +1531,9 @@ ___
 > - **Dropping to 0 HP:**
 >   - Gain the **Dying** condition
 >   - Concentration is broken
->   - +1 Exhaustion
+>   - **+1 Exhaustion**, or **fall prone** instead (once per combat)
 >   - Character may **continue to take actions**
-> - **Dying** condition:
+> - **While Dying** (can't fall prone to avoid this Exhaustion):
 >   - **End of turn:** +1 Exhaustion
 >   - **Suffer Damage:** +1 Exhaustion
 >   - **Suffer Crit Hit:** +2 Exhaustion
