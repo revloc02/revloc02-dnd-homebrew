@@ -1769,7 +1769,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.3.42
+  Version 1.4.0
 
  </div>
  
