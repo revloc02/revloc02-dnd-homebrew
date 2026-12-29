@@ -23,7 +23,7 @@
 # D&D 5e: Revloc02 House Rules
 
 <div style='margin-top:25px'></div>
-<div class='wide'>
+<div class='wide' style='width:330px'>
 
 ##### _A collection of home brew rules for player driven grittier fantasy in D&D 5E_
 
@@ -211,7 +211,7 @@ Spells above Rank 5 do still exist — they're just not quick or convenient. Rat
 Think of commissioning high-Rank magic like commissioning a major construction project: it's possible, but it takes time, resources, and coordination — and things can go wrong.
 
 
-<img src='https://www.gmbinder.com/images/vXXUhrW.png' style='position:absolute;bottom:25px;right:-60px;width:550px; mix-blend-mode:multiply;filter:brightness(100%)saturate(100%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/vXXUhrW.png' style='position:absolute;bottom:25px;right:-60px;width:410px; mix-blend-mode:multiply;filter:brightness(100%)saturate(100%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
 
 
 
@@ -616,7 +616,7 @@ Attempt something extraordinary. Petition the DM to try something wild and power
 
 ---
 
-<img src='https://www.gmbinder.com/images/kGJBrmw.jpg' style='position:absolute;bottom:15px;right:-25px;width:460px; mix-blend-mode:multiply;filter:brightness(105%)saturate(120%);transform:rotate(0deg)scaleX(-1)scaleY(1.1);' />
+<img src='https://www.gmbinder.com/images/kGJBrmw.jpg' style='position:absolute;bottom:45px;right:137px;width:180px; mix-blend-mode:multiply;filter:brightness(105%)saturate(120%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 \pagebreakNum
 
@@ -654,7 +654,7 @@ Choosing an Ancestry means selecting the racial, cultural, and societal forces t
 
 ***Ability Score Increases.*** As a result of this flexible approach, all racial Ability Score Increases may be distributed to ability scores of your choice, but no score can receive more than one increase. For example, choosing a Half-Orc ancestry lets you increase one ability score by 2 and a different ability score by 1, and a Human's six +1 increases still go to six different scores.
 
-<img src='https://www.gmbinder.com/images/NfOj7S5.jpg' style='position:absolute;bottom:0px;right:48px;width:720px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1.07)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/NfOj7S5.jpg' style='position:absolute;bottom:0px;right:83px;width:650px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1.07)scaleY(1);' />
 
 <img
    src='https://www.gmbinder.com/images/IQENPZX.png'
@@ -850,7 +850,7 @@ Rewards are negotiated with the DM. They can be as simple as XP, or as meaningfu
 
 **Completing the Quest.** The trail ends at a cultist shrine, where Wren finds Haldis's remains and her shield. She carries them back to the village for burial. The DM awards the rest of the XP and the *Sentinel* feat. Wren's player adds an Aspect, ***Hold the Line***, and marks it as a Core Aspect.
 
-<img src='https://www.gmbinder.com/images/hpAsAVH.png' style='position:absolute;bottom:20px;right:20px;width:415px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(0deg)scaleX(1.2)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/hpAsAVH.png' style='position:absolute;bottom:20px;right:20px;width:370px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(0deg)scaleX(1.2)scaleY(1);' />
 
 \pagebreakNum
 
@@ -1022,7 +1022,7 @@ When training time is completed and expenses are paid the player must roll to ad
 > - Desired-level³ gp
 > - Class Ability check + proficiency vs. DC 10 + desired level
 
-<img src='https://www.gmbinder.com/images/VNqTJZr.jpg?1' style='position:absolute;bottom:0px;left:0px;width:540px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/VNqTJZr.jpg?1' style='position:absolute;bottom:0px;left:0px;width:425px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 
 
@@ -1118,8 +1118,6 @@ Whenever the DM has to take some time to look something up or figure something o
 
 
 
-<img src='https://www.gmbinder.com/images/CmAsyUa.png' style='position:absolute;top:20px;right:10px;width:440px; mix-blend-mode:multiply;filter:brightness(110%)saturate(110%);transform:rotate(10deg)scaleX(-1)scaleY(1);' />
-
 # Appendix A: Glossary
 
 ___
@@ -1131,6 +1129,10 @@ ___
 * **Bruised:** When a creature reaches three quarters of its hit points or less it is in the Bruised state. *Narratively this means that the creature has cuts and bruises. The damage is mostly just fatigue from the strain of battle.*
 * **Degree:** Exhaustion Degree, 1 to 6. The books call it exhaustion level.
 * **DMG:** Dungeons Master's Guide.
+
+\columnbreak
+
+___
 * **Exploding:** Or Exploding Dice. This typically means that whenever the highest value on a die is rolled you can roll it again and sum the second result with the first. This continues indefinitely as long as the highest result continues to be rolled. Also worth noting is that a die can explode on any of its values, for example exploding on a 1, and thus rerolling and summing all consecutive results as long as they continue to be 1s. If the exploding value is not noted then by default it is the die's highest result that explodes.
 * **Fight Action:** The action you take to make one or more weapon or unarmed attacks. The books call it the Attack action. Each attack has its own attack roll. A 5th level Fighter takes one Fight Action to make two attacks. Casting a spell is not a Fight Action, even if the spell makes an attack.
 * **Floor:** One story of a dungeon, counted down from the entrance: Floor 1, Floor 2. The books call it dungeon level.
@@ -1464,7 +1466,7 @@ The following are not so much a menu to choose from as they are guidelines to in
 * **Metamagic** – apply a metamagic effect to a spell (make it wider, longer, sticky, silent, loud, distracting, impressive, etc.)
 * **Lasso** – a creature with a rope or similar rope-like object
 
-<img src='https://www.gmbinder.com/images/swRk6c8.jpg' style='position:absolute;bottom:30px;left:0px;width:300px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(-10deg)scaleX(-1)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/swRk6c8.jpg' style='position:absolute;bottom:30px;left:0px;width:220px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(-10deg)scaleX(-1)scaleY(1);' />
 
 
 
@@ -1559,6 +1561,8 @@ ___
 > #### Sundry House Rules
 > - Entertainment = +1 bonus to dice roll
 > - Crit = Max damage + additional damage dice roll
+
+<img src='https://www.gmbinder.com/images/CmAsyUa.png' style='position:absolute;top:180px;right:10px;width:440px; mix-blend-mode:multiply;filter:brightness(110%)saturate(110%);transform:rotate(10deg)scaleX(-1)scaleY(1);' />
  
 
 
