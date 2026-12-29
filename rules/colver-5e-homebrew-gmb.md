@@ -347,6 +347,8 @@ The next degree of Exhaustion won't come until the end of her turn, so she has t
 
 Sensing the urgency, her companion Tam rushes to her side and uses his action to cast *Cure Wounds*, restoring 7 HP. The **Dying** condition is immediately removed. Farideh is back — bruised, exhausted, moving at half speed, and attacking with Disadvantage — but she is back. The Exhaustion won't vanish with a night's rest; the toll of nearly dying lingers. But she is alive, and the bridge still needs defending.
 
+It doesn't last. The giant's club comes around again, and Farideh drops to 0 HP a second time. She is **Dying** again, and that would mean another degree of Exhaustion. But she stayed on her feet the first time, so her once-per-combat option to fall prone is still available. This time she takes it. She hits the planks hard and stays at Degree 3. On her turn, she hurls another *Eldritch Blast* from the ground, and it goes wide. Her turn ends, and nothing can spare her now: Degree 4. Two more and she is dead. Tam is at the far end of the bridge, fighting for his own life. The giant steps over her and raises its club. Farideh looks for a friendly face, any face, and shouts for help.
+
 ---
 
 ### Optional Rule
