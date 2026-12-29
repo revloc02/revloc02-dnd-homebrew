@@ -310,7 +310,7 @@ When a character drops to 0 hit points, they **do not fall unconscious**. Instea
 
 *The Dying condition means a character is on their way to death — but there are still rounds left to do something about it. Exhaustion creates urgency without removing the character's ability to act. The closer a character gets to death (Exhaustion Degree 6), the longer recovery takes — potentially multiple days to shake off the physical and mental toll. These lingering effects are intentional: a brush with death leaves a mark.*
 
-**Dying** means a character has 0 hit points and is not yet dead. The condition ends as soon as the character regains any hit points.
+**Dying** means a character has 0 hit points and is not yet dead.
 
 A **Dying** character remains conscious and can act. While **Dying**, they gain Exhaustion each time one of these happens:
 
@@ -319,9 +319,11 @@ A **Dying** character remains conscious and can act. While **Dying**, they gain 
 
 **Death.** A **Dying** character dies if they reach Exhaustion Degree 6, or if they take damage equal to or greater than their hit point maximum.
 
-#### Stabilizing
+### Stabilizing
 
-Any effect that would normally *stabilize* a **Dying** character instead restores 1 hit point, which ends the condition. A character can also be stabilized with a Medicine check or a Healer's Kit (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
+The **Dying** condition ends as soon as the character regains any hit points, whether from healing or from being stabilized.
+
+Any effect that would normally *stabilize* a **Dying** character instead restores 1 hit point. This includes a Medicine check or a Healer's Kit (see [Medicine Skill](#dying-medicine-and-healer-medicine-skill)).
 
 **Lingering Exhaustion.** However the **Dying** condition ends, the Exhaustion remains unless the healing method specifically removes it. See *Note: Exhaustion Removal* below, and *Exhaustion* in *Conditions* (PHB p. 291) for full details.
 
