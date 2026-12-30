@@ -1737,7 +1737,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
 
-**In review:** these abilities are being reworked one at a time. Only Captain, Commander, Lieutenant, Scout, and Standard-bearer are finished.
+**In review:** these abilities are being reworked one at a time. Only Captain, Commander, Lieutenant, Scout, Sergeant, and Standard-bearer are finished.
 
 ### Holding a Title
 
@@ -1763,7 +1763,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 | **Commander** | *"You see a battle. I see where everyone ought to be standing."*<br>On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep. |
 | **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
 | **Scout** | *"Three ways out. Two of them are bad."*<br>When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail. |
-| **Sergeant** | *While you are using a shield.* You anchor a shield wall. It includes you, each adjacent ally with a shield, and each ally with a shield who is adjacent to one of them. Everyone in the wall has +2 AC, and anything that would push them moves them 5 feet less. |
+| **Sergeant** | *"Shoulders in. Nobody dies in my line."*<br>Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it. |
 | **Standard-bearer** | *"If the banner falls, come and get it."*<br>Once per combat, you can raise the banner as an Action. Each officer within 60 feet can then use their Reaction to move up to their speed, ending closer to you than they started. This provokes opportunity attacks as normal. If you drop to 0 hit points and haven't raised the banner this combat, it happens immediately, without using your Action. |
 | **Wingman** | *Reaction.* Back up an ally you can see and give them advantage on a Charisma check. You can do this a number of times equal to your CHA, and regain all uses after a long rest. |
 
@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.10.0
+  Version 1.11.0
 
  </div>
  
