@@ -1737,7 +1737,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
 
-**In review:** these abilities are being reworked one at a time. Only Commander and Lieutenant are finished.
+**In review:** these abilities are being reworked one at a time. Only Commander, Lieutenant, and Standard-bearer are finished.
 
 ### Holding a Title
 
@@ -1764,7 +1764,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 | **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
 | **Scout** | *Action.* Signal every ally who can hear you. On their next turn, each of them can Dash, Disengage, or Hide as a Bonus Action. |
 | **Sergeant** | *While you are using a shield.* You anchor a shield wall. It includes you, each adjacent ally with a shield, and each ally with a shield who is adjacent to one of them. Everyone in the wall has +2 AC, and anything that would push them moves them 5 feet less. |
-| **Standard-bearer** | *When an enemy's attack drops you to 0 hit points.* Every officer within 60 feet can use their Reaction to move up to their speed. |
+| **Standard-bearer** | *"If the banner falls, come and get it."*<br>Once per combat, you can raise the banner as an Action. Each officer within 60 feet can then use their Reaction to move up to their speed, ending closer to you than they started. This provokes opportunity attacks as normal. If you drop to 0 hit points and haven't raised the banner this combat, it happens immediately, without using your Action. |
 | **Wingman** | *Reaction.* Back up an ally you can see and give them advantage on a Charisma check. You can do this a number of times equal to your CHA, and regain all uses after a long rest. |
 
 \pagebreakNum
@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.7.0
+  Version 1.8.0
 
  </div>
  
