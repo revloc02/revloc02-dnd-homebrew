@@ -1739,7 +1739,7 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Only the Command titles and Bodyguard are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command titles, Bodyguard, and Weaponmaster are finished.
 
 ### Holding a Title
 
@@ -1776,7 +1776,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 | Title | Ability |
 |:---|:---|
 | **Bodyguard** | *"Better me than them."*<br>When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. |
-| **Weaponmaster** | Your drills pay off for everyone. When an officer rolls damage for a weapon attack, every 1 on the dice counts as a 2. |
+| **Weaponmaster** | *"It wasn't a bad hit. Look where his feet are."*<br>When an officer within 30 feet of you hits with a weapon attack and rolls a 1 on any of the weapon's own damage dice, you can call out an opening. Choose one: the enemy is moved 5 feet in any direction you like, if it is Large or smaller, or the officer can immediately move up to 10 feet. Neither provokes opportunity attacks. This works once per attack, and your own attacks count. |
 | **Weaponsmith** | *During a long rest.* Hone one weapon. It scores a critical hit on a roll 1 lower than usual (19–20 instead of 20, for example). The edge lasts for a number of attacks equal to your level. |
 
 #### Care
@@ -1847,7 +1847,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.14.0
+  Version 1.15.0
 
  </div>
  
