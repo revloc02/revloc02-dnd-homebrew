@@ -1777,7 +1777,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 |:---|:---|
 | **Bodyguard** | *"Better me than them."*<br>When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. |
 | **Weaponmaster** | *"It wasn't a bad hit. Look where his feet are."*<br>When an officer within 30 feet of you hits with a weapon attack and rolls a 1 on any of the weapon's own damage dice, you can call out an opening. Choose one: the enemy is moved 5 feet in any direction you like, if it is Large or smaller, or the officer can immediately move up to 10 feet. Neither provokes opportunity attacks. This works once per attack, and your own attacks count. |
-| **Weaponsmith** | *"That edge is good for one perfect cut. Don't waste it on a goblin."*<br>During a long rest, you can hone one weapon. Once before your next long rest, when an officer hits with that weapon, they can spend its edge to turn the hit into a critical hit. |
+| **Weaponsmith** | *"That edge is good for one perfect cut. Don't waste it on a goblin."*<br>During a long rest, you can hone a number of weapons equal to your proficiency bonus. Each holds one edge until your next long rest. When an officer hits with a honed weapon, they can spend its edge to turn the hit into a critical hit. |
 
 #### Care
 
@@ -1847,7 +1847,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.16.0
+  Version 1.17.0
 
  </div>
  

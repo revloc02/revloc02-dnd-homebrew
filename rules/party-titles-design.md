@@ -100,8 +100,8 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Why it changed:** It was weak at every level, counting attacks was a chore, and nobody had a decision after camp.
 - **Why this version:** The smith chooses whose weapon gets the edge, and the wielder chooses when to spend it.
 - **Turned down:** Making the weapon dull afterward, so it couldn't score critical hits. It should just go back to normal. Counting only the weapon's own dice, because a Rogue using it with Sneak Attack is fine.
-- **One weapon:** With a full critical hit and no penalty, the number of weapons is the limit.
-- **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice.
+- **How many:** Weapons equal to your proficiency bonus, one edge each. Over 6 to 8 fights a day, that is less than one critical hit per fight. A single weapon per rest was more cautious than it needed to be.
+- **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice. If one character carries several honed weapons, allow one per officer.
 
 ## Not Yet Reviewed
 
@@ -123,4 +123,11 @@ The appendix still shows the first draft of these. The notes are from a first pa
 
 ## Prototypes
 
-Worked-out versions that are waiting for approval. None right now.
+Worked-out versions that aren't approved. Some may suit a different title.
+
+### The charge (written for Chaplain)
+
+Once per combat, right after initiative is rolled, you can give one willing officer a charge: a brave deed to do before the fight ends. The DM must agree that it's risky enough. If they do it, add 2 Heroic Favor to the pool. If they don't, remove 1. The deed can't also earn Heroic Favor in the usual way.
+
+- **For it:** It builds on Heroic Favor and sends people into danger on the map.
+- **Against it:** The Chaplain's original spell already works and is about the right strength.
