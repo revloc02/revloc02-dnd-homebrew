@@ -103,14 +103,21 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **How many:** Weapons equal to your proficiency bonus, one edge each. Over 6 to 8 fights a day, that is less than one critical hit per fight. A single weapon per rest was more cautious than it needed to be.
 - **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice. If one character carries several honed weapons, allow one per officer.
 
+### Chaplain
+
+- **Before:** One Rank 1 spell from the Cleric or Paladin list, cast for free once per long rest.
+- **Why it changed:** Very little did, because it already worked. It resembles the *Magic Initiate* feat, and that is fine.
+- **Choosing daily:** The first version didn't say when the spell was chosen. Picking one after each long rest gives a real decision.
+- **WIS for everyone:** Characters who can't cast spells need an ability named.
+- **Turned down:** Replacing the spell with the charge (see Prototypes), because the original was already about the right strength.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Chaplain | About right. Needs a spellcasting ability named. |
-| Chef | Too strong. Each of the ten portions restores hit points, so each one ends Dying. |
+| Chef | Each of the ten portions can end Dying. That looked too strong at first, but a Healer's Kit already does the same, ten times, with no check. |
 | Conservator | Weak. The name may not fit the company. |
 | Medic and Surgeon | They do the same thing, and Surgeon is never worse. Both are easier and heal more than stabilizing someone in the Dying rules. One idea is Medic for combat and Surgeon for removing Exhaustion during rests. |
 | Annalist | Doubling an attack's damage every round is too strong. |

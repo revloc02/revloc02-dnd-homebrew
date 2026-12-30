@@ -1739,7 +1739,7 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Only the Command and Arms titles are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command and Arms titles and Chaplain are finished.
 
 ### Holding a Title
 
@@ -1783,7 +1783,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 | Title | Ability |
 |:---|:---|
-| **Chaplain** | *Once per long rest.* Choose a Rank 1 spell from the Cleric or Paladin list when you take this title. You can cast it without using a spell slot. |
+| **Chaplain** | *"I'll say a word for you. Try to deserve it."*<br>When you finish a long rest, choose a Rank 1 spell from the Cleric or Paladin list. You can cast it once before your next long rest without using a spell slot. WIS is your spellcasting ability for it. |
 | **Chef** | *Once per long rest.* Spend 1 hour cooking up to ten portions, which stay good for 24 hours. Eating one takes an Action and restores hit points equal to your proficiency bonus. |
 | **Conservator** | *Reaction, once per long rest.* Steady a character you can see, giving them advantage on a Wisdom saving throw. |
 | **Medic** | *Action.* Treat an adjacent ally in the thick of a fight. Make a Medicine check (DC 13, +2 for each enemy within 5 feet of you or your patient). On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
@@ -1847,7 +1847,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.17.0
+  Version 1.18.0
 
  </div>
  
