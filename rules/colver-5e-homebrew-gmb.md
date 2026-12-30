@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.6.0
+  Version 1.6.1
 
  </div>
  
@@ -1873,7 +1873,6 @@ Contact: https://github.com/revloc02
  ##### Special Thanks
 
  * to 8bagels for endlessly discussing rules with me
- * to Matt Colville for the idea behind Party Titles
  * to myself for all the proofreading and for generally being awesome
  * to my family for playing D&D with me and for helping to play test these rules
  * to the author of the Deeper Darkness GM Binder, which is the basis of this work
