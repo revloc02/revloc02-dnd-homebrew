@@ -1737,7 +1737,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
 
-**In review:** these abilities are being reworked one at a time. Only the Command titles are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command titles and Bodyguard are finished.
 
 ### Holding a Title
 
@@ -1773,7 +1773,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 
 | Title | Ability |
 |:---|:---|
-| **Armorist** | Pick an enemy next to you. As long as it stays next to you, it has disadvantage on any attack that doesn't target you. |
+| **Bodyguard** | *"Better me than them."*<br>When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. |
 | **Weaponmaster** | Your drills pay off for everyone. When an officer rolls damage for a weapon attack, every 1 on the dice counts as a 2. |
 | **Weaponsmith** | *During a long rest.* Hone one weapon. It scores a critical hit on a roll 1 lower than usual (19–20 instead of 20, for example). The edge lasts for a number of attacks equal to your level. |
 
@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.12.0
+  Version 1.13.0
 
  </div>
  
