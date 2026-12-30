@@ -1737,7 +1737,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
 
-**In review:** these abilities are being reworked one at a time. Only Commander is finished.
+**In review:** these abilities are being reworked one at a time. Only Commander and Lieutenant are finished.
 
 ### Holding a Title
 
@@ -1761,7 +1761,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 |:---|:---|
 | **Captain** | *Action.* You call an opening, and one ally immediately makes a melee attack. It costs that ally nothing. |
 | **Commander** | *"You see a battle. I see where everyone ought to be standing."*<br>On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep. |
-| **Lieutenant** | *Reaction, when an officer rolls initiative.* Choose two officers. They trade initiative results. |
+| **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
 | **Scout** | *Action.* Signal every ally who can hear you. On their next turn, each of them can Dash, Disengage, or Hide as a Bonus Action. |
 | **Sergeant** | *While you are using a shield.* You anchor a shield wall. It includes you, each adjacent ally with a shield, and each ally with a shield who is adjacent to one of them. Everyone in the wall has +2 AC, and anything that would push them moves them 5 feet less. |
 | **Standard-bearer** | *When an enemy's attack drops you to 0 hit points.* Every officer within 60 feet can use their Reaction to move up to their speed. |
@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.6.1
+  Version 1.7.0
 
  </div>
  
