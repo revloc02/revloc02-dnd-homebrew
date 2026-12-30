@@ -38,6 +38,18 @@ If you aren't sure whether something is safe, ask Forest before committing it.
 
 Every commit that changes `rules/colver-5e-homebrew-gmb.md` also raises the version on its back page. Raise the middle number if a rule changed (1.4.2 to 1.5.0), otherwise the last one (1.4.2 to 1.4.3). Decide this yourself: don't ask Forest, and don't hold or batch commits for it.
 
+## Party Titles (Appendix H) review
+
+Forest is reworking the titles one at a time, with a line of flavor text for each. The line at the top of the appendix says which are finished. Balance and clear rules come first; new or renamed titles come after. Principles he set:
+
+- Aim for about half a feat. It's a judgment call.
+- Any class must get some benefit. Favoring some classes is fine.
+- Prefer tactical abilities that reward movement and position on the grid. This isn't required.
+- Prefer mechanics other D&D features don't already have. Some similarity is fine. Ideas from other games, such as Draw Steel, are welcome, in our own words.
+- Each title should give players interesting choices.
+
+Commander is the baseline: its cost is your own movement. If giving away full speed proves too strong in play, cap it at half.
+
 ## Checking layout in GMBinder
 
 - Test house rules layout in the unpublished GMBinder document "House Rules layout test". Don't paste over the published "revloc02 House Rules" without asking Forest.
