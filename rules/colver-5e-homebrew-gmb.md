@@ -1737,7 +1737,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
 
-**In review:** these abilities are being reworked one at a time. Only Commander, Lieutenant, Scout, and Standard-bearer are finished.
+**In review:** these abilities are being reworked one at a time. Only Captain, Commander, Lieutenant, Scout, and Standard-bearer are finished.
 
 ### Holding a Title
 
@@ -1759,7 +1759,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 
 | Title | Ability |
 |:---|:---|
-| **Captain** | *Action.* You call an opening, and one ally immediately makes a melee attack. It costs that ally nothing. |
+| **Captain** | *"On my mark. Not before, and gods help you, not after."*<br>Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers. |
 | **Commander** | *"You see a battle. I see where everyone ought to be standing."*<br>On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep. |
 | **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
 | **Scout** | *"Three ways out. Two of them are bad."*<br>When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail. |
@@ -1845,7 +1845,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.9.0
+  Version 1.10.0
 
  </div>
  
