@@ -48,7 +48,8 @@
 ## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
 ## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
 ## [Appendix G: Dynamic Initiative](#appendix-g-dynamic-initiative)
-####    [Credits](#dynamic-initiative-lifecycle-credits)
+## [Appendix H: Party Titles](#appendix-h-party-titles)
+####    [Credits](#appendix-h-party-titles-credits)
 
 </div>
 
@@ -1732,8 +1733,79 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 \pagebreakNum
 
+# Appendix H: Party Titles
+
+Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
+
+### Holding a Title
+
+* Each character holds **one title**, and no two characters hold the same one.
+* The party decides together who holds which title, subject to DM approval.
+* Titles can be traded or changed during an [Extended Rest](#sundry-house-rules-resting-extended-rest).
+* An **officer** is any player character who holds a title.
+* An ability with no limit listed can be used as often as you can pay its cost. An ability with no cost listed is always in effect.
+
+<div class='descriptive'>
+
+**DM Note:** Titles work best when they match what a character already does. Let the player explain why the job is theirs.
+
+</div>
+
+\columnbreak
+
+#### Command
+
+| Title | Ability |
+|:---|:---|
+| **Captain** | *Action.* You call an opening, and one ally immediately makes a melee attack. It costs that ally nothing. |
+| **Commander** | *Bonus Action.* Give an order to another officer. That officer immediately moves up to their speed or makes one melee attack. |
+| **Lieutenant** | *Reaction, when an officer rolls initiative.* Choose two officers. They trade initiative results. |
+| **Scout** | *Action.* Signal every ally who can hear you. On their next turn, each of them can Dash, Disengage, or Hide as a Bonus Action. |
+| **Sergeant** | *While you are using a shield.* You anchor a shield wall. It includes you, each adjacent ally with a shield, and each ally with a shield who is adjacent to one of them. Everyone in the wall has +2 AC, and anything that would push them moves them 5 feet less. |
+| **Standard-bearer** | *When an enemy's attack drops you to 0 hit points.* Every officer within 60 feet can use their Reaction to move up to their speed. |
+| **Wingman** | *Reaction.* Back up an ally you can see and give them advantage on a Charisma check. You can do this a number of times equal to your CHA, and regain all uses after a long rest. |
+
+\pagebreakNum
+
+#### Arms
+
+| Title | Ability |
+|:---|:---|
+| **Armorist** | Pick an enemy next to you. As long as it stays next to you, it has disadvantage on any attack that doesn't target you. |
+| **Weaponmaster** | Your drills pay off for everyone. When an officer rolls damage for a weapon attack, every 1 on the dice counts as a 2. |
+| **Weaponsmith** | *During a long rest.* Hone one weapon. It scores a critical hit on a roll 1 lower than usual (19–20 instead of 20, for example). The edge lasts for a number of attacks equal to your level. |
+
+#### Care
+
+| Title | Ability |
+|:---|:---|
+| **Chaplain** | *Once per long rest.* Choose a Rank 1 spell from the Cleric or Paladin list when you take this title. You can cast it without using a spell slot. |
+| **Chef** | *Once per long rest.* Spend 1 hour cooking up to ten portions, which stay good for 24 hours. Eating one takes an Action and restores hit points equal to your proficiency bonus. |
+| **Conservator** | *Reaction, once per long rest.* Steady a character you can see, giving them advantage on a Wisdom saving throw. |
+| **Medic** | *Action.* Treat an adjacent ally in the thick of a fight. Make a Medicine check (DC 13, +2 for each enemy within 5 feet of you or your patient). On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
+| **Surgeon** | *Action.* Treat an adjacent ally. Make a Medicine check (DC 13). On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
+
+\columnbreak
+
+#### Lore
+
+| Title | Ability |
+|:---|:---|
+| **Annalist** | *Action.* Search the company's records for an enemy's weakness. Make a History check (DC 8 + the enemy's CR). On a success, choose an ally. The enemy is vulnerable to the damage of that ally's next attack against it. |
+| **Staff Arcanist** | *During a long rest, once per day.* Research a Sorcerer, Warlock, or Wizard spell of any Rank. Make an Arcana check (DC 15 + the spell's Rank). On a success, the spell joins your prepared spells in the morning. |
+| **Staff Sorcerer** | *During a long rest.* Study one spell you know that grows stronger in a higher slot. Until your next long rest, it is cast as if the slot you spend were one Rank higher. |
+
+#### Supplies
+
+| Title | Ability |
+|:---|:---|
+| **Stable Master** | *During a long rest.* Tend a number of the party's mounts equal to your WIS. For the next day, each has +10 feet of speed and +1 to its attack rolls. |
+| **Treasurer** | You know what things are worth. The party earns 10% more gp when it sells treasure. |
+
+\pagebreakNum
+
 <style>
-  .phb#p38:after{display:none;}
+  .phb#p40:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -1744,7 +1816,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p39:after { display:none; }
+   .phb#p41:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
@@ -1771,7 +1843,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.4.1
+  Version 1.5.0
 
  </div>
  
