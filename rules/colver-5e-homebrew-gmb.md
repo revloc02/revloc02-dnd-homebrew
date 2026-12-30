@@ -1735,7 +1735,9 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
 # Appendix H: Party Titles
 
-Every member of a well-run party has a job. These titles give each job a name and one small ability to go with it, on top of whatever the character's class already does. Titles are **optional**. Use them if the party thinks of itself as an organized company.
+The party is a mercenary company, and a title is a job in it. Each title comes with one small ability, on top of whatever the character's class already does. The abilities work because the company has drilled together. Titles are **optional**.
+
+Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
 **In review:** these abilities are being reworked one at a time. Only the Command titles and Bodyguard are finished.
 
@@ -1749,7 +1751,7 @@ Every member of a well-run party has a job. These titles give each job a name an
 
 <div class='descriptive'>
 
-**DM Note:** Titles work best when they match what a character already does. Let the player explain why the job is theirs.
+**DM Note:** A good time to hand out titles is when the party founds its company and picks a name and a banner. Titles work best when they match what a character already does. Let the player explain why the job is theirs.
 
 </div>
 
@@ -1761,11 +1763,11 @@ Every member of a well-run party has a job. These titles give each job a name an
 |:---|:---|
 | **Captain** | *"On my mark. Not before, and gods help you, not after."*<br>Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers. |
 | **Commander** | *"You see a battle. I see where everyone ought to be standing."*<br>On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep. |
+| **Envoy** | *"What my friend is trying to say is..."*<br>Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation. |
 | **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
 | **Scout** | *"Three ways out. Two of them are bad."*<br>When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail. |
 | **Sergeant** | *"Shoulders in. Nobody dies in my line."*<br>Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it. |
 | **Standard-bearer** | *"If the banner falls, come and get it."*<br>Once per combat, you can raise the banner as an Action. Each officer within 60 feet can then use their Reaction to move up to their speed, ending closer to you than they started. This provokes opportunity attacks as normal. If you drop to 0 hit points and haven't raised the banner this combat, it happens immediately, without using your Action. |
-| **Wingman** | *"What my friend is trying to say is..."*<br>Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation. |
 
 \pagebreakNum
 
@@ -1845,7 +1847,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.13.0
+  Version 1.14.0
 
  </div>
  
