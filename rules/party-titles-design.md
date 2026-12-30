@@ -1,0 +1,118 @@
+# Party Titles: Design Notes
+
+Why the titles in Appendix H of the [house rules](colver-5e-homebrew-gmb.md) work the way they do. The appendix holds the rules. This file holds the reasons, the versions we turned down, and the drafts that aren't approved yet. If the two disagree, the appendix is right.
+
+## Principles
+
+- **About half a feat.** A title is free, on top of the free feat at 1st level. This is a judgment call.
+- **Any class gets some benefit.** Favoring some classes is fine.
+- **Favor the grid.** Reward movement and good positioning. Not every title has to.
+- **Favor the unusual.** Prefer mechanics other D&D features don't have. Some similarity is fine, and so are ideas adapted from other games.
+- **Create choices.** A title should give players an interesting decision, not a number to remember.
+- **Charge something real.** Movement, a Reaction, hit points, or risk usually works better than counting uses per rest.
+
+## Theme
+
+The party is a mercenary company, and a title is a job in it. This explains why the abilities work (the company has drilled together), fits a world where adventurers are rare, and gives the party a name and a banner.
+
+The test for a name is: would a mercenary company have someone with this job? Titles are jobs and not ranks over other players, so no title lets one player control another's character.
+
+## Approved
+
+### Captain
+
+- **Before:** An Action gave one ally a free melee attack.
+- **Why it changed:** The best choice was almost always the hardest hitter, and it cost that ally nothing. A Rogue could Sneak Attack twice a round.
+- **Why this version:** Good positioning turns one attack into a chain. Everyone who joins pays a Reaction.
+- **Turned down:** Giving up one of your own attacks from the Fight Action, because it shut out most casters. A smaller version every round (one attack, one push, no chain), because a big moment suits the Captain.
+- **Watch for:** If attacks hit two times in three, three officers in place average about two attacks. That is why it is once per combat.
+
+### Commander
+
+- **Before:** A Bonus Action let another officer move or make a melee attack.
+- **Why it changed:** It did the Captain's job for less, every round.
+- **Why this version:** The cost is your own movement, so every foot you give is one you don't use. Commander handles position and Captain handles attacks.
+- **Turned down:** A Bonus Action that let an officer spend their Reaction to move. Too close to existing features, and it cost the Commander little.
+- **Dig Deep:** That movement can't be given away, because the Dig Deep rule says it never moves an ally.
+- **Watch for:** An archer or caster who never needs to move and gives away full speed every round. If that is too strong, cap it at half speed.
+
+### Envoy
+
+- **Before:** Called Wingman. A Reaction gave an ally advantage on a Charisma check, a number of times equal to your CHA.
+- **Why it changed:** The Help action already gives advantage, and a character with +0 CHA got no uses.
+- **Why this version:** You step in after a failure and take the blame if it gets worse, so using it is a risk. It is social on purpose.
+- **Name:** Wingman sounded like a fighter pilot.
+
+### Lieutenant
+
+- **Before:** A Reaction, when initiative was rolled, swapped two officers' results.
+- **Why it changed:** It was one decision at the start of a fight and then nothing.
+- **Why this version:** It works at the start of any round. The Reaction is a real cost after the first round: you must have saved it since your last turn, and you don't get it back until your next one.
+- **Turned down:** Requiring the two officers to be adjacent. Too strict, because they would rarely line up when the trade was wanted.
+- **Watch for:** Bookkeeping, and "until your next turn" effects that stretch or shrink when turns move.
+
+### Scout
+
+- **Before:** An Action let allies who could hear you Dash, Disengage, or Hide as a Bonus Action.
+- **Why it changed:** Standing still and shouting isn't scouting, and Rogues already had all three.
+- **Why this version:** The Scout goes first and takes the risk, and everyone else follows safely.
+- **Dig Deep:** It works with the trail. The Scout can use it to make the trail longer, and officers can use it to move along the trail between turns.
+- **Watch for:** It can switch off opportunity attacks for the whole party. If that is too strong, cut that part first and keep the difficult terrain benefit.
+
+### Sergeant
+
+- **Before:** While you used a shield, a line of adjacent shield users had +2 AC and were pushed 5 feet less.
+- **Why it changed:** It was always on, did nothing for parties without shields, and +2 AC for several people is a lot in a low magic setting.
+- **Why this version:** The line shares the pain. No damage disappears, it only moves. It can protect a Dying officer, which suits the Dying rules.
+- **Turned down:** The same bonus at +1 AC, because it still gave nobody a decision.
+- **The line:** Any unbroken chain of adjacent officers, diagonals included, with no limit on length. The formation will be rare, so it should pay off when players choose it.
+- **Resistances:** The target's apply before the split and nobody else's apply after it. Otherwise a raging Barbarian would halve everyone's damage.
+
+### Standard-bearer
+
+- **Before:** When an enemy's attack dropped you, officers within 60 feet could use a Reaction to move up to their speed.
+- **Why it changed:** In many fights it never happened, and the player never chose when it did.
+- **Why this version:** You can raise the banner by choice, or fall and have it raised for free, but only once per combat. That gives you a reason to hold it back.
+- **Closer to you:** Officers must end closer than they started, so where the Standard-bearer stands matters.
+- **Turned down:** Letting a fall always raise the banner, even if it had been used. Stronger, but it removed the reason to wait.
+
+### Bodyguard
+
+- **Before:** Called Armorist. A chosen enemy next to you had disadvantage on attacks that didn't include you.
+- **Why it changed:** It was free and always on, and close to an existing Fighter feature.
+- **Why this version:** You pay only when it works. Each attack you hinder gives a later attack against you advantage.
+- **Turned down:** Giving the enemy advantage against you up front, because it could walk away and you had paid for nothing. An effect that lasted wherever the enemy went, because position stopped mattering. Using a Reaction to follow the enemy, because fast and flying enemies escaped it.
+- **Within your reach:** Usually 5 feet, but it rewards reach weapons.
+- **Name:** An armorist mends armor.
+
+### Weaponmaster
+
+- **Before:** Officers treated every 1 on weapon damage as a 2.
+- **Why it changed:** It added almost nothing, had to be remembered on every roll, and gave nobody a decision.
+- **Why this version:** It keeps the idea that 1s matter, and turns a weak hit into movement. The Weaponmaster makes the call, and has to be within 30 feet to do it.
+- **Turned down:** Rerolling 1s. A better number, but still no decision.
+- **How often:** On a hit, about 25% with 1d4, 17% with 1d6, 13% with 1d8, 8% with 1d12, and 31% with 2d6. Light weapons get more out of it on purpose.
+- **Watch for:** High-level parties with many attacks, where it could slow play down.
+
+## Not Yet Reviewed
+
+The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
+
+| Title | First impression |
+|:---|:---|
+| Weaponsmith | Weak, and counting attacks is a chore. |
+| Chaplain | About right. Needs a spellcasting ability named. |
+| Chef | Too strong. Each of the ten portions restores hit points, so each one ends Dying. |
+| Conservator | Weak. The name may not fit the company. |
+| Medic and Surgeon | They do the same thing, and Surgeon is never worse. Both are easier and heal more than stabilizing someone in the Dying rules. One idea is Medic for combat and Surgeon for removing Exhaustion during rests. |
+| Annalist | Doubling an attack's damage every round is too strong. |
+| Staff Arcanist | Unclear for anyone who doesn't prepare spells. Should probably stop at Rank 5 to fit Epic 10. |
+| Staff Sorcerer | Unclear how often it applies, and useless to non-casters. Shares its name with a class. |
+| Stable Master | Weak, and depends on having mounts. |
+| Treasurer | About right, but there is no choice in it. |
+
+**Possible additions:** Quartermaster, Navigator.
+
+## Prototypes
+
+Worked-out versions that are waiting for approval. None right now.

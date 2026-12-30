@@ -4,7 +4,7 @@
 
 House rules, lore, NPCs and mini-games for D&D 5e, by Forest Colver (revloc02).
 
-- `rules/`: the Revloc02 House Rules, a template for turning ordinary monsters into bosses, and easy questions for finding out who a character is
+- `rules/`: the Revloc02 House Rules, a template for turning ordinary monsters into bosses, design notes for the party titles, and easy questions for finding out who a character is
 - `lysk/`: "Lore You Should Know" handouts for players
 - `npc/`: characters and monsters with their own stories
 - `minigames/`: contests to run at the table
