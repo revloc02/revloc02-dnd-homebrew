@@ -94,13 +94,21 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **How often:** On a hit, about 25% with 1d4, 17% with 1d6, 13% with 1d8, 8% with 1d12, and 31% with 2d6. Light weapons get more out of it on purpose.
 - **Watch for:** High-level parties with many attacks, where it could slow play down.
 
+### Weaponsmith
+
+- **Before:** One weapon scored critical hits on a roll 1 lower than usual, for a number of attacks equal to your level.
+- **Why it changed:** It was weak at every level, counting attacks was a chore, and nobody had a decision after camp.
+- **Why this version:** The smith chooses whose weapon gets the edge, and the wielder chooses when to spend it.
+- **Turned down:** Making the weapon dull afterward, so it couldn't score critical hits. It should just go back to normal. Counting only the weapon's own dice, because a Rogue using it with Sneak Attack is fine.
+- **One weapon:** With a full critical hit and no penalty, the number of weapons is the limit.
+- **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Weaponsmith | Weak, and counting attacks is a chore. |
 | Chaplain | About right. Needs a spellcasting ability named. |
 | Chef | Too strong. Each of the ten portions restores hit points, so each one ends Dying. |
 | Conservator | Weak. The name may not fit the company. |
