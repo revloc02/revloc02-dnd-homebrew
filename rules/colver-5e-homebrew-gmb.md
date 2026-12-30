@@ -552,7 +552,7 @@ As an incentive to push through more encounters in a single day, the DM can rewa
 >   * **Momentum** — more encounters per day
 >   * DM's decision
 > * Heroic Favor can be used to:
->   * Get **Advantage** (1)
+>   * Get **Advantage** (1), or on a saving throw (3)
 >   * Do a **Stunt** (1+)
 >   * **Act Out of Turn** (2)
 >   * Get **Revelation** (2+)
@@ -581,7 +581,7 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 ### Heroic Favor Options
 
 * **1 Heroic Favor**
-	* **Advantage:** Gain Advantage on any attack roll, saving throw, or ability check.
+	* **Advantage:** Gain Advantage on any attack roll or ability check. A saving throw costs 3.
 	* **Reroll:** Reroll a damage roll using **1 or 2 dice** (e.g., 1d8, 2d6). You must keep the new result, even if it's worse.
 	* **Stunt (1+ Heroic Favor):** Declare a **Stunt** to modify any action with flair or extraordinary effect.
 		- Must be declared before attempting the action.
@@ -598,6 +598,7 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 	* **Revelation (2+ Heroic Favor):** If the party is stuck, spend **2 or more Heroic Favor** to request a helpful clue or hint from the DM. If no clue is available, some or all points may be refunded. Intended for significant narrative moments.
 
 * **3 Heroic Favor**
+	* **Saving Throw Advantage:** Gain Advantage on a **Saving Throw**.
 	* **Reroll 7+ Damage Dice or Saving Throw:** Reroll a damage roll using **7 or more dice**, or reroll a **Saving Throw**. You must keep the new result.
 	* **Impose Attack Roll Disadvantage:** Before a creature makes an **Attack Roll**, impose **Disadvantage**.
 
@@ -1516,7 +1517,7 @@ ___
 >   * **Momentum** — more encounters per day
 >   * DM's decision
 > * Heroic Favor can be used to:
->   * Get **Advantage** (1)
+>   * Get **Advantage** (1), or on a saving throw (3)
 >   * Do a **Stunt** (1+)
 >   * **Act Out of Turn** (2)
 >   * Get **Revelation** (2+)
@@ -1847,7 +1848,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.19.0
+  Version 1.20.0
 
  </div>
  
