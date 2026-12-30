@@ -111,13 +111,22 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **WIS for everyone:** Characters who can't cast spells need an ability named.
 - **Turned down:** Replacing the spell with the charge (see Prototypes), because the original was already about the right strength.
 
+### Chef
+
+- **Before:** Ten portions, each eaten as an Action to regain hit points equal to your proficiency bonus.
+- **Why it changed:** The balance was fine, but there was little to decide.
+- **Mixed batch:** A whole batch of one kind made anything but healing a bad deal. With a mix, each kind only has to be worth one snack.
+- **Six at double strength:** About the same total healing as ten, in fewer and better snacks. Potions cost money and snacks don't, so there should be fewer of them.
+- **Bonus Action to eat, Action to feed:** The same as our potion rule.
+- **Turned down:** Making a Dying character spend an Action to eat. The Dying rules already handle it. Dropping to 0 hit points still costs a degree of Exhaustion each time after the one fall prone, so snacks can't keep someone going forever. Speed for a full minute was too strong, and advantage lasting an hour was too long.
+- **Watch for:** Everyone baking only hearty snacks. If so, raise the speed on spicy ones first.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Chef | Each of the ten portions can end Dying. That looked too strong at first, but a Healer's Kit already does the same, ten times, with no check. |
 | Conservator | Weak. The name may not fit the company. |
 | Medic and Surgeon | They do the same thing, and Surgeon is never worse. Both are easier and heal more than stabilizing someone in the Dying rules. One idea is Medic for combat and Surgeon for removing Exhaustion during rests. |
 | Annalist | Doubling an attack's damage every round is too strong. |
