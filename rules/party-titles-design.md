@@ -1,6 +1,6 @@
 # Party Titles: Design Notes
 
-Why the titles in Appendix H of the [house rules](colver-5e-homebrew-gmb.md) work the way they do. The appendix holds the rules. This file holds the reasons, the versions we turned down, and the drafts that aren't approved yet. If the two disagree, the appendix is right.
+Why the titles in Appendix G of the [house rules](colver-5e-homebrew-gmb.md) work the way they do. The appendix holds the rules. This file holds the reasons, the versions we turned down, and the drafts that aren't approved yet. If the two disagree, the appendix is right.
 
 ## Principles
 

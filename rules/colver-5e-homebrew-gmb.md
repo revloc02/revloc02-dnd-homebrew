@@ -47,9 +47,9 @@
 ## [Appendix D: Quirks Table](#appendix-d-quirks-table)
 ## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
 ## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
-## [Appendix G: Dynamic Initiative](#appendix-g-dynamic-initiative)
-## [Appendix H: Party Titles](#appendix-h-party-titles)
-####    [Credits](#appendix-h-party-titles-credits)
+## [Appendix G: Party Titles](#appendix-g-party-titles)
+## [Appendix H: Dynamic Initiative](#appendix-h-dynamic-initiative)
+####    [Credits](#dynamic-initiative-lifecycle-credits)
 
 </div>
 
@@ -1598,144 +1598,7 @@ ___
 
 \pagebreakNum
 
-# Appendix G: Dynamic Initiative
-
-<div class='descriptive'>
-
-**Not in use.** This variant is kept here for reference and possible future play. Standard 5e initiative is used at the table.
-
-</div>
-
-Dynamic Initiative is an initiative variant designed to add meaningful choices to combat by making different actions take different amounts of time — while keeping the system as fast and painless as possible at the table.
-
-## Rules
-
-The following rules replace the standard initiative system.
-
-### Overview
-
-#### Variable Turn Order
-
-At the start of each round, every creature in the battle rolls a new initiative. Turn order changes from round to round, making combat genuinely unpredictable.
-
-#### Initiative Dice
-
-The d20 is no longer used for initiative.
-
-##### PC Initiative
-
-Players consult the Dynamic Initiative dice chart to determine which die or dice to roll. If you roll more than one initiative die, add the results together. The number and type of dice you roll depend on the actions you intend to take that round.
-
-##### Monster Initiative
-
-The DM uses each creature's Hit Die size as its initiative die, regardless of the action it takes. Intuitively, bigger and more powerful monsters tend to act later. The DM should apply adjustments as appropriate — zombies might carry a negative modifier, while a Couatl might get a bonus.
-
-#### Initiative Count
-
-Initiative runs **low to high**. The best possible initiative result is a **1**.
-
-#### Tie Breakers
-
-When two creatures tie, the one with the higher Dexterity **score** (not modifier) chooses whether to act before or after the other. If Dexterity scores are also tied, the creatures act simultaneously.
-
-\columnbreak
-
-#### Durations
-
-Any effect that normally lasts until the **end** of a creature's turn instead lasts until the end of the round in which that turn takes place. Any effect that normally lasts until the **start** of a creature's turn instead lasts until the start of the round in which that turn takes place. This prevents situations where a spell cast at the end of one round expires at the beginning of the next before its benefits are felt.
-
-### Initiative Modifiers
-
-#### Dexterity
-
-Dexterity no longer modifies initiative rolls. The Bard's *Jack of All Trades* ability no longer applies to initiative. The *Alert* feat allows you to roll initiative dice with Advantage.
-
-#### Bonuses and Penalties
-
-When an effect grants a **bonus** to initiative, reduce the size of one die by one step (d6 → d4 → d3, and so on). When an effect imposes a **penalty**, increase the size of one die by one step.
-
-#### Advantage and Disadvantage
-
-When an effect grants Advantage or Disadvantage on initiative, apply it to the largest die in your roll. Roll that die twice — use the **lower** result for Advantage, or the **higher** result for Disadvantage.
-
-#### Surprise
-
-A surprised creature adds **+10** to its initiative result and cannot take Reactions. A creature remains surprised until the end of the round in which it was surprised.
-
-<img src='https://www.gmbinder.com/images/q0fYsnL.jpg' style='position:absolute;bottom:0px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(120%)saturate(150%);' />
-
-\pagebreakNum
-
-### Other Rules
-
-#### Creatures Unable to Act
-
-Creatures that cannot take actions — most commonly due to being incapacitated — do not roll initiative. Any effects they must resolve, such as death saving throws, are handled at the end of the round.
-
-#### Delaying
-
-The *Ready Action* is not available under these rules. Instead, you may **delay your turn**: rather than acting on your initiative count, you choose to act on any later count, before or after other creatures acting at that count as you see fit.
-
-#### Multiple Actions
-
-If an effect grants you an additional action without a bonus action (such as a Fighter's Action Surge), choose which action you will perform first and roll the appropriate initiative dice for each action separately, applying a **+10** to the second action's initiative roll. Each action is then resolved on its respective initiative count.
-
-#### Changing Your Action
-
-If the battlefield changes before your turn and you want to take a different action, roll new initiative dice for the new action. Add that result to your current initiative score to get your new initiative count.
-
-\columnbreak
-
-#### Actions Not Contributing to Initiative
-
-If you are **only moving** and taking no other actions, your initiative score is **1**. **Bonus Actions** and **Reactions** do not contribute to your initiative score.
-
-#### Optional: Spell Disruption
-
-For an AD&D-style flavor, this optional rule can be added. Note that it significantly reduces the effectiveness of all casters — use with caution.
-
-If a creature intending to cast a spell takes damage before it can act, it must make a **Constitution saving throw**. The DC is 10 or half the damage taken, whichever is higher. On a failure, the creature is restricted to casting cantrips on its turn. If the creature takes damage from multiple sources — such as an arrow and a dragon's breath — it makes a separate saving throw for each.
-
-<img src='http://dndspeak.com/wp-content/uploads/2017/12/basic-dnd.jpg' style='position:absolute;bottom:40px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
-
-\pagebreakNum
-
-# Dynamic Initiative: Lifecycle
-
-Each round of combat moves through the following phases in order.
-
-### Omen Phase
-
-The DM examines the battlefield and **briefly describes the apparent intentions of all creatures** under their control. This should be dramatic and evocative: *"The skeletons all turn their hollow gaze toward the Warlock,"* or *"The dragon seems completely uninterested in the party — it's eyeing the church,"* or *"The bandits are shifting to cut off your escape while the archers keep their distance."*
-
-<div class='descriptive'>
-
-**DM Note:** This is not a free Insight check. It is a structured moment in each round that prompts the DM to build drama and tension — a narrative catalyst woven into the mechanics of combat. *"Rage blazing in its eyes, the dragon draws a slow, deep breath,"* or *"The knave's eyes dart toward the alley — he looks like he's about to run."* Use this phase to hint at surprises, signal that the party may be in over their heads, or foreshadow a shift in the scene. The Omen Phase gives players the information they need to make interesting decisions in the Planning Phase. It is, at its core, about telling a story together.
-
-</div>
-
-### Player Planning Phase
-
-With a sense of what the enemy intends, players **discuss and declare their own intentions**. Actions don't need more detail than what's required to determine the initiative roll. Coordination is encouraged.
-
-### Roll Initiative Phase
-
-All players and the DM **roll initiative**. Players roll the dice corresponding to their declared actions (see the Dynamic Initiative chart). Lower results act earlier.
-
-### Resolve Actions Phase
-
-Creatures **take their turns** in order from lowest initiative to highest. The DM calls out each count — *"Initiative Count 1... Initiative Count 2..."* — and any creature with that result acts before moving on. This continues until all creatures have taken their turns.
-
-### End Phase
-
-Any effects that resolve at the **end of a round** are handled here, including status effects and spell durations.
-
-<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:800px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
-
-
-\pagebreakNum
-
-# Appendix H: Party Titles
+# Appendix G: Party Titles
 
 The party is a mercenary company, and a title is a job in it. Each title comes with one small ability, on top of whatever the character's class already does. The abilities work because the company has drilled together. Titles are **optional**.
 
@@ -1937,6 +1800,142 @@ You also keep the company's mule, which follows you anywhere, even underground. 
 
 \pagebreakNum
 
+# Appendix H: Dynamic Initiative
+
+<div class='descriptive'>
+
+**Not in use.** This variant is kept here for reference and possible future play. Standard 5e initiative is used at the table.
+
+</div>
+
+Dynamic Initiative is an initiative variant designed to add meaningful choices to combat by making different actions take different amounts of time — while keeping the system as fast and painless as possible at the table.
+
+## Rules
+
+The following rules replace the standard initiative system.
+
+### Overview
+
+#### Variable Turn Order
+
+At the start of each round, every creature in the battle rolls a new initiative. Turn order changes from round to round, making combat genuinely unpredictable.
+
+#### Initiative Dice
+
+The d20 is no longer used for initiative.
+
+##### PC Initiative
+
+Players consult the Dynamic Initiative dice chart to determine which die or dice to roll. If you roll more than one initiative die, add the results together. The number and type of dice you roll depend on the actions you intend to take that round.
+
+##### Monster Initiative
+
+The DM uses each creature's Hit Die size as its initiative die, regardless of the action it takes. Intuitively, bigger and more powerful monsters tend to act later. The DM should apply adjustments as appropriate — zombies might carry a negative modifier, while a Couatl might get a bonus.
+
+#### Initiative Count
+
+Initiative runs **low to high**. The best possible initiative result is a **1**.
+
+#### Tie Breakers
+
+When two creatures tie, the one with the higher Dexterity **score** (not modifier) chooses whether to act before or after the other. If Dexterity scores are also tied, the creatures act simultaneously.
+
+\columnbreak
+
+#### Durations
+
+Any effect that normally lasts until the **end** of a creature's turn instead lasts until the end of the round in which that turn takes place. Any effect that normally lasts until the **start** of a creature's turn instead lasts until the start of the round in which that turn takes place. This prevents situations where a spell cast at the end of one round expires at the beginning of the next before its benefits are felt.
+
+### Initiative Modifiers
+
+#### Dexterity
+
+Dexterity no longer modifies initiative rolls. The Bard's *Jack of All Trades* ability no longer applies to initiative. The *Alert* feat allows you to roll initiative dice with Advantage.
+
+#### Bonuses and Penalties
+
+When an effect grants a **bonus** to initiative, reduce the size of one die by one step (d6 → d4 → d3, and so on). When an effect imposes a **penalty**, increase the size of one die by one step.
+
+#### Advantage and Disadvantage
+
+When an effect grants Advantage or Disadvantage on initiative, apply it to the largest die in your roll. Roll that die twice — use the **lower** result for Advantage, or the **higher** result for Disadvantage.
+
+#### Surprise
+
+A surprised creature adds **+10** to its initiative result and cannot take Reactions. A creature remains surprised until the end of the round in which it was surprised.
+
+<img src='https://www.gmbinder.com/images/q0fYsnL.jpg' style='position:absolute;bottom:0px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(120%)saturate(150%);' />
+
+\pagebreakNum
+
+### Other Rules
+
+#### Creatures Unable to Act
+
+Creatures that cannot take actions — most commonly due to being incapacitated — do not roll initiative. Any effects they must resolve, such as death saving throws, are handled at the end of the round.
+
+#### Delaying
+
+The *Ready Action* is not available under these rules. Instead, you may **delay your turn**: rather than acting on your initiative count, you choose to act on any later count, before or after other creatures acting at that count as you see fit.
+
+#### Multiple Actions
+
+If an effect grants you an additional action without a bonus action (such as a Fighter's Action Surge), choose which action you will perform first and roll the appropriate initiative dice for each action separately, applying a **+10** to the second action's initiative roll. Each action is then resolved on its respective initiative count.
+
+#### Changing Your Action
+
+If the battlefield changes before your turn and you want to take a different action, roll new initiative dice for the new action. Add that result to your current initiative score to get your new initiative count.
+
+\columnbreak
+
+#### Actions Not Contributing to Initiative
+
+If you are **only moving** and taking no other actions, your initiative score is **1**. **Bonus Actions** and **Reactions** do not contribute to your initiative score.
+
+#### Optional: Spell Disruption
+
+For an AD&D-style flavor, this optional rule can be added. Note that it significantly reduces the effectiveness of all casters — use with caution.
+
+If a creature intending to cast a spell takes damage before it can act, it must make a **Constitution saving throw**. The DC is 10 or half the damage taken, whichever is higher. On a failure, the creature is restricted to casting cantrips on its turn. If the creature takes damage from multiple sources — such as an arrow and a dragon's breath — it makes a separate saving throw for each.
+
+<img src='http://dndspeak.com/wp-content/uploads/2017/12/basic-dnd.jpg' style='position:absolute;bottom:40px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
+
+\pagebreakNum
+
+# Dynamic Initiative: Lifecycle
+
+Each round of combat moves through the following phases in order.
+
+### Omen Phase
+
+The DM examines the battlefield and **briefly describes the apparent intentions of all creatures** under their control. This should be dramatic and evocative: *"The skeletons all turn their hollow gaze toward the Warlock,"* or *"The dragon seems completely uninterested in the party — it's eyeing the church,"* or *"The bandits are shifting to cut off your escape while the archers keep their distance."*
+
+<div class='descriptive'>
+
+**DM Note:** This is not a free Insight check. It is a structured moment in each round that prompts the DM to build drama and tension — a narrative catalyst woven into the mechanics of combat. *"Rage blazing in its eyes, the dragon draws a slow, deep breath,"* or *"The knave's eyes dart toward the alley — he looks like he's about to run."* Use this phase to hint at surprises, signal that the party may be in over their heads, or foreshadow a shift in the scene. The Omen Phase gives players the information they need to make interesting decisions in the Planning Phase. It is, at its core, about telling a story together.
+
+</div>
+
+### Player Planning Phase
+
+With a sense of what the enemy intends, players **discuss and declare their own intentions**. Actions don't need more detail than what's required to determine the initiative roll. Coordination is encouraged.
+
+### Roll Initiative Phase
+
+All players and the DM **roll initiative**. Players roll the dice corresponding to their declared actions (see the Dynamic Initiative chart). Lower results act earlier.
+
+### Resolve Actions Phase
+
+Creatures **take their turns** in order from lowest initiative to highest. The DM calls out each count — *"Initiative Count 1... Initiative Count 2..."* — and any creature with that result acts before moving on. This continues until all creatures have taken their turns.
+
+### End Phase
+
+Any effects that resolve at the **end of a round** are handled here, including status effects and spell durations.
+
+<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:800px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
+
+\pagebreakNum
+
 <style>
   .phb#p42:after{display:none;}
 </style>
@@ -1976,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.30.1
+  Version 1.30.2
 
  </div>
  
