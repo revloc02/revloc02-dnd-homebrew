@@ -189,6 +189,14 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Carrying officers:** The normal rules need a mount to be larger than its rider, and a mule is Medium. The mule is an exception on purpose, so it can carry most characters.
 - **Hit points:** Enough to survive at higher levels without making it a good shield.
 
+### Navigator
+
+- **Before:** Nothing. This is a new title, because nothing covered travel or the ground itself.
+- **Why this version:** A title that only mattered on the road would come up too rarely, so the knowledge of terrain works in combat too. The player gets to add to the map: they say something true about the world and the DM agrees, much like an Aspect.
+- **Once per combat:** It costs nothing when used, so it needs a recharge.
+- **Anyone can use it:** The enemy can use the feature as well, so where it goes takes some thought.
+- **Watch for:** Using a way through to skip locked doors or whole rooms. The DM's agreement is there to stop that.
+
 ### Quartermaster
 
 - **Before:** Called Treasurer. The party earned 10% more gp when it sold treasure.
@@ -196,10 +204,6 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why this version:** It adds the other half of the job, spending the money before anyone knew it was needed. The company still pays for the item, so what the title really gives is good planning after the fact.
 - **No potions or poisons:** Potions are rare finds in this world, and healing potions would crowd out everything else.
 - **Name:** Quartermaster was on the list of possible additions, and it covers everything a Treasurer does.
-
-## Possible Additions
-
-- **Navigator:** An idea only. Nothing is written yet.
 
 ## Prototypes
 

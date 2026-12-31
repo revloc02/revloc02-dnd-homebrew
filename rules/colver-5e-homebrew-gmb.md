@@ -1899,6 +1899,20 @@ As an Action, search the company's records for the weakness of an enemy you can 
 
 Once per long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook.
 
+##### Navigator
+
+*"It's on the map. You just weren't reading it right."*
+
+Once per combat, on your turn, you can point out something about the ground that nobody else had noticed. Choose one, and place it on up to three connected 5-foot squares within 60 feet that you can see:
+
+* **Cover:** a low wall, boulder, or fallen log that gives half cover.
+* **Bad footing:** rubble, mud, or roots that make the squares difficult terrain.
+* **A way through:** handholds up a ledge, a plank across a gap, or a shallow place to ford.
+
+The squares must be empty, and the DM must agree that the feature could be there. Anyone can use it, including the enemy.
+
+Once per day of travel, you can do the same on the road and find something useful, such as a shortcut, a dry campsite, or a safe crossing. The DM decides what it's worth.
+
 \columnbreak
 
 ### Supplies
@@ -1960,7 +1974,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.29.0
+  Version 1.30.0
 
  </div>
  
