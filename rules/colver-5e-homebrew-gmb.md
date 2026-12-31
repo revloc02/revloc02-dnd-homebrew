@@ -1877,8 +1877,6 @@ As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choos
 
 Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails.
 
-\pagebreakNum
-
 ### Lore
 
 ##### Adept
@@ -1886,6 +1884,10 @@ Once per short rest, you can operate on one creature with Exhaustion, using one 
 *"Take what you need. Just aim it that way."*
 
 Once per short or long rest, when an officer within 30 feet of you casts a spell using a spell slot, you can spend one of your Hit Dice. The spell is cast as if the slot were one Rank higher, to a maximum of Rank 9. You can also do this for a spell of your own.
+
+\pagebreakNum
+
+### Lore (continued)
 
 ##### Annalist
 
@@ -1974,7 +1976,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.30.0
+  Version 1.30.1
 
  </div>
  
