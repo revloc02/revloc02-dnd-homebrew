@@ -147,13 +147,19 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Short rest:** Hit Dice come back after a long rest, so spending them during one would cost nothing.
 - **Watch for:** Exhaustion is meant to linger after a brush with death. If this removes it too easily, make it once per long rest. The Healer Feat can also remove a degree on a short rest, so the two together could remove two.
 
+### Annalist
+
+- **Before:** An Action and a History check (DC 8 + CR) made an enemy vulnerable to one ally's next attack.
+- **Why it changed:** Very little did. It looked too strong at first, but the check and the attack both have to succeed. With a 5th level Rogue it averages about 9 extra damage for a whole Action, which is close to an ordinary attack.
+- **Once per enemy:** Without this, the best play was the same check against the same enemy every round. A failed check can be tried again.
+- **Watch for:** A honed critical hit from the Weaponsmith against a vulnerable enemy. An 11th level Rogue could do about 140 damage. We like it as a moment three characters build together. If it flattens bosses, say that vulnerability doesn't double a honed critical hit.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Annalist | Doubling an attack's damage every round is too strong. |
 | Staff Arcanist | Unclear for anyone who doesn't prepare spells. Should probably stop at Rank 5 to fit Epic 10. |
 | Staff Sorcerer | Unclear how often it applies, and useless to non-casters. Shares its name with a class. |
 | Stable Master | Weak, and depends on having mounts. |

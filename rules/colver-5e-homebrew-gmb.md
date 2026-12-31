@@ -1741,7 +1741,7 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Only the Command, Arms, and Care titles are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command, Arms, and Care titles and Annalist are finished.
 
 ### Holding a Title
 
@@ -1797,7 +1797,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 | Title | Ability |
 |:---|:---|
-| **Annalist** | *Action.* Search the company's records for an enemy's weakness. Make a History check (DC 8 + the enemy's CR). On a success, choose an ally. The enemy is vulnerable to the damage of that ally's next attack against it. |
+| **Annalist** | *"We've fought one of these before. Page forty. It favors its left side."*<br>As an Action, search the company's records for the weakness of an enemy you can see. Make a History check with a DC of 8 + its CR. On a success, choose an ally. The enemy is vulnerable to all the damage of that ally's next attack against it, if the attack is made before the end of your next turn. Once you succeed against an enemy, you can't do this to it again this combat. |
 | **Staff Arcanist** | *During a long rest, once per day.* Research a Sorcerer, Warlock, or Wizard spell of any Rank. Make an Arcana check (DC 15 + the spell's Rank). On a success, the spell joins your prepared spells in the morning. |
 | **Staff Sorcerer** | *During a long rest.* Study one spell you know that grows stronger in a higher slot. Until your next long rest, it is cast as if the slot you spend were one Rank higher. |
 
@@ -1849,7 +1849,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.23.0
+  Version 1.24.0
 
  </div>
  
