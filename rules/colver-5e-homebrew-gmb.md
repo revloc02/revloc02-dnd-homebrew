@@ -599,10 +599,11 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 
 * **3 Heroic Favor**
 	* **Saving Throw Advantage:** Gain Advantage on a **Saving Throw**.
-	* **Reroll 7+ Damage Dice or Saving Throw:** Reroll a damage roll using **7 or more dice**, or reroll a **Saving Throw**. You must keep the new result.
+	* **Reroll 7+ Damage Dice:** Reroll a damage roll using **7 or more dice**. You must keep the new result.
 	* **Impose Attack Roll Disadvantage:** Before a creature makes an **Attack Roll**, impose **Disadvantage**.
 
 * **4 Heroic Favor**
+	* **Reroll Saving Throw:** Reroll a **Saving Throw**. You must keep the new result.
 	* **Extra Action:** Gain an extra **Move, Action, Bonus Action, Interaction, or Reaction** during your turn. May not be used to cast an additional spell.
 	* **Impose Saving Throw Disadvantage:** Before a creature makes a **Saving Throw**, impose **Disadvantage**.
 
@@ -1848,7 +1849,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.20.0
+  Version 1.21.0
 
  </div>
  

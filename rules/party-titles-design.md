@@ -10,6 +10,7 @@ Why the titles in Appendix H of the [house rules](colver-5e-homebrew-gmb.md) wor
 - **Favor the unusual.** Prefer mechanics other D&D features don't have. Some similarity is fine, and so are ideas adapted from other games.
 - **Create choices.** A title should give players an interesting decision, not a number to remember.
 - **Charge something real.** Movement, a Reaction, hit points, or risk usually works better than counting uses per rest.
+- **Recharge when the price isn't enough.** A title needs a limit, such as once per combat or per long rest, when it's a big moment or costs nothing at the time you use it. If a title without a limit proves too strong in play, once per combat is the first limit to try.
 
 ## Theme
 
