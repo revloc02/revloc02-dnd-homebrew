@@ -1741,8 +1741,6 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Every title except Treasurer is finished.
-
 ### Holding a Title
 
 * Each character holds **one title**, and no two characters hold the same one.
@@ -1805,8 +1803,8 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 | Title | Ability |
 |:---|:---|
+| **Quartermaster** | *"Of course we have one. Who do you think packs the bags?"*<br>The company earns 10% more gp when it sells treasure.<br>A number of times equal to your proficiency bonus per long rest, you can say that you already packed something. Name an ordinary item from the equipment lists worth 50 gp or less and pay its price. As an Interaction, you pull it out, and you can hand it to an officer within 5 feet. It must be something you could have been carrying, and it can't be a potion or a poison. |
 | **Stable Master** | *"She's walked through worse than this, and complained less than you."*<br>The company's mounts have +10 feet of speed.<br>You also keep the company's mule, which follows you anywhere, even underground. It uses the normal statistics for a mule, but its hit point maximum is 5 times your level if that's higher. As a Bonus Action, you can have it move up to its speed. It can carry one officer of its own size or smaller, who climbs on or off using 5 feet of movement. It never attacks. If it dies, you can train another during an Extended Rest. |
-| **Treasurer** | You know what things are worth. The party earns 10% more gp when it sells treasure. |
 
 \pagebreakNum
 
@@ -1849,7 +1847,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.27.0
+  Version 1.28.0
 
  </div>
  

@@ -180,15 +180,17 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Carrying officers:** The normal rules need a mount to be larger than its rider, and a mule is Medium. The mule is an exception on purpose, so it can carry most characters.
 - **Hit points:** Enough to survive at higher levels without making it a good shield.
 
-## Not Yet Reviewed
+### Quartermaster
 
-The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
+- **Before:** Called Treasurer. The party earned 10% more gp when it sold treasure.
+- **Why it changed:** There was no decision in it.
+- **Why this version:** It adds the other half of the job, spending the money before anyone knew it was needed. The company still pays for the item, so what the title really gives is good planning after the fact.
+- **No potions or poisons:** Potions are rare finds in this world, and healing potions would crowd out everything else.
+- **Name:** Quartermaster was on the list of possible additions, and it covers everything a Treasurer does.
 
-| Title | First impression |
-|:---|:---|
-| Treasurer | About right, but there is no choice in it. |
+## Possible Additions
 
-**Possible additions:** Quartermaster, Navigator.
+- **Navigator:** An idea only. Nothing is written yet.
 
 ## Prototypes
 
