@@ -154,13 +154,21 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Once per enemy:** Without this, the best play was the same check against the same enemy every round. A failed check can be tried again.
 - **Watch for:** A honed critical hit from the Weaponsmith against a vulnerable enemy. An 11th level Rogue could do about 140 damage. We like it as a moment three characters build together. If it flattens bosses, say that vulnerability doesn't double a honed critical hit.
 
+### Arcanist
+
+- **Before:** Called Staff Arcanist. An Arcana check during a long rest added one Sorcerer, Warlock, or Wizard spell of any Rank to your prepared spells.
+- **Why it changed:** It gave nothing to a character without spells, left out casters who don't prepare spells, and "any Rank" didn't fit Epic 10.
+- **Why this version:** The research can be for anyone in the company, so any class can hold the title. The company needs at least one spellcaster.
+- **Balance:** It gives more choice and not more spells, because the caster spends their own slot.
+- **Rank 5 ceiling:** In an Epic 10 world, a library wouldn't hold anything higher.
+- **Name:** "Staff" sounded like a magic staff.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Staff Arcanist | Unclear for anyone who doesn't prepare spells. Should probably stop at Rank 5 to fit Epic 10. |
 | Staff Sorcerer | Unclear how often it applies, and useless to non-casters. Shares its name with a class. |
 | Stable Master | Weak, and depends on having mounts. |
 | Treasurer | About right, but there is no choice in it. |
