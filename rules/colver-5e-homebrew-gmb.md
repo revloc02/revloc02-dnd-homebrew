@@ -1741,7 +1741,7 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Only the Command, Arms, and Care titles, Annalist, and Arcanist are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command, Arms, Care, and Lore titles are finished.
 
 ### Holding a Title
 
@@ -1797,9 +1797,9 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 | Title | Ability |
 |:---|:---|
+| **Adept** | *"Take what you need. Just aim it that way."*<br>Once per short or long rest, when an officer within 30 feet of you casts a spell using a spell slot, you can spend one of your Hit Dice. The spell is cast as if the slot were one Rank higher, to a maximum of Rank 9. You can also do this for a spell of your own. |
 | **Annalist** | *"We've fought one of these before. Page forty. It favors its left side."*<br>As an Action, search the company's records for the weakness of an enemy you can see. Make a History check with a DC of 8 + its CR. On a success, choose an ally. The enemy is vulnerable to all the damage of that ally's next attack against it, if the attack is made before the end of your next turn. Once you succeed against an enemy, you can't do this to it again this combat. |
 | **Arcanist** | *"It's not in your book. It was in somebody's."*<br>Once per long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook. |
-| **Staff Sorcerer** | *During a long rest.* Study one spell you know that grows stronger in a higher slot. Until your next long rest, it is cast as if the slot you spend were one Rank higher. |
 
 #### Supplies
 
@@ -1849,7 +1849,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.25.0
+  Version 1.26.0
 
  </div>
  

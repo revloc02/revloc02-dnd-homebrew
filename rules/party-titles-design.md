@@ -163,13 +163,21 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Rank 5 ceiling:** In an Epic 10 world, a library wouldn't hold anything higher.
 - **Name:** "Staff" sounded like a magic staff.
 
+### Adept
+
+- **Before:** Called Staff Sorcerer. During a long rest, you studied one spell you knew, and could cast it one Rank higher without a higher slot.
+- **Why it changed:** It gave nothing to a character without spells, didn't say how often it worked, and was a second title about studying a spell at camp.
+- **Why this version:** You lend your own strength to a caster. Any class can do it, and the Hit Die could have gone to Dig Deep, a rest, or the Medic.
+- **Range and recharge:** An earlier draft had no recharge, but you had to stand within 5 feet of the caster. A longer range with a short rest recharge is easier to use. The recharge is the limit now, so position doesn't have to be.
+- **If it feels thin:** Let the Adept spend two Hit Dice for two Ranks.
+- **Name:** Staff Sorcerer shared its name with a class.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Staff Sorcerer | Unclear how often it applies, and useless to non-casters. Shares its name with a class. |
 | Stable Master | Weak, and depends on having mounts. |
 | Treasurer | About right, but there is no choice in it. |
 
