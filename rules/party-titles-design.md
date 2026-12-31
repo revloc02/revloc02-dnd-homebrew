@@ -18,6 +18,8 @@ The party is a mercenary company, and a title is a job in it. This explains why 
 
 The test for a name is: would a mercenary company have someone with this job? Titles are jobs and not ranks over other players, so no title lets one player control another's character.
 
+The rules say "officer" and not "mercenary" because they need a word for someone who holds a title. Guards and hirelings are mercenaries too, and they don't get these abilities.
+
 ## Approved
 
 ### Captain
@@ -59,6 +61,13 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Why this version:** The Scout goes first and takes the risk, and everyone else follows safely.
 - **Dig Deep:** It works with the trail. The Scout can use it to make the trail longer, and officers can use it to move along the trail between turns.
 - **Watch for:** It can switch off opportunity attacks for the whole party. If that is too strong, cut that part first and keep the difficult terrain benefit.
+
+### Sentry
+
+- **Before:** Nothing. This is a new title, because nothing covered seeing trouble first.
+- **Why this version:** A sentry sees it coming and shouts, and that happens in every fight. The other movement titles move people on the company's terms. This one answers the enemy's movement. You can only warn about what you can see, so a clear view is worth finding.
+- **Turned down:** An alarm that ended surprise in an ambush (see Prototypes). It came up too rarely to carry the title, and having both made the rules too long.
+- **Watch for:** Monsters that can never reach anyone. If so, cut the move to 5 feet.
 
 ### Sergeant
 
@@ -195,6 +204,13 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 ## Prototypes
 
 Worked-out versions that aren't approved. Some may suit a different title.
+
+### The alarm (written for Sentry)
+
+When combat starts and any officer is surprised, you can give up your first turn to raise the alarm, even if you're surprised yourself. You must be awake and able to shout. Sleeping officers within 60 feet wake up, unless their sleep is magical. Each surprised officer within 60 feet who can hear you chooses one: they are no longer surprised, or they move up to their speed without provoking opportunity attacks but stay surprised.
+
+- **For it:** It makes it matter who is on watch, and the ambush still costs the company something.
+- **Against it:** It only comes up in an ambush.
 
 ### The charge (written for Chaplain)
 

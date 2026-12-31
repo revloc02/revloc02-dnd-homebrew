@@ -1777,21 +1777,27 @@ On your turn, you can give any of your movement to officers within 60 feet who c
 
 Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation.
 
-\pagebreakNum
-
-### Command (continued)
-
 ##### Lieutenant
 
 *"The plan changed. You're first now."*
 
 At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again.
 
+\pagebreakNum
+
+### Command (continued)
+
 ##### Scout
 
 *"Three ways out. Two of them are bad."*
 
 When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail.
+
+##### Sentry
+
+*"Behind you! No, your other behind you!"*
+
+When an enemy you can see moves to within 5 feet of another officer, you can use your Reaction to shout a warning. If the officer is within 60 feet and can hear you, they can immediately move up to 10 feet without provoking opportunity attacks.
 
 ##### Sergeant
 
@@ -1954,7 +1960,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.28.1
+  Version 1.29.0
 
  </div>
  
