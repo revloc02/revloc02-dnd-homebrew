@@ -172,13 +172,20 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **If it feels thin:** Let the Adept spend two Hit Dice for two Ranks.
 - **Name:** Staff Sorcerer shared its name with a class.
 
+### Stable Master
+
+- **Before:** During a long rest, you prepared a number of mounts equal to your WIS. They had +10 feet of speed and +1 to attack rolls the next day.
+- **Why it changed:** It did nothing unless the party was riding, gave nothing at +0 WIS, and had no decision in it.
+- **Why this version:** The mule comes along everywhere, so the title works underground. It is a new piece on the board, and a character the party can get attached to.
+- **Carrying officers:** The normal rules need a mount to be larger than its rider, and a mule is Medium. The mule is an exception on purpose, so it can carry most characters.
+- **Hit points:** Enough to survive at higher levels without making it a good shield.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Stable Master | Weak, and depends on having mounts. |
 | Treasurer | About right, but there is no choice in it. |
 
 **Possible additions:** Quartermaster, Navigator.
