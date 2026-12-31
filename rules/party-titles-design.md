@@ -131,13 +131,28 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **No recharge:** Effects like this are rare, and one try per effect is limit enough.
 - **Name:** A conservator looks after museums or estates. A provost keeps discipline in an army.
 
+### Medic
+
+- **Before:** An Action and a Medicine check let an ally spend a Hit Die to heal. The DC was 13, plus 2 for each enemy close by.
+- **Why it changed:** Very little did. It overlapped with Surgeon, so Medic now works in the fight and Surgeon works afterward.
+- **The enemy penalty:** It asks a good question: treat them here, or drag them clear first?
+- **DC 15:** Raised from 13. It now matches the base DC for stabilizing someone who is Dying, though the patient's Exhaustion doesn't raise it.
+- **The cost:** The patient's own Hit Die, which could have gone to Dig Deep or a rest.
+
+### Surgeon
+
+- **Before:** The same as Medic, at a flat DC 13.
+- **Why it changed:** It was never worse than Medic.
+- **Why this version:** In our rules Exhaustion is the wound that lasts, and the ordinary check to remove it (DC 23 + the Degree) almost never succeeds. The patient decides how much to give up for a better chance.
+- **Short rest:** Hit Dice come back after a long rest, so spending them during one would cost nothing.
+- **Watch for:** Exhaustion is meant to linger after a brush with death. If this removes it too easily, make it once per long rest. The Healer Feat can also remove a degree on a short rest, so the two together could remove two.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Medic and Surgeon | They do the same thing, and Surgeon is never worse. Both are easier and heal more than stabilizing someone in the Dying rules. One idea is Medic for combat and Surgeon for removing Exhaustion during rests. |
 | Annalist | Doubling an attack's damage every round is too strong. |
 | Staff Arcanist | Unclear for anyone who doesn't prepare spells. Should probably stop at Rank 5 to fit Epic 10. |
 | Staff Sorcerer | Unclear how often it applies, and useless to non-casters. Shares its name with a class. |

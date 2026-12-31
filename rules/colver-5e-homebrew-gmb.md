@@ -1741,7 +1741,7 @@ The party is a mercenary company, and a title is a job in it. Each title comes w
 
 Titles are not a chain of command. A Captain can call for an attack, but every player decides what their own character does.
 
-**In review:** these abilities are being reworked one at a time. Only the Command and Arms titles, Chaplain, Chef, and Provost are finished.
+**In review:** these abilities are being reworked one at a time. Only the Command, Arms, and Care titles are finished.
 
 ### Holding a Title
 
@@ -1787,9 +1787,9 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 |:---|:---|
 | **Chaplain** | *"I'll say a word for you. Try to deserve it."*<br>When you finish a long rest, choose a Rank 1 spell from the Cleric or Paladin list. You can cast it once before your next long rest without using a spell slot. WIS is your spellcasting ability for it. |
 | **Chef** | *"Eat. You can die on a full stomach like a civilized person."*<br>Once per long rest, you can spend 1 hour making six snacks, in any mix of the kinds below. They stay good for 24 hours. Eating one is a Bonus Action. Feeding one to a creature within 5 feet is an Action.<br>**Hearty:** regain hit points equal to twice the Chef's proficiency bonus.<br>**Spicy:** your speed increases by 10 feet until the end of your next turn.<br>**Bracing:** you have advantage on your next Constitution saving throw within 1 minute.<br>Eating two of the same kind doesn't add their speed or advantage together. |
-| **Medic** | *Action.* Treat an adjacent ally in the thick of a fight. Make a Medicine check (DC 13, +2 for each enemy within 5 feet of you or your patient). On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
+| **Medic** | *"Stop squirming. You've got more of these than you think."*<br>As an Action, make a Medicine check to treat an ally within 5 feet. The DC is 15, plus 2 for each enemy within 5 feet of you or your patient. On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
 | **Provost** | *"Look at me, soldier. What's your name? Good. What's mine?"*<br>As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choose one effect on them that began with a failed Wisdom saving throw. They immediately repeat the save with advantage, and the effect ends for them on a success. You can try this only once for each effect on each officer. |
-| **Surgeon** | *Action.* Treat an adjacent ally. Make a Medicine check (DC 13). On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
+| **Surgeon** | *"This will hurt. That's how you'll know you're still alive."*<br>Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails. |
 
 \columnbreak
 
@@ -1849,7 +1849,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.22.0
+  Version 1.23.0
 
  </div>
  
