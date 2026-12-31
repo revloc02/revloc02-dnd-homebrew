@@ -1738,7 +1738,7 @@ As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choos
 
 *"This will hurt. That's how you'll know you're still alive."*
 
-Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails.
+Once per short rest, you can spend the rest operating on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend, up to your proficiency bonus. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails.
 
 ### Lore
 
@@ -1975,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.30.2
+  Version 1.31.0
 
  </div>
  

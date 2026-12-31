@@ -153,7 +153,8 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** The same as Medic, at a flat DC 13.
 - **Why it changed:** It was never worse than Medic.
 - **Why this version:** In our rules Exhaustion is the wound that lasts, and the ordinary check to remove it (DC 23 + the Degree) almost never succeeds. The patient decides how much to give up for a better chance.
-- **Short rest:** Hit Dice come back after a long rest, so spending them during one would cost nothing.
+- **Short rest:** Hit Dice come back after a long rest, so spending them during one would cost nothing. The operation takes the whole rest, so it can't happen in the middle of a fight.
+- **Dice cap:** Up to the Surgeon's proficiency bonus. Without a cap, a patient of 8th level or higher could spend enough dice to make the check certain. For a proficient Surgeon with WIS +3 and a patient at Degree 1, the best odds are now about 40% at 3rd level, 60% at 5th, and 85% at 10th.
 - **Watch for:** Exhaustion is meant to linger after a brush with death. If this removes it too easily, make it once per long rest. The Healer Feat can also remove a degree on a short rest, so the two together could remove two.
 
 ### Annalist
