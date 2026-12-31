@@ -122,13 +122,21 @@ The test for a name is: would a mercenary company have someone with this job? Ti
 - **Turned down:** Making a Dying character spend an Action to eat. The Dying rules already handle it. Dropping to 0 hit points still costs a degree of Exhaustion each time after the one fall prone, so snacks can't keep someone going forever. Speed for a full minute was too strong, and advantage lasting an hour was too long.
 - **Watch for:** Everyone baking only hearty snacks. If so, raise the speed on spicy ones first.
 
+### Provost
+
+- **Before:** Called Conservator. Once per long rest, a Reaction gave a character you could see advantage on a Wisdom saving throw.
+- **Why it changed:** It had to be used before the roll, so it was often wasted on a save that would have succeeded.
+- **Why this version:** It comes after the failure and brings a player back into the fight. Getting to your friend is the interesting part.
+- **Turned down:** An Action and being within 5 feet, because that was two costs for something that rarely comes up. An Action at 30 feet, because position mattered less.
+- **No recharge:** Effects like this are rare, and one try per effect is limit enough.
+- **Name:** A conservator looks after museums or estates. A provost keeps discipline in an army.
+
 ## Not Yet Reviewed
 
 The appendix still shows the first draft of these. The notes are from a first pass, and nothing here is decided.
 
 | Title | First impression |
 |:---|:---|
-| Conservator | Weak. The name may not fit the company. |
 | Medic and Surgeon | They do the same thing, and Surgeon is never worse. Both are easier and heal more than stabilizing someone in the Dying rules. One idea is Medic for combat and Surgeon for removing Exhaustion during rests. |
 | Annalist | Doubling an attack's damage every round is too strong. |
 | Staff Arcanist | Unclear for anyone who doesn't prepare spells. Should probably stop at Rank 5 to fit Epic 10. |
