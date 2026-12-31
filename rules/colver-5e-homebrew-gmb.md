@@ -1747,7 +1747,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 * The party decides together who holds which title, subject to DM approval.
 * Titles can be traded or changed during an [Extended Rest](#sundry-house-rules-resting-extended-rest).
 * An **officer** is any player character who holds a title.
-* An ability with no limit listed can be used as often as you can pay its cost. An ability with no cost listed is always in effect.
+* An ability with no limit listed can be used as often as you can pay its cost. An ability with no cost listed is free to use whenever it applies.
 
 <div class='descriptive'>
 
@@ -1757,59 +1757,166 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 \columnbreak
 
-#### Command
+### Command
 
-| Title | Ability |
-|:---|:---|
-| **Captain** | *"On my mark. Not before, and gods help you, not after."*<br>Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers. |
-| **Commander** | *"You see a battle. I see where everyone ought to be standing."*<br>On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep. |
-| **Envoy** | *"What my friend is trying to say is..."*<br>Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation. |
-| **Lieutenant** | *"The plan changed. You're first now."*<br>At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again. |
-| **Scout** | *"Three ways out. Two of them are bad."*<br>When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail. |
-| **Sergeant** | *"Shoulders in. Nobody dies in my line."*<br>Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it. |
-| **Standard-bearer** | *"If the banner falls, come and get it."*<br>Once per combat, you can raise the banner as an Action. Each officer within 60 feet can then use their Reaction to move up to their speed, ending closer to you than they started. This provokes opportunity attacks as normal. If you drop to 0 hit points and haven't raised the banner this combat, it happens immediately, without using your Action. |
+##### Captain
+
+*"On my mark. Not before, and gods help you, not after."*
+
+Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers.
+
+##### Commander
+
+*"You see a battle. I see where everyone ought to be standing."*
+
+On your turn, you can give any of your movement to officers within 60 feet who can hear you. For each foot you give up, one of them can immediately move 1 foot. They can use it for anything their own movement could do, including standing up, and it provokes opportunity attacks as normal. You can't give it to an officer whose speed is 0, and you can't give away a mount's movement or movement from Dig Deep.
+
+##### Envoy
+
+*"What my friend is trying to say is..."*
+
+Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation.
 
 \pagebreakNum
 
-#### Arms
+### Command (continued)
 
-| Title | Ability |
-|:---|:---|
-| **Bodyguard** | *"Better me than them."*<br>When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. |
-| **Weaponmaster** | *"It wasn't a bad hit. Look where his feet are."*<br>When an officer within 30 feet of you hits with a weapon attack and rolls a 1 on any of the weapon's own damage dice, you can call out an opening. Choose one: the enemy is moved 5 feet in any direction you like, if it is Large or smaller, or the officer can immediately move up to 10 feet. Neither provokes opportunity attacks. This works once per attack, and your own attacks count. |
-| **Weaponsmith** | *"That edge is good for one perfect cut. Don't waste it on a goblin."*<br>During a long rest, you can hone a number of weapons equal to your proficiency bonus. Each holds one edge until your next long rest. When an officer hits with a honed weapon, they can spend its edge to turn the hit into a critical hit. |
+##### Lieutenant
 
-#### Care
+*"The plan changed. You're first now."*
 
-| Title | Ability |
-|:---|:---|
-| **Chaplain** | *"I'll say a word for you. Try to deserve it."*<br>When you finish a long rest, choose a Rank 1 spell from the Cleric or Paladin list. You can cast it once before your next long rest without using a spell slot. WIS is your spellcasting ability for it. |
-| **Chef** | *"Eat. You can die on a full stomach like a civilized person."*<br>Once per long rest, you can spend 1 hour making six snacks, in any mix of the kinds below. They stay good for 24 hours. Eating one is a Bonus Action. Feeding one to a creature within 5 feet is an Action.<br>**Hearty:** regain hit points equal to twice the Chef's proficiency bonus.<br>**Spicy:** your speed increases by 10 feet until the end of your next turn.<br>**Bracing:** you have advantage on your next Constitution saving throw within 1 minute.<br>Eating two of the same kind doesn't add their speed or advantage together. |
-| **Medic** | *"Stop squirming. You've got more of these than you think."*<br>As an Action, make a Medicine check to treat an ally within 5 feet. The DC is 15, plus 2 for each enemy within 5 feet of you or your patient. On a success, the ally spends one of their Hit Dice, and you roll it to heal them. |
-| **Provost** | *"Look at me, soldier. What's your name? Good. What's mine?"*<br>As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choose one effect on them that began with a failed Wisdom saving throw. They immediately repeat the save with advantage, and the effect ends for them on a success. You can try this only once for each effect on each officer. |
-| **Surgeon** | *"This will hurt. That's how you'll know you're still alive."*<br>Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails. |
+At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again.
+
+##### Scout
+
+*"Three ways out. Two of them are bad."*
+
+When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail.
+
+##### Sergeant
+
+*"Shoulders in. Nobody dies in my line."*
+
+Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it.
+
+##### Standard-bearer
+
+*"If the banner falls, come and get it."*
+
+Once per combat, you can raise the banner as an Action. Each officer within 60 feet can then use their Reaction to move up to their speed, ending closer to you than they started. This provokes opportunity attacks as normal. If you drop to 0 hit points and haven't raised the banner this combat, it happens immediately, without using your Action.
 
 \columnbreak
 
-#### Lore
+### Arms
 
-| Title | Ability |
-|:---|:---|
-| **Adept** | *"Take what you need. Just aim it that way."*<br>Once per short or long rest, when an officer within 30 feet of you casts a spell using a spell slot, you can spend one of your Hit Dice. The spell is cast as if the slot were one Rank higher, to a maximum of Rank 9. You can also do this for a spell of your own. |
-| **Annalist** | *"We've fought one of these before. Page forty. It favors its left side."*<br>As an Action, search the company's records for the weakness of an enemy you can see. Make a History check with a DC of 8 + its CR. On a success, choose an ally. The enemy is vulnerable to all the damage of that ally's next attack against it, if the attack is made before the end of your next turn. Once you succeed against an enemy, you can't do this to it again this combat. |
-| **Arcanist** | *"It's not in your book. It was in somebody's."*<br>Once per long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook. |
+##### Bodyguard
 
-#### Supplies
+*"Better me than them."*
 
-| Title | Ability |
-|:---|:---|
-| **Quartermaster** | *"Of course we have one. Who do you think packs the bags?"*<br>The company earns 10% more gp when it sells treasure.<br>A number of times equal to your proficiency bonus per long rest, you can say that you already packed something. Name an ordinary item from the equipment lists worth 50 gp or less and pay its price. As an Interaction, you pull it out, and you can hand it to an officer within 5 feet. It must be something you could have been carrying, and it can't be a potion or a poison. |
-| **Stable Master** | *"She's walked through worse than this, and complained less than you."*<br>The company's mounts have +10 feet of speed.<br>You also keep the company's mule, which follows you anywhere, even underground. It uses the normal statistics for a mule, but its hit point maximum is 5 times your level if that's higher. As a Bonus Action, you can have it move up to its speed. It can carry one officer of its own size or smaller, who climbs on or off using 5 feet of movement. It never attacks. If it dies, you can train another during an Extended Rest. |
+When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage.
+
+##### Weaponmaster
+
+*"It wasn't a bad hit. Look where his feet are."*
+
+When an officer within 30 feet of you hits with a weapon attack and rolls a 1 on any of the weapon's own damage dice, you can call out an opening. Choose one: the enemy is moved 5 feet in any direction you like, if it is Large or smaller, or the officer can immediately move up to 10 feet. Neither provokes opportunity attacks. This works once per attack, and your own attacks count.
+
+##### Weaponsmith
+
+*"That edge is good for one perfect cut. Don't waste it on a goblin."*
+
+During a long rest, you can hone a number of weapons equal to your proficiency bonus. Each holds one edge until your next long rest. When an officer hits with a honed weapon, they can spend its edge to turn the hit into a critical hit.
+
+\pagebreakNum
+
+### Care
+
+##### Chaplain
+
+*"I'll say a word for you. Try to deserve it."*
+
+When you finish a long rest, choose a Rank 1 spell from the Cleric or Paladin list. You can cast it once before your next long rest without using a spell slot. WIS is your spellcasting ability for it.
+
+##### Chef
+
+*"Eat. You can die on a full stomach like a civilized person."*
+
+Once per long rest, you can spend 1 hour making six snacks, in any mix of the kinds below. They stay good for 24 hours. Eating one is a Bonus Action. Feeding one to a creature within 5 feet is an Action.
+
+* **Hearty:** regain hit points equal to twice the Chef's proficiency bonus.
+* **Spicy:** your speed increases by 10 feet until the end of your next turn.
+* **Bracing:** you have advantage on your next Constitution saving throw within 1 minute.
+
+Eating two of the same kind doesn't add their speed or advantage together.
+
+##### Medic
+
+*"Stop squirming. You've got more of these than you think."*
+
+As an Action, make a Medicine check to treat an ally within 5 feet. The DC is 15, plus 2 for each enemy within 5 feet of you or your patient. On a success, the ally spends one of their Hit Dice, and you roll it to heal them.
+
+\columnbreak
+
+### Care (continued)
+
+##### Provost
+
+*"Look at me, soldier. What's your name? Good. What's mine?"*
+
+As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choose one effect on them that began with a failed Wisdom saving throw. They immediately repeat the save with advantage, and the effect ends for them on a success. You can try this only once for each effect on each officer.
+
+##### Surgeon
+
+*"This will hurt. That's how you'll know you're still alive."*
+
+Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. The patient chooses how many of their Hit Dice to spend. Then make a Medicine check with a DC of 23 + their Exhaustion Degree, minus 3 for each Hit Die spent. On a success, they lose one degree of Exhaustion. These Hit Dice don't restore hit points, and they are spent even if the check fails.
+
+\pagebreakNum
+
+### Lore
+
+##### Adept
+
+*"Take what you need. Just aim it that way."*
+
+Once per short or long rest, when an officer within 30 feet of you casts a spell using a spell slot, you can spend one of your Hit Dice. The spell is cast as if the slot were one Rank higher, to a maximum of Rank 9. You can also do this for a spell of your own.
+
+##### Annalist
+
+*"We've fought one of these before. Page forty. It favors its left side."*
+
+As an Action, search the company's records for the weakness of an enemy you can see. Make a History check with a DC of 8 + its CR. On a success, choose an ally. The enemy is vulnerable to all the damage of that ally's next attack against it, if the attack is made before the end of your next turn. Once you succeed against an enemy, you can't do this to it again this combat.
+
+##### Arcanist
+
+*"It's not in your book. It was in somebody's."*
+
+Once per long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook.
+
+\columnbreak
+
+### Supplies
+
+##### Quartermaster
+
+*"Of course we have one. Who do you think packs the bags?"*
+
+The company earns 10% more gp when it sells treasure.
+
+A number of times equal to your proficiency bonus per long rest, you can say that you already packed something. Name an ordinary item from the equipment lists worth 50 gp or less and pay its price. As an Interaction, you pull it out, and you can hand it to an officer within 5 feet. It must be something you could have been carrying, and it can't be a potion or a poison.
+
+##### Stable Master
+
+*"She's walked through worse than this, and complained less than you."*
+
+The company's mounts have +10 feet of speed.
+
+You also keep the company's mule, which follows you anywhere, even underground. It uses the normal statistics for a mule, but its hit point maximum is 5 times your level if that's higher. As a Bonus Action, you can have it move up to its speed. It can carry one officer of its own size or smaller, who climbs on or off using 5 feet of movement. It never attacks. If it dies, you can train another during an Extended Rest.
 
 \pagebreakNum
 
 <style>
-  .phb#p40:after{display:none;}
+  .phb#p42:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -1820,7 +1927,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p41:after { display:none; }
+   .phb#p43:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
@@ -1847,7 +1954,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.28.0
+  Version 1.28.1
 
  </div>
  
