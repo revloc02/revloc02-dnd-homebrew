@@ -177,7 +177,7 @@ Each roll is **one skill check**. Pick **one** skill from **either** table, not 
 - **Turned down:** Worth double. Strong parties will get pristine results often, and what parts are worth is where we keep those parties in check.
 - **Other uses:** A quest or a recipe can ask for a pristine part.
 
-### Harvester's Eye
+### Clean Cut
 
 A permanent bonus to harvesting rolls, set by the character's best pristine harvest.
 
@@ -189,6 +189,7 @@ A permanent bonus to harvesting rolls, set by the character's best pristine harv
 | Very Rare | +4 |
 | Legendary | +5 |
 
+- **Name:** Was "Harvester's Eye." An eye is a body part, which is confusing in these rules, and we avoid apostrophes in ability names. Clean Cut also says how you earn it.
 - **Keep only the highest.** The bonuses don't add together.
 - **Meat can earn the +1, but nothing higher.** It is by far the easiest pristine harvest. A new character can get started by dressing a boar well, but carving a good Tarrasque steak shouldn't make anyone a master.
 - **Only the character who rolled earns it,** not helpers.
@@ -220,11 +221,13 @@ When a mishap or catastrophe does damage, the monster's CR sets how much. A DC 1
 - **Before:** A catastrophe did 2d12 for every point past -10, with no save. The harder the part, the faster it grew: one bad roll on a dragon egg could do over 100 damage.
 - **Why this table:** The numbers are the two lower columns of the DMG's damage table for hazards (p. 249), read by the monster's CR.
 
-### Value
+### Price
 
-**Value = Monster's XP x Anatomy % x Rarity**
+**Price = Monster's XP x Value % x Rarity**
 
-| Anatomy | Anatomy % |
+A pristine part adds 50% to the final price.
+
+| Anatomy | Value % |
 |---|--:|
 | Meat | 1% |
 | Appendage | 2% |
@@ -238,24 +241,32 @@ That makes a whole carcass worth 26% of its XP, if every roll succeeds and nothi
 - **Before:** XP x base DC x CON x (Misc Mod + 5) squared / 50,000. At Medium, that was XP x 5, 10, 15 or 20%, x CON / 20.
 - **CON dropped:** Tougher monsters already have more XP, so it mostly counted the same thing twice.
 - **The square dropped:** It made prices climb too fast. Rarity does that job now.
-- **Name:** The percentage was called the "share," which was hard to follow once it was mentioned away from its table.
+- **Names:** The percentage was called "share," then "Anatomy %." Neither said what it was for. The section was "What It's Worth" in the appendix. It is now "Setting the Price," to match "Setting the DC."
 - **Turned down:** Percentages twice as big (52% for a whole carcass), which was close to the old formula. The world is gritty and low magic, parts are only one piece of an adventure's treasure, and Rarity and pristine both push prices up. It's easier to raise prices later than to take money away.
 
 ### Rarity
 
-Rarity changes only the price.
+Rarity is how hard a part is to come by, and how much people want it. It changes only the price.
 
 | Rarity | Price | When to use it |
 |---|--:|---|
 | Common | x1 | Most parts, most of the time |
 | Uncommon | x2 | Hard to find, or often asked for |
-| Rare | x4 | Few of these monsters exist, or only a specialist would know what to do with it |
+| Rare | x4 | The monster is hard to find, and the part does something almost nothing else can |
 | Very Rare | x7 | Most buyers have only heard of it |
 | Legendary | x10 | There may never be another |
 
-*DM Note: Choosing a Rarity* says to start at Common, and that being a Fundamentum isn't a reason to go up, since it already earns the highest Anatomy %.
+Start at Common and move up one step for each *yes*:
 
-| Part | XP | Anatomy % | Rarity | Value |
+- Is this kind of monster hard to find?
+- Does the part do something almost nothing else can?
+- Is someone looking for it right now?
+
+- **Why it has examples and questions:** Once Handling had them, this became the hardest part to apply. It is built the same way on purpose.
+- **Legendary isn't for adding up reasons:** Three yeses make Very Rare. Legendary is the DM's call, for a part that may never be sold again. It works like Mythic does in Handling.
+- **What it isn't:** Not how hard the part was to cut out (that's Handling), and not which part is best (that's Value %). *DM Note: What Rarity Isn't* says so.
+
+| Part | XP | Value % | Rarity | Price |
 |---|--:|--:|--:|--:|
 | Gorgon breath organ (Rare) | 1,800 | 10% | x4 | 720 gp |
 | Beholder main eye (Rare) | 10,000 | 10% | x4 | 4,000 gp |
@@ -302,7 +313,7 @@ A guideline. Full price needs the right buyer.
 
 ### Using parts
 
-- **Crafting:** A part counts at its full value toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword, and a wolf hide doesn't.
+- **Crafting:** A part counts at its full price toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword, and a wolf hide doesn't.
 - **Higher Rank Magic:** Spells above Rank 5 already take a whole coven or order. Rare parts are natural materials for that work.
 - **Trophies:** A skull over the mantel tells people who they're dealing with.
 - **Dinner:** Sometimes it's just owlbear stew.
@@ -326,5 +337,6 @@ A full crafting system is its own project and doesn't belong in this appendix.
 - Every DM Note has its own topic heading, so someone skimming can find the one they want. This now goes for the whole document. Avoid stacking two notes when the other column has room.
 - The summary is the bare minimum: a bolded label for each step, so a player who knows the process can play from it. Success and Failure are 3a and 3b, because they are the two outcomes of the roll. The kit is step 0, because you need it before you start.
 - Examples shouldn't use good creatures, so no example needs a "but you shouldn't."
+- The summary box is as wide as its column. That is the `wide-box` style, and it only affects this box.
 - The two formulas use the `formula` style, a highlighted line. It and the tighter DM Note spacing are in the style block at the top of the house rules.
-- The Anatomy, Handling and mishap tables span both columns, so they have room for thorough examples.
+- The Anatomy, Handling, mishap and Rarity tables span both columns, so they have room for thorough examples.

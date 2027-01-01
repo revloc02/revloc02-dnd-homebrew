@@ -6,6 +6,7 @@
 }
   .phb .descriptive h5{ margin-top:0; margin-bottom:3px; }
   .phb .descriptive p{ margin-top:0; margin-bottom:0; }
+  .phb .wide-box blockquote{ margin-left:0; margin-right:0; }
   .phb .formula{ margin:8px 0; padding:7px 4px; text-align:center; background-color:#E0E5C1; border-top:2px solid #58180D; border-bottom:2px solid #58180D; break-inside:avoid; }
   .phb .formula p{ margin:0; padding:0; text-indent:0; }
 </style>
@@ -1833,6 +1834,8 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 
 \columnbreak
 
+<div class='wide-box'>
+
 > #### Monster Harvesting Summary
 > **0. Kit:** Bring one, or DC +5<br>
 > **1. Anatomy:** Choose a part<br>
@@ -1840,7 +1843,9 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 > **3. Roll:** Make a skill check
 > <span style='display:block;padding-left:2.2em;text-indent:-1.1em;'><strong>3a. Success:</strong> You get it. By 10+, <strong>pristine</strong></span>
 > <span style='display:block;padding-left:2.2em;text-indent:-1.1em;'><strong>3b. Failure:</strong> Ruined. By 6+, <strong>mishap</strong>. By 11+, <strong>catastrophe</strong></span>
-> **4. Value:** XP × Anatomy % × Rarity
+> **4. Price:** XP × Value % × Rarity
+
+</div>
 
 <div class='wide'>
 
@@ -2055,9 +2060,9 @@ If a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 
 
 \columnbreak
 
-### Harvester's Eye
+### Clean Cut
 
-Harvester's Eye is a special ability that gives you a **permanent bonus** to every harvesting roll. You earn it with exceptional work: harvest a pristine part, and its Rarity sets your bonus.
+Clean Cut is a special ability that gives you a **permanent bonus** to every harvesting roll. You earn it with exceptional work: harvest a pristine part, and its Rarity sets your bonus.
 
 | Pristine Part | Bonus |
 |:---|:---:|
@@ -2099,17 +2104,21 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 
 \pagebreakNum
 
-### What It's Worth
+### Setting the Price
 
 <div class='formula'>
 
-**Value = Monster's XP × Anatomy % × Rarity**
+**Price = Monster's XP × Value % × Rarity**
 
 </div>
 
-These prices are a starting point too. The DM can adjust them to suit the buyer, the market, or the campaign.
+**This is a starting point.** The DM can adjust any price to suit the buyer, the market, or the campaign.
 
-| Anatomy | Anatomy % |
+**Value %** comes from the Anatomy. Better parts are worth a bigger piece of the monster's XP. If the part is pristine, add 50% to the final price.
+
+\columnbreak
+
+| Anatomy | Value % |
 |:---|:---:|
 | Meat | 1% |
 | Appendage | 2% |
@@ -2118,23 +2127,53 @@ These prices are a starting point too. The DM can adjust them to suit the buyer,
 | Internal Organ | 6% |
 | Fundamentum | 10% |
 
-| Rarity | Price | When to Use It |
-|:---|:---:|:---|
-| Common | ×1 | Most parts, most of the time |
-| Uncommon | ×2 | Hard to find, or often asked for |
-| Rare | ×4 | Few of these monsters exist |
-| Very Rare | ×7 | Most buyers have only heard of it |
-| Legendary | ×10 | There may never be another |
+<div class='wide'>
+
+### Rarity
+
+Rarity is how hard a part is to come by, and how much people want it. Think like a buyer: *how often do I get the chance to buy one of these?*
+
+| Rarity | Price | Example | Why |
+|:---|:---:|:---|:---|
+| **Common** | ×1 | An owlbear's hide, a griffon's feathers | Hunters bring these in all the time |
+| | | A black dragon's horns | They're handsome, but plenty of things have horns |
+| **Uncommon** | ×2 | A giant spider's venom | Every alchemist in town is asking for it |
+| | | A rust monster's antennae | Almost nothing else can do what they do |
+| **Rare** | ×4 | A basilisk's eyes | Basilisks are hard to find, and so is that power |
+| | | A beholder's main eye | Few have ever been sold, and it stops magic |
+| **Very Rare** | ×7 | A red dragon's breath organ, when a wizard needs one | It's hard to find, it makes dragon fire, and someone wants it now |
+| **Legendary** | ×10 | A dragon's unlaid egg | Most kings have never seen one |
+| | | The Tarrasque's heart | There's only one Tarrasque |
+
+</div>
+
+##### Finding the Right Rarity
+
+**Start at Common.** Most parts stay there. Then ask these questions, and move up one step for each *yes*.
+
+* Is this kind of monster hard to find?
+* Does the part do something almost nothing else can?
+* Is someone looking for it right now?
 
 <div class='descriptive'>
 
-##### DM Note: Choosing a Rarity
+##### DM Note: What Rarity Isn't
 
-Use Common unless there's a reason not to. A Fundamentum already earns the highest Anatomy %, so being a Fundamentum isn't a reason by itself. Raise the Rarity when the monster is hard to find, or when buyers badly want the part.
+Rarity isn't about how hard the part was to cut out. That's Handling. It also isn't about which part is best. That's Value&nbsp;%.
 
 </div>
 
 \columnbreak
+
+<div class='descriptive'>
+
+##### DM Note: When to Use Legendary
+
+Don't add up your way to Legendary. Save it for a part that may never be sold again.
+
+</div>
+
+\pagebreakNum
 
 ### Selling Parts
 
@@ -2148,9 +2187,11 @@ Full price takes the right buyer. There are no magic shops, and nobody in a vill
 
 Above that, finding the one right buyer is an adventure of its own. They might pay with land, a title, a ship, or a favor. The wrong people may hear about it too.
 
+\columnbreak
+
 ### Using Parts
 
-* **Crafting:** A part counts at full value toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword. A wolf hide doesn't.
+* **Crafting:** A part counts at full price toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword. A wolf hide doesn't.
 * **Higher Rank Magic:** A coven or order working a spell above Rank 5 may ask for rare parts. See [Higher Rank Magic](#campaign-world-setting-adventurers-are-rare-epic-10-higher-rank-magic).
 * **Trophies:** A skull over the mantel tells people who they're dealing with.
 * **Dinner:** Sometimes it's just owlbear stew.
@@ -2167,7 +2208,7 @@ Harvested parts are part of the adventure's treasure, not extra on top. If the p
 
 ### Example: Brok and the Black Dragon
 
-*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Labor table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
+*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Labor table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Clean Cut +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
 
 *Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. She uses the Knowledge table, and her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
 
@@ -2316,7 +2357,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 \pagebreakNum
 
 <style>
-  .phb#p47:after{display:none;}
+  .phb#p48:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -2327,7 +2368,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p48:after { display:none; }
+   .phb#p49:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
@@ -2354,7 +2395,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.41.0
+  Version 1.42.0
 
  </div>
  
