@@ -4,6 +4,10 @@
     font-weight: bold;
     color:#000080;
 }
+  .phb .descriptive h5{ margin-top:0; margin-bottom:3px; }
+  .phb .descriptive p{ margin-top:0; margin-bottom:0; }
+  .phb .formula{ margin:8px 0; padding:7px 4px; text-align:center; background-color:#E0E5C1; border-top:2px solid #58180D; border-bottom:2px solid #58180D; break-inside:avoid; }
+  .phb .formula p{ margin:0; padding:0; text-indent:0; }
 </style>
 
 <img src='https://www.gmbinder.com/images/mFqaTrC.jpg' class='cover-image' style='position:absolute;top:-45px;left:0px;width:825px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
@@ -168,7 +172,9 @@ Adventuring isn't a profession. It's what happens when ordinary people are drive
 
 <div class='descriptive'>
 
-**DM Note:** In official D&D content, "adventurers" can usually be replaced with "mercenaries" without issue.
+##### DM Note: Mercenaries, Not Adventurers
+
+In official D&D content, "adventurers" can usually be replaced with "mercenaries" without issue.
 
 </div>
 
@@ -182,7 +188,9 @@ There are no magic shops. Potions can occasionally be found for sale, and a comm
 
 <div class='descriptive'>
 
-**DM Note:** This is about the world, not the players' treasure. The PCs are heroes, and they'll find wonderful — even magical — rewards. But unlike the world around them, they'll earn those rewards through adventure. A magic item won't be something anyone can buy down the street — it will be a rare and precious find that sets them apart.
+##### DM Note: Magic Items for the Party
+
+This is about the world, not the players' treasure. The PCs are heroes, and they'll find wonderful — even magical — rewards. But unlike the world around them, they'll earn those rewards through adventure. A magic item won't be something anyone can buy down the street — it will be a rare and precious find that sets them apart.
 
 </div>
 
@@ -231,7 +239,9 @@ Humans and the good races are rarely the enemy. Bandits, cultists, and villainou
 
 <div class='descriptive'>
 
-**DM Note:** When running published adventures, replace human villains with monstrous ones wherever it fits: evil humanoids, monsters disguised as people, or creatures serving dark powers. Keep the adventure's premise and structure intact. Change who the villains are, not what they are doing.
+##### DM Note: Running Published Adventures
+
+When running published adventures, replace human villains with monstrous ones wherever it fits: evil humanoids, monsters disguised as people, or creatures serving dark powers. Keep the adventure's premise and structure intact. Change who the villains are, not what they are doing.
 
 </div>
 
@@ -462,7 +472,9 @@ Removing the automatic full heal introduces more grit into the game. Characters 
 
 <div class='descriptive'>
 
-**DM Note:** The expectation is 6–8 encounters between long rests. Also worth noting: the existing Long Rest rule states that characters can only benefit from one long rest every 24 hours (PHB p. 186).
+##### DM Note: Pacing Long Rests
+
+The expectation is 6–8 encounters between long rests. Also worth noting: the existing Long Rest rule states that characters can only benefit from one long rest every 24 hours (PHB p. 186).
 
 </div>
 
@@ -516,7 +528,9 @@ Heroic Favor points in the pool should be represented by a physical object at th
 
 <div class='descriptive'>
 
-**DM Note:** The pool's maximum size is up to the DM. A good rule of thumb is 1 to 3 times the number of characters in the party.
+##### DM Note: Pool Size
+
+The pool's maximum size is up to the DM. A good rule of thumb is 1 to 3 times the number of characters in the party.
 
 </div>
 
@@ -1037,7 +1051,9 @@ The amount of time required is 48 hours per level the character desires to advan
 
 <div class='descriptive'>
 
-**DM Note:** The DM may choose to allow the character the option of trading **double the cost** for **half the time** or vice versa.
+##### DM Note: Trading Time for Money
+
+The DM may choose to allow the character the option of trading **double the cost** for **half the time** or vice versa.
 
 </div>
 
@@ -1095,7 +1111,9 @@ A favor could be a discount when making a purchase, or a greater potential when 
 
 <div class='descriptive'>
 
-**DM Note:** If one or more of these Housekeeping items is important to you as the DM you can reward a player more handsomely for completing it. For example, recording the session could be rewarded with a full point of Heroic Favor.
+##### DM Note: Bigger Rewards
+
+If one or more of these Housekeeping items is important to you as the DM you can reward a player more handsomely for completing it. For example, recording the session could be rewarded with a full point of Heroic Favor.
 
 </div>
 
@@ -1617,7 +1635,9 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 <div class='descriptive'>
 
-**DM Note:** A good time to hand out titles is when the party founds its company and picks a name and a banner. Titles work best when they match what a character already does. Let the player explain why the job is theirs.
+##### DM Note: Handing Out Titles
+
+A good time to hand out titles is when the party founds its company and picks a name and a banner. Titles work best when they match what a character already does. Let the player explain why the job is theirs.
 
 </div>
 
@@ -1814,11 +1834,13 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 \columnbreak
 
 > #### Monster Harvesting Summary
-> 1. Choose an **Anatomy**, such as Fluid or Internal Organ
-> 2. The DM sets the DC: **Anatomy + CR/4 + size + Handling**
-> 3. Pick **one** skill and roll **once**
-> 4. Beat the DC by **10**: the part is **pristine**
-> 5. Miss by **6** or more: something goes wrong
+> **0. Kit:** Bring one, or DC +5<br>
+> **1. Anatomy:** Choose a part<br>
+> **2. DC:** Anatomy + CR/4 + Size + Handling<br>
+> **3. Skill:** One skill, one roll<br>
+> **4. Success:** You get it. By 10+, **pristine**<br>
+> **5. Failure:** Ruined. By 6+, **mishap**. By 11+, **catastrophe**<br>
+> **6. Value:** XP × Share × Rarity
 
 <div class='wide'>
 
@@ -1830,16 +1852,16 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 | **Appendage** | 10 | Claws, horns, teeth, tusks, beaks, tails, wings, hooves, tentacles, bones, skulls, a golem's fist | Indefinitely |
 | **Fluid** | 13 | Blood, venom, acid, ink, sap, slime, a construct's oil, a ghost's ectoplasm | A week, sealed |
 | **Integument** | 16 | Hide, fur, feathers, scales, shell, chitin, bark, metal plating, a mummy's wrappings | A week |
-| **Internal Organ** | 19 | Heart, eyes, liver, brain, stomach, venom glands, ink sacs, spore pods, a construct's gears | 2–3 days |
-| **Fundamentum** | 22 | The part that holds the monster's magic, or an unlaid egg | It varies |
+| **Internal Organ** | 19 | Heart, eyes, liver, brain, stomach, venom glands, ink sacs, spore pods, a construct's gears, an unlaid egg | 2–3 days |
+| **Fundamentum** | 22 | The one part that holds the monster's magic | It varies |
 
 </div>
 
-Anatomy is the kind of part you're after. One roll covers everything of that Anatomy, so a dragon's claws, horns, and teeth are a single roll. You get **one try** for each. If a monster has something special, like a beholder's eye stalks, the DM can make it a separate roll.
+Anatomy is the kind of part you're after. One roll covers everything of that Anatomy, so a dragon's claws, horns, and teeth are a single roll. You get **one try** for each. If a monster has something special, like a beholder's eye stalks or a dragon's unlaid egg, the DM can make it a separate roll.
 
 ##### The Fundamentum
 
-Ask what makes this monster *this monster*. The part its magic comes from is the Fundamentum, even if it's also an eye, a horn, or a heart. A monster usually has one. Ordinary animals have none.
+Ask what makes this monster *this monster*. The part its magic comes from is the Fundamentum, even if it's also an eye, a hide, or a heart. A monster usually has one. Ordinary animals have none.
 
 \columnbreak
 
@@ -1848,15 +1870,22 @@ Ask what makes this monster *this monster*. The part its magic comes from is the
 | Basilisk | The eyes that turn you to stone |
 | Rust Monster | The antennae that rust metal |
 | Dragon | The organ that makes its breath weapon |
-| Dragon, with eggs | An unlaid egg, as well as the breath organ |
-| Unicorn | The horn, though a unicorn shouldn't be harvested |
+| Displacer Beast | The hide that makes it seem to be somewhere else |
+| Troll | The gland that makes it grow back |
+| Golem | The core that brings it to life |
 | Tarrasque | The heart that drives its endless hunger |
 
 \pagebreakNum
 
 ### Setting the DC
 
-Start with the Anatomy's DC. Add the monster's **CR divided by 4**, rounded to the nearest whole number. Then add its size and the part's Handling.
+<div class='formula'>
+
+**DC = Anatomy + CR/4 + Size + Handling**
+
+</div>
+
+Round CR/4 to the nearest whole number. Size and Handling are in the tables on this page.
 
 <div class='descriptive'>
 
@@ -1930,9 +1959,9 @@ Don't add up your way to Mythic. Stop at Very Hard, and save Mythic for the few 
 
 ### Choose Your Skill
 
-Pick **one** skill from **either** the Head table **or** the Body table, not both. Then roll **once**.
+Pick **one** skill from **either** the Knowledge table **or** the Labor table, not both. Then roll **once**.
 
-##### The Head Table: What Is the Creature?
+##### Knowledge Table: You Know the Creature
 
 | Creature | Fits | Best Fit\* |
 |:---|:---|:---|
@@ -1952,11 +1981,19 @@ Pick **one** skill from **either** the Head table **or** the Body table, not bot
 
 \* **Best Fit:** +2 to your roll if you're proficient in that skill.
 
+<div class='descriptive'>
+
+##### DM Note: Buffed Parties
+
+Rate Handling by the part, not the party. Good preparation should make the job easier.
+
+</div>
+
 \columnbreak
 
 ### — OR —
 
-##### The Body Table: What Is the Part?
+##### Labor Table: You Do the Hard Work
 
 | Anatomy | Roll | Fits |
 |:---|:---:|:---|
@@ -1965,7 +2002,7 @@ Pick **one** skill from **either** the Head table **or** the Body table, not bot
 | Fluid | CON | Medicine, alchemist's supplies |
 | Integument | STR | Athletics, leatherworker's tools |
 | Internal Organ | CON | Medicine, poisoner's kit |
-| Fundamentum | — | *Use the Head table* |
+| Fundamentum | — | *Use the Knowledge table* |
 
 Roll with the ability shown, and add your proficiency bonus if you have the skill or the tool. This number isn't on your character sheet.
 
@@ -1975,15 +2012,11 @@ Roll with the ability shown, and add your proficiency bonus if you have the skil
 
 Allow other skills when they make sense. Spells and features that boost ability checks can help too. Decide what fits the time the work takes.
 
-##### DM Note: Buffed Parties
-
-Rate Handling by the part, not the party. Good preparation should make the job easier.
-
 </div>
 
 ### Harvesting Kit
 
-**50 gp, 10 lb.** Saws, knives, hooks, jars, salt, and spirits. It includes the tools in the Body table.
+**50 gp, 10 lb.** Saws, knives, hooks, jars, salt, and spirits. It includes the tools in the Labor table.
 
 Without a kit, add **5 to the DC** for everything except Meat, where a dagger will do. One kit serves one roll at a time.
 
@@ -2022,7 +2055,7 @@ If a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 
 
 ### Harvester's Eye
 
-Great work sharpens your eye. When you harvest a pristine part, you gain a **permanent bonus** to your harvesting rolls, based on the part's Rarity.
+Harvester's Eye is a special ability that gives you a **permanent bonus** to every harvesting roll. You earn it with exceptional work: harvest a pristine part, and its Rarity sets your bonus.
 
 | Pristine Part | Bonus |
 |:---|:---:|
@@ -2066,7 +2099,11 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 
 ### What It's Worth
 
-**Value = the monster's XP × the Anatomy's share × Rarity**
+<div class='formula'>
+
+**Value = Monster's XP × Share × Rarity**
+
+</div>
 
 | Anatomy | Share of XP |
 |:---|:---:|
@@ -2091,10 +2128,6 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 
 Use Common unless there's a reason not to. The share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.
 
-##### DM Note: Treasure Balance
-
-Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.
-
 </div>
 
 \columnbreak
@@ -2114,17 +2147,25 @@ Above that, finding the one right buyer is an adventure of its own. They might p
 ### Using Parts
 
 * **Crafting:** A part counts at full value toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword. A wolf hide doesn't.
-* **Higher Rank Magic:** A coven or order working a spell above Rank 5 may ask for rare parts. See [Higher Rank Magic](#campaign-world-setting-epic-10-higher-rank-magic).
+* **Higher Rank Magic:** A coven or order working a spell above Rank 5 may ask for rare parts. See [Higher Rank Magic](#campaign-world-setting-adventurers-are-rare-epic-10-higher-rank-magic).
 * **Trophies:** A skull over the mantel tells people who they're dealing with.
 * **Dinner:** Sometimes it's just owlbear stew.
+
+<div class='descriptive'>
+
+##### DM Note: Treasure Balance
+
+Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.
+
+</div>
 
 <div class='wide'>
 
 ### Example: Brok and the Black Dragon
 
-*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Body table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
+*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Labor table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
 
-*Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. She uses the Head table, and her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
+*Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. She uses the Knowledge table, and her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
 
 *An hour later they have one fine set of horns, and one wizard who needs a new robe.*
 
@@ -2244,7 +2285,9 @@ The DM examines the battlefield and **briefly describes the apparent intentions 
 
 <div class='descriptive'>
 
-**DM Note:** This is not a free Insight check. It is a structured moment in each round that prompts the DM to build drama and tension — a narrative catalyst woven into the mechanics of combat. *"Rage blazing in its eyes, the dragon draws a slow, deep breath,"* or *"The knave's eyes dart toward the alley — he looks like he's about to run."* Use this phase to hint at surprises, signal that the party may be in over their heads, or foreshadow a shift in the scene. The Omen Phase gives players the information they need to make interesting decisions in the Planning Phase. It is, at its core, about telling a story together.
+##### DM Note: Not a Free Insight Check
+
+This is not a free Insight check. It is a structured moment in each round that prompts the DM to build drama and tension — a narrative catalyst woven into the mechanics of combat. *"Rage blazing in its eyes, the dragon draws a slow, deep breath,"* or *"The knave's eyes dart toward the alley — he looks like he's about to run."* Use this phase to hint at surprises, signal that the party may be in over their heads, or foreshadow a shift in the scene. The Omen Phase gives players the information they need to make interesting decisions in the Planning Phase. It is, at its core, about telling a story together.
 
 </div>
 
@@ -2307,7 +2350,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.39.0
+  Version 1.40.0
 
  </div>
  

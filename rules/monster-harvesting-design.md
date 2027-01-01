@@ -28,8 +28,8 @@ Anatomy is the kind of part. It sets the base DC.
 | Appendage | 10 | Claw, horn, tooth, beak, tail, wing, bone, skull |
 | Fluid | 13 | Blood, venom, sap, slime, ink, ectoplasm |
 | Integument | 16 | Hide, scales, feathers, shell, bark, plating |
-| Internal Organ | 19 | Heart, eye, liver, gizzard, gland |
-| Fundamentum | 22 | The part that holds the monster's magic, or an unlaid egg |
+| Internal Organ | 19 | Heart, eye, liver, gizzard, gland, an unlaid egg |
+| Fundamentum | 22 | The part that holds the monster's magic |
 
 - **Before:** Four classes: Appendage 5, Integument 10, Internal Organ 15, Fundamentum 20. Blood and bones were Internal Organs.
 - **Spacing:** Steps of 3 from 5 to 20 kept the old low and high with no ties. Steps of 4 or 5 put the Fundamentum out of reach too early. Then every number except Meat went up by 2, to cancel out the +2 for a Best Fit skill (see Skills). We may revisit these numbers.
@@ -37,8 +37,8 @@ Anatomy is the kind of part. It sets the base DC.
 - **Fluid:** Collecting it is a different job from cutting out an organ. Without it, oozes and ghosts have almost nothing to harvest.
 - **Integument above Fluid:** Taking a hide off in one usable piece is skilled work.
 - **Bones and skulls are Appendages:** They are sturdy and don't spoil.
-- **Fundamentum beats location:** A part that holds the monster's magic is its Fundamentum, even if it is also an eye or a horn. A monster *usually* has one. A dragon can have two: its breath organ and an egg.
-- **Eggs:** This means an unlaid egg, cut from inside the carcass. Getting it out whole is about the hardest job there is.
+- **Fundamentum beats location:** A part that holds the monster's magic is its Fundamentum, even if it is also an eye or a horn. A monster *usually* has one.
+- **Eggs:** This means an unlaid egg, cut from inside the carcass. Getting it out whole is about the hardest job there is, so its Handling is Mythic. It is an Internal Organ, and the DM can make it a separate roll. It was a Fundamentum at first, carried over from the old spreadsheet, but an egg isn't where the monster's magic comes from.
 - **Name:** Was "Harvest Class." Class already means character class.
 
 ### Size
@@ -100,7 +100,7 @@ DM Note in the appendix: *Spells and features that boost ability checks can help
 | Part | Anatomy | CR/4 | Size | Handling | DC |
 |---|--:|--:|--:|--:|--:|
 | Adult black dragon, hide | 16 | 4 | 2 | 0 | 22 |
-| Adult black dragon, unlaid egg | 22 | 4 | 2 | 8 | 36 |
+| Adult black dragon, unlaid egg | 19 | 4 | 2 | 8 | 33 |
 | Tarrasque (Colossal), claw | 10 | 8 | 4 | 0 | 22 |
 | Tarrasque (Colossal), heart | 22 | 8 | 4 | 8 | 42 |
 
@@ -116,7 +116,7 @@ In these rules, a "part" means everything that one roll covers.
 
 Pick **one** skill from **either** table, then roll once. Nothing stacks.
 
-**Use your head: what is the creature?** Roll the skill with its usual ability. A Best Fit skill gives +2 to the roll if you are proficient in it.
+**Knowledge table: you know the creature.** Roll the skill with its usual ability. A Best Fit skill gives +2 to the roll if you are proficient in it.
 
 | Creature | Fits | Best Fit: +2 to your roll |
 |---|---|---|
@@ -134,7 +134,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 | Plant | Survival | Nature |
 | Undead | Medicine | Religion |
 
-**Use your body: what is the part?** Roll the ability shown, plus your proficiency bonus if you have the skill or tool.
+**Labor table: you do the hard work.** Roll the ability shown, plus your proficiency bonus if you have the skill or tool.
 
 | Part | Roll with | Fits | Why |
 |---|---|---|---|
@@ -152,7 +152,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Fundamentum:** Strong arms can get you a horn. The best part takes someone who understands the creature.
 - **A bonus, not a penalty:** Players see +2 for Best Fit instead of -2 for the rest. The base DCs went up by 2 (except Meat), so a trained harvester's odds stayed the same.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
-- **Layout:** People skim. Call them the Head table and the Body table, say "one or the other, not both," put a big OR between them, and keep Best Fit on the right with its +2 in a note under the table.
+- **Layout:** People skim. Call them the Knowledge table and the Labor table, say "one or the other, not both," put a big OR between them, and keep Best Fit on the right with its +2 in a note under the table. They were the Head table and the Body table for a while, which was confusing in rules about harvesting heads and bodies.
 
 ### Harvesting Kit
 
@@ -161,7 +161,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Why there is a kit:** Harvesting isn't a casual activity. How many kits to bring is a real decision before the hunt.
 - **Why +5:** The failure tiers are each 5 wide, so going without a kit makes a bad roll one tier worse.
 - **Price:** The same as the most expensive kits in the PHB. An earlier draft said 30 gp, which was low. Buying the five tools in the skill table separately costs 114 gp.
-- **Tools:** The kit covers the tools in the "use your body" table.
+- **Tools:** The kit covers the tools in the Labor table.
 - **Supplies:** Not counted. Assume they get restocked in town.
 - **Quartermaster:** The title can have "already packed" a kit, since its limit is 50 gp. That is on purpose: planning ahead is that title's job.
 
@@ -258,7 +258,7 @@ DM Note in the appendix: *Use Common unless there's a reason not to. The Anatomy
 |---|--:|--:|--:|--:|
 | Gorgon breath organ (Rare) | 1,800 | 10% | x4 | 720 gp |
 | Beholder main eye (Rare) | 10,000 | 10% | x4 | 4,000 gp |
-| Adult black dragon egg (Legendary) | 11,500 | 10% | x10 | 11,500 gp |
+| Adult black dragon egg (Legendary) | 11,500 | 6% | x10 | 6,900 gp |
 | Tarrasque heart (Legendary) | 155,000 | 10% | x10 | 155,000 gp |
 
 - **Handy shortcut:** A Legendary Fundamentum is worth the monster's XP in gold.
@@ -323,5 +323,8 @@ DM Note in the appendix: *Keep the descriptions light. "You work the gland free 
 
 ## Layout
 
-- Every DM Note has its own topic heading, so someone skimming can find the one they want.
+- Every DM Note has its own topic heading, so someone skimming can find the one they want. This now goes for the whole document. Avoid stacking two notes when the other column has room.
+- The summary is the bare minimum: a bolded label for each step, so a player who knows the process can play from it.
+- Examples shouldn't use good creatures, so no example needs a "but you shouldn't."
+- The two formulas use the `formula` style, a highlighted line. It and the tighter DM Note spacing are in the style block at the top of the house rules.
 - The Anatomy, Handling and mishap tables span both columns, so they have room for thorough examples.
