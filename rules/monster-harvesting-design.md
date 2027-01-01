@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes, success, failure, value and spoilage are settled. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes, success, failure, value, spoilage, the kit and Harvester's Eye are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -153,6 +153,17 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
 - **Layout:** People skim. Say "pick one" before the tables, put a big OR between them, and keep Best Fit on the right.
 
+### Harvesting Kit
+
+**Harvesting Kit** (50 gp, 10 lb.): saws, knives, hooks, jars, salt and spirits. Without one, add 5 to the DC for everything except Meat, where a dagger will do. One kit serves one harvest at a time.
+
+- **Why there is a kit:** Harvesting isn't a casual activity. How many kits to bring is a real decision before the hunt.
+- **Why +5:** The failure tiers are each 5 wide, so going without a kit makes a bad roll one tier worse.
+- **Price:** The same as the most expensive kits in the PHB. An earlier draft said 30 gp, which was low. Buying the five tools in the skill table separately costs 114 gp.
+- **Tools:** The kit covers the tools in the "use your body" table.
+- **Supplies:** Not counted. Assume they get restocked in town.
+- **Quartermaster:** The title can have "already packed" a kit, since its limit is 50 gp. That is on purpose: planning ahead is that title's job.
+
 ### Success
 
 | Result | What you get |
@@ -164,6 +175,25 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Why this version:** One d20 decides everything, and the party only writes something down when it happens.
 - **Turned down:** Worth double. Strong parties will get pristine results often, and what parts are worth is where we keep those parties in check.
 - **Other uses:** A quest or a recipe can ask for a pristine part.
+
+### Harvester's Eye
+
+A permanent bonus to harvesting rolls, set by the character's best pristine harvest.
+
+| Best pristine harvest | Bonus |
+|---|--:|
+| Common | +1 |
+| Uncommon | +2 |
+| Rare | +3 |
+| Very Rare | +4 |
+| Legendary | +5 |
+
+- **Keep only the highest.** The bonuses don't add together.
+- **Meat can earn the +1, but nothing higher.** It is by far the easiest pristine harvest. A new character can get started by dressing a boar well, but carving a good Tarrasque steak shouldn't make anyone a master.
+- **Only the character who rolled earns it,** not helpers.
+- **What it is:** Not a skill or a feat. It is a permanent reward earned through play, like an Ability Point. Record it with the character's features.
+- **Top of the scale:** A level 20 expert with Best Fit (+19) can't make the DC 42 Tarrasque heart without buffs. With +5, they have a 15% chance.
+- **Known quirk:** Rarity measures price, not difficulty, so a pristine claw from a Legendary monster earns as much as its heart. That's fine: the DM decides what is Legendary.
 
 ### Failure
 
@@ -254,7 +284,5 @@ DM Note for the appendix: *These times assume mild weather and a party that take
 
 ## Still open
 
-- A harvesting kit, with tools and preserving supplies. Without one, everything except Meat is harder. Still to settle: the DC penalty, price and weight
-- A small permanent bonus that grows with a character's best pristine harvest, by Rarity
 - Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
