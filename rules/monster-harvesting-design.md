@@ -2,13 +2,14 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC and the skills are settled, except that the base DC for Meat is being looked at again. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills and the time it takes are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
 - **Our own system.** Published and online harvesting rules are data points, not a standard to match.
 - **It must work on any monster.** A DM should be able to apply it without looking the monster up in a list.
 - **Killing it doesn't mean you can harvest it.** The hardest parts can be out of reach even for a level 20 character. The DM has plenty of ways to help: levels past 20, special abilities, and so on. Don't lower a DC just because it is hard to reach.
+- **Guidelines, not a rule for every case.** Give the DM a sound framework and let the DM rule on the rest.
 
 ## Decided
 
@@ -24,7 +25,7 @@ Anatomy is the kind of part. It sets the base DC.
 
 | Anatomy | Base DC | Examples |
 |---|--:|---|
-| Meat | 7 | Anything edible. A bad roll taints it |
+| Meat | 5 | Anything edible. A bad roll taints it |
 | Appendage | 10 | Claw, horn, tooth, beak, tail, wing, bone, skull |
 | Fluid | 13 | Blood, venom, sap, slime, ink, ectoplasm |
 | Integument | 16 | Hide, scales, feathers, shell, bark, plating |
@@ -32,8 +33,8 @@ Anatomy is the kind of part. It sets the base DC.
 | Fundamentum | 22 | The part that holds the monster's magic, or an unlaid egg |
 
 - **Before:** Four classes: Appendage 5, Integument 10, Internal Organ 15, Fundamentum 20. Blood and bones were Internal Organs.
-- **Spacing:** Steps of 3 from 5 to 20 kept the old low and high with no ties. Steps of 4 or 5 put the Fundamentum out of reach too early. Then every number went up by 2, to cancel out the +2 for a Best Fit skill (see Skills). We may revisit these numbers.
-- **Meat:** It gives the scale an easy start that almost anyone can try.
+- **Spacing:** Steps of 3 from 5 to 20 kept the old low and high with no ties. Steps of 4 or 5 put the Fundamentum out of reach too early. Then every number except Meat went up by 2, to cancel out the +2 for a Best Fit skill (see Skills). We may revisit these numbers.
+- **Meat:** It gives the scale an easy start that almost anyone can try. It stayed at 5 when the rest went up by 2, because people who try it without training never get the Best Fit bonus. The bigger jump after it is on purpose: meat is dinner, and everything after it has to come off in good condition.
 - **Fluid:** Collecting it is a different job from cutting out an organ. Without it, oozes and ghosts have almost nothing to harvest.
 - **Integument above Fluid:** Taking a hide off in one usable piece is skilled work.
 - **Bones and skulls are Appendages:** They are sturdy and don't spoil.
@@ -43,14 +44,24 @@ Anatomy is the kind of part. It sets the base DC.
 
 ### Size
 
-+1 for each step away from Medium.
++1 to the DC for each step away from Medium. Size also sets how long each part takes.
 
-| Tiny | Small | Medium | Large | Huge | Gargantuan | Colossal | Titanic |
-|--:|--:|--:|--:|--:|--:|--:|--:|
-| +2 | +1 | 0 | +1 | +2 | +3 | +4 | +5 |
+| Size | DC | Time per part |
+|---|--:|---|
+| Tiny | +2 | Up to 5 minutes |
+| Small | +1 | 5 to 10 minutes |
+| Medium | 0 | 10 to 15 minutes |
+| Large | +1 | 15 to 30 minutes |
+| Huge | +2 | 30 to 60 minutes |
+| Gargantuan | +3 | 1 to 2 hours |
+| Colossal | +4 | 2 to 4 hours |
+| Titanic | +5 | 4 hours or more |
+
+DM Note for the appendix: *Use the short end for something quick, like one tooth, and the long end for something slow, like a whole hide. Characters can work on different parts at the same time, or help each other with one.*
 
 - **Before:** Gargantuan was +4 and Colossal was +8.
 - **Why it changed:** CR already makes big monsters harder. Bigger mostly means more work, which time and helpers can cover.
+- **Time goes here:** Size affects it most, and the DM is already looking at this table for the DC. Putting some of it in the Anatomy table would mean two lookups.
 - **Small creatures:** They are harder because everything is tiny and delicate.
 - **Colossal and Titanic:** They aren't defined in the house rules yet. See [issue 15](https://github.com/revloc02/revloc02-dnd-homebrew/issues/15).
 
@@ -74,6 +85,13 @@ Notes:
 - **Before:** One number, "Misc Mod," changed both the DC and the price. It is now two: Handling changes only the DC, and Rarity changes only the price. Rare parts aren't always hard to take, and hard ones aren't always valuable.
 - **Mythic:** The last jump is bigger on purpose, for the few parts that should be a feat to get at all. We turned down an even +6. It was called "Nearly Impossible."
 - **Normal:** Was "Medium," which is also a creature size.
+
+### Spells and features that help
+
+DM Note for the appendix: *Spells and features that boost ability checks can help here. Decide what makes sense for the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.*
+
+- **The DCs don't account for these:** A party that stacks everything can make almost any DC, and a party with none of it can't. No single number fits both. If strong parties succeed often, control it through what parts are worth.
+- **Turned down:** Counting only bonuses that last for the whole job, and allowing advantage plus one bonus die. Both turn into arguments (*Guidance* can simply be recast), and the DM can judge this.
 
 ### Worked examples
 
@@ -128,17 +146,16 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **CON:** The rules underuse it, and butchering a monster takes a strong stomach. Pairing a skill with a different ability is an optional rule (PHB p. 175).
 - **DEX is left out on purpose:** It already does too much in this game.
 - **Fundamentum:** Strong arms can get you a horn. The best part takes someone who understands the creature.
-- **A bonus, not a penalty:** Players see +2 for Best Fit instead of -2 for the rest. The base DCs went up by 2, so a trained harvester's odds stayed the same.
+- **A bonus, not a penalty:** Players see +2 for Best Fit instead of -2 for the rest. The base DCs went up by 2 (except Meat), so a trained harvester's odds stayed the same.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
 - **Layout:** People skim. Say "pick one" before the tables, put a big OR between them, and keep Best Fit on the right.
 
 ## Still open
 
 - Whether a part can be tried more than once, and how others can help
-- The base DC for Meat
 - What happens on a failure, and by how much
 - Whether to keep a quality roll
-- How long it takes, and how soon parts spoil
+- How soon parts spoil
 - Value: the formula, and the numbers for Rarity
 - Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
