@@ -2,13 +2,14 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes, success, failure and value are settled. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes, success, failure, value and spoilage are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
 - **Our own system.** Published and online harvesting rules are data points, not a standard to match.
 - **It must work on any monster.** A DM should be able to apply it without looking the monster up in a list.
 - **Killing it doesn't mean you can harvest it.** The hardest parts can be out of reach even for a level 20 character. The DM has plenty of ways to help: levels past 20, special abilities, and so on. Don't lower a DC just because it is hard to reach.
+- **Harvesting is not a casual activity.** It takes preparation and the right gear. A party shouldn't decide on the spot to start carving because the carcass happens to be valuable.
 - **Guidelines, not a rule for every case.** Give the DM a sound framework and let the DM rule on the rest.
 
 ## Decided
@@ -232,8 +233,28 @@ DM Note for the appendix: *Use Common unless there's a reason not to. The Anatom
 - **Names:** The five magic item rarities, because players already know them. "Ubiquitous" was dropped, since a weak monster's low XP already makes its parts nearly worthless.
 - **Turned down:** x1 to x5 (the top was too cheap), doubling each step up to x16 (too much), and x1, x2, x3, x4, x10 (the last jump was too big).
 
+### Spoilage
+
+These are narrative notes, not rules. In the appendix they can be a column in the Anatomy table.
+
+| Anatomy | Keeps for | To make it last |
+|---|---|---|
+| Meat | 1 to 2 days | Salt it, smoke it, or eat it |
+| Appendage | Indefinitely | Nothing needed |
+| Fluid | About a week, sealed | A proper container |
+| Integument | About a week | Cure or tan it |
+| Internal Organ | 2 to 3 days | Put it in a jar of strong spirits |
+| Fundamentum | Same as the kind of part it is | A unicorn's horn keeps, and a breath organ doesn't |
+
+Preserving a part takes the right supplies and a long rest, with no roll. Keep this loose in the appendix: don't list which tools go with which part.
+
+DM Note for the appendix: *These times assume mild weather and a party that takes some care. Heat shortens them, and cold or magic like Gentle Repose extends them. If spoilage doesn't add anything to the story, skip it.*
+
+- **Unlaid eggs:** Left to the DM. Keeping one warm enough to hatch is an adventure of its own.
+
 ## Still open
 
-- How soon parts spoil
+- A harvesting kit, with tools and preserving supplies. Without one, everything except Meat is harder. Still to settle: the DC penalty, price and weight
+- A small permanent bonus that grows with a character's best pristine harvest, by Rarity
 - Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
