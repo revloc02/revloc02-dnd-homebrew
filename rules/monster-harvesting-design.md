@@ -75,6 +75,7 @@ Handling is how hard this particular part is to take whole.
 Use Normal unless there is a reason not to. Each good reason moves the part one step:
 
 - It is unusually fragile or unusually sturdy.
+- It is loose or easy to get at (one step easier).
 - It is dangerous to handle.
 - The way the monster died damaged it, such as a hide burned by *Fireball*.
 - The monster is a fiend. Its body starts to dissolve at death, so the harvester is racing the clock.
@@ -83,6 +84,8 @@ Notes:
 
 - **Before:** One number, "Misc Mod," changed both the DC and the price. It is now two: Handling changes only the DC, and Rarity changes only the price. Rare parts aren't always hard to take, and hard ones aren't always valuable.
 - **Mythic:** The last jump is bigger on purpose, for the few parts that should be a feat to get at all. We turned down an even +6. It was called "Nearly Impossible."
+- **Mythic isn't for adding up reasons:** Counting reasons stops at Very Hard. Mythic is the DM's call, for the few parts people would tell stories about.
+- **Why it has so many examples:** This is the hardest part of the system to apply. The appendix gives examples with reasons, and a short list of questions to ask.
 - **Normal:** Was "Medium," which is also a creature size.
 
 ### Spells and features that help
@@ -149,7 +152,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Fundamentum:** Strong arms can get you a horn. The best part takes someone who understands the creature.
 - **A bonus, not a penalty:** Players see +2 for Best Fit instead of -2 for the rest. The base DCs went up by 2 (except Meat), so a trained harvester's odds stayed the same.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
-- **Layout:** People skim. Say "pick one" before the tables, put a big OR between them, and keep Best Fit on the right.
+- **Layout:** People skim. Call them the Head table and the Body table, say "one or the other, not both," put a big OR between them, and keep Best Fit on the right with its +2 in a note under the table.
 
 ### Harvesting Kit
 
@@ -212,6 +215,7 @@ When a mishap or catastrophe does damage, the monster's CR sets how much. A DC 1
 
 DM Note in the appendix: *Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else: the smell attracts company, or the harvester reeks until they find a bath.*
 
+- **Damage type:** Whatever the monster does with that part. An ordinary part does slashing damage from a slipped blade, or no damage at all and something else goes wrong. The appendix has a table of examples.
 - **Why there are tiers:** Every part gets its own roll, so without real risk the party would try for everything. Easy parts are safe, and the best part is a gamble.
 - **Before:** A catastrophe did 2d12 for every point past -10, with no save. The harder the part, the faster it grew: one bad roll on a dragon egg could do over 100 damage.
 - **Why this table:** The numbers are the two lower columns of the DMG's damage table for hazards (p. 249), read by the monster's CR.
@@ -316,3 +320,8 @@ DM Note in the appendix: *Harvested parts are part of the adventure's treasure, 
 - **Undead who used to be people:** Left out of the appendix, and the DM can rule on it. The idea was that the body gets a burial, and what the curse left behind is fair game.
 
 DM Note in the appendix: *Keep the descriptions light. "You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.*
+
+## Layout
+
+- Every DM Note has its own topic heading, so someone skimming can find the one they want.
+- The Anatomy, Handling and mishap tables span both columns, so they have room for thorough examples.

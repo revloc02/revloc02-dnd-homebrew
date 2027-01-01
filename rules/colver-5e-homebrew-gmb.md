@@ -1811,6 +1811,8 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 
 **Monsters, not people.** You can harvest beasts and monsters, but never people. Good creatures generally shouldn't be harvested either, and anyone who does it should expect consequences.
 
+\columnbreak
+
 > #### Monster Harvesting Summary
 > 1. Choose an **Anatomy**, such as Fluid or Internal Organ
 > 2. The DM sets the DC: **Anatomy + CR/4 + size + Handling**
@@ -1818,26 +1820,53 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 > 4. Beat the DC by **10**: the part is **pristine**
 > 5. Miss by **6** or more: something goes wrong
 
-### Anatomy
+<div class='wide'>
 
-Anatomy is the kind of part you're after. One roll covers everything of that Anatomy, so a dragon's claws, horns, and teeth are a single roll. You get **one try** for each. If a monster has something special, like a beholder's eye stalks, the DM can make it a separate roll.
+### Anatomy
 
 | Anatomy | DC | Examples | Keeps for |
 |:---|:---:|:---|:---|
-| Meat | 5 | Anything edible | 1–2 days |
-| Appendage | 10 | Claw, horn, bone | Indefinitely |
-| Fluid | 13 | Blood, venom, slime | A week, sealed |
-| Integument | 16 | Hide, scales, bark | A week |
-| Internal Organ | 19 | Heart, eye, gland | 2–3 days |
-| Fundamentum | 22 | See below | It varies |
+| **Meat** | 5 | Steaks, ribs, stew meat, fat, drumsticks, crab legs, anything else you'd eat | 1–2 days |
+| **Appendage** | 10 | Claws, horns, teeth, tusks, beaks, tails, wings, hooves, tentacles, bones, skulls, a golem's fist | Indefinitely |
+| **Fluid** | 13 | Blood, venom, acid, ink, sap, slime, a construct's oil, a ghost's ectoplasm | A week, sealed |
+| **Integument** | 16 | Hide, fur, feathers, scales, shell, chitin, bark, metal plating, a mummy's wrappings | A week |
+| **Internal Organ** | 19 | Heart, eyes, liver, brain, stomach, venom glands, ink sacs, spore pods, a construct's gears | 2–3 days |
+| **Fundamentum** | 22 | The part that holds the monster's magic, or an unlaid egg | It varies |
 
-The **Fundamentum** is the part that holds the monster's magic, such as a dragon's breath organ, even if it's also an eye or a horn. An unlaid egg counts too. A monster usually has one, and ordinary animals have none.
+</div>
+
+Anatomy is the kind of part you're after. One roll covers everything of that Anatomy, so a dragon's claws, horns, and teeth are a single roll. You get **one try** for each. If a monster has something special, like a beholder's eye stalks, the DM can make it a separate roll.
+
+##### The Fundamentum
+
+Ask what makes this monster *this monster*. The part its magic comes from is the Fundamentum, even if it's also an eye, a horn, or a heart. A monster usually has one. Ordinary animals have none.
 
 \columnbreak
 
+| Monster | Fundamentum |
+|:---|:---|
+| Basilisk | The eyes that turn you to stone |
+| Rust Monster | The antennae that rust metal |
+| Dragon | The organ that makes its breath weapon |
+| Dragon, with eggs | An unlaid egg, as well as the breath organ |
+| Unicorn | The horn, though a unicorn shouldn't be harvested |
+| Tarrasque | The heart that drives its endless hunger |
+
+\pagebreakNum
+
 ### Setting the DC
 
-Start with the Anatomy's DC. Add the monster's **CR divided by 4**, rounded to the nearest whole number, then add its size and the part's Handling.
+Start with the Anatomy's DC. Add the monster's **CR divided by 4**, rounded to the nearest whole number. Then add its size and the part's Handling.
+
+<div class='descriptive'>
+
+##### DM Note: Time and Teamwork
+
+Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
+
+</div>
+
+\columnbreak
 
 | Size | DC | Time per roll |
 |:---|:---:|:---|
@@ -1850,27 +1879,50 @@ Start with the Anatomy's DC. Add the monster's **CR divided by 4**, rounded to t
 | Colossal | +4 | 2–4 hours |
 | Titanic | +5 | 4 hours or more |
 
-**Handling** is how hard this particular part is to take whole.
+<div class='wide'>
 
-| Handling | DC |
-|:---|:---:|
-| Very Easy | −4 |
-| Easy | −2 |
-| Normal | +0 |
-| Hard | +2 |
-| Very Hard | +4 |
-| Mythic | +8 |
+### Handling
 
-Use Normal unless there's a good reason not to. Move one step for each reason:
+Handling is how hard this particular part is to take whole. Two parts with the same Anatomy can be very different jobs.
 
-* It's unusually fragile, or unusually sturdy.
-* It's dangerous to handle.
-* The way the monster died damaged it, like a hide burned by *Fireball*.
-* The monster is a fiend. Its body starts to dissolve at death, so you're racing the clock.
+| Handling | DC | Example | Why |
+|:---|:---:|:---|:---|
+| **Very Easy** | −4 | A purple worm's tooth, knocked loose in the fight | It's solid, and it's already half out |
+| **Easy** | −2 | A minotaur's horns | They're solid. Saw and go |
+| **Normal** | +0 | An owlbear's hide, a troll's blood, a wyvern's heart | Nothing unusual about the job |
+| **Hard** | +2 | A giant spider's venom glands | The walls are thin, and one slip ruins them |
+| | | A black dragon's breath organ | It's full of acid |
+| | | A winter wolf's pelt, after a *Fireball* | Half of it is singed |
+| **Very Hard** | +4 | A beholder's eye stalks | They're delicate, and they may not be done firing |
+| | | A demon's heart | It's dissolving, and it burns to touch |
+| **Mythic** | +8 | A dragon's unlaid egg | It's fragile, buried deep, and alive |
+| | | The Tarrasque's heart | Nobody has ever done it |
+
+</div>
+
+##### Finding the Right Handling
+
+**Start at Normal.** Most parts stay there. Then ask these questions, and move one step for each *yes*.
+
+**Harder:**
+
+* Would one small slip ruin it?
+* Could it hurt you?
+* Did the fight damage it?
+* Is the monster a fiend? Its body starts to dissolve at death, so you're racing the clock.
+
+\columnbreak
+
+**Easier:**
+
+* Is it solid and sturdy?
+* Is it loose, or easy to get at?
 
 <div class='descriptive'>
 
-**DM Note:** Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
+##### DM Note: When to Use Mythic
+
+Don't add up your way to Mythic. Stop at Very Hard, and save Mythic for the few parts people would tell stories about.
 
 </div>
 
@@ -1878,11 +1930,11 @@ Use Normal unless there's a good reason not to. Move one step for each reason:
 
 ### Choose Your Skill
 
-Pick **one** skill from **either** table, then roll **once**. Nothing stacks.
+Pick **one** skill from **either** the Head table **or** the Body table, not both. Then roll **once**.
 
-##### Use Your Head: What Is the Creature?
+##### The Head Table: What Is the Creature?
 
-| Creature | Fits | Best Fit: +2 to your roll |
+| Creature | Fits | Best Fit\* |
 |:---|:---|:---|
 | Aberration | Medicine | **Arcana** |
 | Beast | Animal Handling, Survival | **Nature** |
@@ -1898,13 +1950,13 @@ Pick **one** skill from **either** table, then roll **once**. Nothing stacks.
 | Plant | Survival | **Nature** |
 | Undead | Medicine | **Religion** |
 
-You only get the +2 if you're **proficient** in the Best Fit skill.
+\* **Best Fit:** +2 to your roll if you're proficient in that skill.
 
 \columnbreak
 
 ### — OR —
 
-##### Use Your Body: What Is the Part?
+##### The Body Table: What Is the Part?
 
 | Anatomy | Roll | Fits |
 |:---|:---:|:---|
@@ -1913,19 +1965,25 @@ You only get the +2 if you're **proficient** in the Best Fit skill.
 | Fluid | CON | Medicine, alchemist's supplies |
 | Integument | STR | Athletics, leatherworker's tools |
 | Internal Organ | CON | Medicine, poisoner's kit |
-| Fundamentum | — | *Use the creature table* |
+| Fundamentum | — | *Use the Head table* |
 
 Roll with the ability shown, and add your proficiency bonus if you have the skill or the tool. This number isn't on your character sheet.
 
 <div class='descriptive'>
 
-**DM Note:** Allow other skills when they make sense. Spells and features that boost ability checks can help too. Decide what fits the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.
+##### DM Note: Other Skills and Magic
+
+Allow other skills when they make sense. Spells and features that boost ability checks can help too. Decide what fits the time the work takes.
+
+##### DM Note: Buffed Parties
+
+Rate Handling by the part, not the party. Good preparation should make the job easier.
 
 </div>
 
 ### Harvesting Kit
 
-**50 gp, 10 lb.** Saws, knives, hooks, jars, salt, and spirits. It includes the tools in the table above.
+**50 gp, 10 lb.** Saws, knives, hooks, jars, salt, and spirits. It includes the tools in the Body table.
 
 Without a kit, add **5 to the DC** for everything except Meat, where a dagger will do. One kit serves one roll at a time.
 
@@ -1933,7 +1991,9 @@ With a kit and a long rest, you can preserve a part so that it keeps. An untreat
 
 <div class='descriptive'>
 
-**DM Note:** Heat makes parts spoil faster. Cold, or magic like *Gentle Repose*, slows it down. If spoilage doesn't add anything to the story, skip it.
+##### DM Note: Spoilage
+
+Heat makes parts spoil faster. Cold, or magic like *Gentle Repose*, slows it down. If spoilage doesn't add anything to the story, skip it.
 
 </div>
 
@@ -1958,14 +2018,6 @@ If a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 
 | 11–16 | 4d10 | 10d10 |
 | 17+ | 10d10 | 18d10 |
 
-<div class='descriptive'>
-
-**DM Note:** Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else. Maybe the smell attracts company, or the harvester reeks until they find a bath.
-
-Keep the descriptions light. "You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.
-
-</div>
-
 \columnbreak
 
 ### Harvester's Eye
@@ -1982,13 +2034,33 @@ Great work sharpens your eye. When you harvest a pristine part, you gain a **per
 
 Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only the character who rolled earns it. Record it with your character's features.
 
-### Example: Brok and the Black Dragon
+<div class='descriptive'>
 
-*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses his body: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1.*
+##### DM Note: Keep It Light
 
-*Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. Her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
+"You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.
 
-*An hour later they have one fine set of horns, and one wizard who needs a new robe.*
+</div>
+
+<div class='wide'>
+
+### Mishaps and Catastrophes
+
+**Damage type:** Use whatever the monster does with that part. If the part isn't dangerous, a slipped blade does slashing damage, or there's no damage and something else goes wrong. A catastrophe is the same kind of trouble, only worse: the gland doesn't just spray, it explodes.
+
+| Part | What Goes Wrong | Damage Type |
+|:---|:---|:---|
+| Dragon's breath organ | It bursts | The dragon's breath: acid, cold, fire, lightning, or poison |
+| Giant spider's venom gland | It sprays in your face | Poison |
+| Aboleth's brain | It has one last thought, and shares it | Psychic |
+| Ghost's ectoplasm | It passes right through you | Necrotic |
+| Giant crab's claw | It snaps shut | Bludgeoning |
+| Griffon's talons | The saw slips | Slashing |
+| Basilisk's eyes | One of them blinks | None. Your hand is stone for an hour |
+| Any stomach | You find out what it ate | None. You reek until you find a bath |
+| Any carcass | The smell carries | None. Something hungry is coming |
+
+</div>
 
 \pagebreakNum
 
@@ -2013,11 +2085,13 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 | Very Rare | ×7 | Most buyers have only heard of it |
 | Legendary | ×10 | There may never be another |
 
-*__Example:__ Brok's horns and claws are 2% of the dragon's 11,500 XP, or 230 gp. They're Common, so that doesn't change. Pristine adds 50%, for 345 gp.*
-
 <div class='descriptive'>
 
-**DM Note:** Use Common unless there's a reason not to. The share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.
+##### DM Note: Choosing a Rarity
+
+Use Common unless there's a reason not to. The share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.
+
+##### DM Note: Treasure Balance
 
 Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.
 
@@ -2043,6 +2117,18 @@ Above that, finding the one right buyer is an adventure of its own. They might p
 * **Higher Rank Magic:** A coven or order working a spell above Rank 5 may ask for rare parts. See [Higher Rank Magic](#campaign-world-setting-epic-10-higher-rank-magic).
 * **Trophies:** A skull over the mantel tells people who they're dealing with.
 * **Dinner:** Sometimes it's just owlbear stew.
+
+<div class='wide'>
+
+### Example: Brok and the Black Dragon
+
+*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Body table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
+
+*Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. She uses the Head table, and her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
+
+*An hour later they have one fine set of horns, and one wizard who needs a new robe.*
+
+</div>
 
 \pagebreakNum
 
@@ -2183,7 +2269,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 \pagebreakNum
 
 <style>
-  .phb#p46:after{display:none;}
+  .phb#p47:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -2194,7 +2280,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p47:after { display:none; }
+   .phb#p48:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
@@ -2221,7 +2307,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.38.0
+  Version 1.39.0
 
  </div>
  
