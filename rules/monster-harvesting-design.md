@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes and failure are settled. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes, success and failure are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -150,6 +150,18 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
 - **Layout:** People skim. Say "pick one" before the tables, put a big OR between them, and keep Best Fit on the right.
 
+### Success
+
+| Result | What you get |
+|---|---|
+| Meet or beat the DC | The part, intact |
+| Beat the DC by 10 or more | The part is **pristine**, worth 50% more |
+
+- **Before:** Beating the DC by 10 or more added the difference to a d20 roll on a quality table, from poor (-10%) to perfect (+200% to 400%). Beating it by exactly 10 gave a 50% chance at perfect, so cheap, easy parts paid off best.
+- **Why this version:** One d20 decides everything, and the party only writes something down when it happens.
+- **Turned down:** Worth double. Strong parties will get pristine results often, and what parts are worth is where we keep those parties in check.
+- **Other uses:** A quest or a recipe can ask for a pristine part.
+
 ### Failure
 
 | Miss by | Result |
@@ -175,7 +187,6 @@ DM Note for the appendix: *Match the mishap to the part. A dragon's breath organ
 
 ## Still open
 
-- Whether to keep a quality roll
 - How soon parts spoil
 - Value: the formula, and the numbers for Rarity
 - Who buys parts, and what they are good for
