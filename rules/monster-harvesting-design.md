@@ -72,10 +72,10 @@ Handling is how hard this particular part is to take whole.
 |--:|--:|--:|--:|--:|--:|
 | -4 | -2 | 0 | +2 | +4 | +8 |
 
-Use Normal unless there is a reason not to. Each good reason moves the part one step:
+Use Normal unless there is a reason not to. These are things for the DM to weigh, not a count:
 
 - It is unusually fragile or unusually sturdy.
-- It is loose or easy to get at (one step easier).
+- It is loose or easy to get at, or buried deep and awkward to reach.
 - It is dangerous to handle.
 - The way the monster died damaged it, such as a hide burned by *Fireball*.
 - The monster is a fiend. Its body starts to dissolve at death, so the harvester is racing the clock.
@@ -84,7 +84,8 @@ Notes:
 
 - **Before:** One number, "Misc Mod," changed both the DC and the price. It is now two: Handling changes only the DC, and Rarity changes only the price. Rare parts aren't always hard to take, and hard ones aren't always valuable.
 - **Mythic:** The last jump is bigger on purpose, for the few parts that should be a feat to get at all. We turned down an even +6. It was called "Nearly Impossible."
-- **Mythic isn't for adding up reasons:** Counting reasons stops at Very Hard. Mythic is the DM's call, for the few parts people would tell stories about.
+- **When to use Mythic:** It is the DM's call, for the few parts people would tell stories about.
+- **Turned down:** Moving one step for each *yes*. It was too rigid. The questions are there to help the DM judge. Counting also made nearly every claw, horn and tooth Easy, because they are all solid.
 - **Why it has so many examples:** This is the hardest part of the system to apply. The appendix gives examples with reasons, and a short list of questions to ask.
 - **Normal:** Was "Medium," which is also a creature size.
 
@@ -195,7 +196,7 @@ A permanent bonus to harvesting rolls, set by the character's best pristine harv
 - **Only the character who rolled earns it,** not helpers.
 - **What it is:** The appendix calls it a special ability. It is not a skill or a feat. It is a permanent reward earned through play, like an Ability Point. Record it with the character's features.
 - **Top of the scale:** A level 20 expert with Best Fit (+19) can't make the DC 42 Tarrasque heart without buffs. With +5, they have a 15% chance.
-- **Known quirk:** Rarity measures price, not difficulty, so a pristine claw from a Legendary monster earns as much as its heart. That's fine: the DM decides what is Legendary.
+- **Known quirk:** Rarity measures price, not difficulty, so an easy part earns as much as a hard one of the same Rarity. Each part is rated on its own, not the whole monster. That's fine: the DM decides what is Legendary.
 
 ### Failure
 
@@ -256,14 +257,20 @@ Rarity is how hard a part is to come by, and how much people want it. It changes
 | Very Rare | x7 | Most buyers have only heard of it |
 | Legendary | x10 | There may never be another |
 
-Start at Common and move up one step for each *yes*:
+Start at Common. These questions help the DM judge whether a part belongs higher, and how far:
 
 - Is this kind of monster hard to find?
 - Does the part do something almost nothing else can?
 - Is someone looking for it right now?
+- Is there a story behind it?
+- Would something more common do just as well?
 
 - **Why it has examples and questions:** Once Handling had them, this became the hardest part to apply. It is built the same way on purpose.
-- **Legendary isn't for adding up reasons:** Three yeses make Very Rare. Legendary is the DM's call, for a part that may never be sold again. It works like Mythic does in Handling.
+- **Turned down:** Moving up one step for each *yes*. Rarity is the DM's judgment, not a formula. Counting also raised every part of a scarce monster, so a black dragon's horns came out Uncommon when they should be Common.
+- **A story behind it:** Covers fame, which the other questions miss. The horns of the dragon that burned the town are worth more than any dragon's horns.
+- **Something more common:** The only question that holds a price down.
+- **Left out of the questions:** How dangerous the monster was (XP covers it), the part's condition (pristine), and whether anyone nearby can afford it (Selling parts).
+- **When to use Legendary:** It is the DM's call, for a part that may never be sold again. It works like Mythic does in Handling.
 - **What it isn't:** Not how hard the part was to cut out (that's Handling), and not which part is best (that's Value %). *DM Note: What Rarity Isn't* says so.
 
 | Part | XP | Value % | Rarity | Price |

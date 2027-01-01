@@ -1938,12 +1938,13 @@ Handling is how hard this particular part is to take whole. Two parts with the s
 
 ##### Finding the Right Handling
 
-**Start at Normal.** Most parts stay there. Then ask these questions, and move one step for each *yes*.
+**Start at Normal.** Most parts stay there. Use these questions to judge whether a part should be harder or easier, and by how much. Don't count them up: one strong answer can be enough, and a few weak ones may not be.
 
 **Harder:**
 
 * Would one small slip ruin it?
 * Could it hurt you?
+* Is it buried deep, or awkward to reach?
 * Did the fight damage it?
 * Is the monster a fiend? Its body starts to dissolve at death, so you're racing the clock.
 
@@ -1958,7 +1959,7 @@ Handling is how hard this particular part is to take whole. Two parts with the s
 
 ##### DM Note: When to Use Mythic
 
-Don't add up your way to Mythic. Stop at Very Hard, and save Mythic for the few parts people would tell stories about.
+Save Mythic for the few parts people would tell stories about.
 
 </div>
 
@@ -2149,11 +2150,13 @@ Rarity is how hard a part is to come by, and how much people want it. Think like
 
 ##### Finding the Right Rarity
 
-**Start at Common.** Most parts stay there. Then ask these questions, and move up one step for each *yes*.
+**Start at Common.** Most parts stay there. Use these questions to judge whether a part belongs higher, and how far. Don't count them up: one strong answer can be enough, and a few weak ones may not be.
 
 * Is this kind of monster hard to find?
 * Does the part do something almost nothing else can?
 * Is someone looking for it right now?
+* Is there a story behind it?
+* Would something more common do just as well?
 
 <div class='descriptive'>
 
@@ -2169,7 +2172,7 @@ Rarity isn't about how hard the part was to cut out. That's Handling. It also is
 
 ##### DM Note: When to Use Legendary
 
-Don't add up your way to Legendary. Save it for a part that may never be sold again.
+Save Legendary for a part that may never be sold again.
 
 </div>
 
@@ -2400,7 +2403,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.43.0
+  Version 1.44.0
 
  </div>
  
