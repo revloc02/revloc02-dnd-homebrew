@@ -8,13 +8,13 @@ Why the rules in Appendix H of the [house rules](colver-5e-homebrew-gmb.md) work
 - **It must work on any monster.** A DM should be able to apply it without looking the monster up in a list.
 - **Killing it doesn't mean you can harvest it.** The hardest parts can be out of reach even for a level 20 character. The DM has plenty of ways to help: levels past 20, special abilities, and so on. Don't lower a DC just because it is hard to reach.
 - **Harvesting is not a casual activity.** It takes preparation and the right gear. A party shouldn't decide on the spot to start carving because the carcass happens to be valuable.
-- **Guidelines, not a rule for every case.** Give the DM a sound framework and let the DM rule on the rest.
+- **Guidelines, not a rule for every case.** Give the DM a sound framework and let the DM rule on the rest. The appendix says outright that every DC and every price is a starting point the DM can change.
 
 ## Decided
 
 ### The DC
 
-**DC = Anatomy + CR/4 + size + Handling**
+**DC = Anatomy + CR/4 + Size + Handling**
 
 CR/4 is rounded to the nearest whole number, and halves round up.
 
@@ -43,9 +43,9 @@ Anatomy is the kind of part. It sets the base DC.
 
 ### Size
 
-+1 to the DC for each step away from Medium. Size also sets how long each part takes.
++1 to the DC for each step away from Medium. Size also sets how long each roll takes.
 
-| Size | DC | Time per part |
+| Size | DC | Time per roll |
 |---|--:|---|
 | Tiny | +2 | Up to 5 minutes |
 | Small | +1 | 5 to 10 minutes |
@@ -56,7 +56,7 @@ Anatomy is the kind of part. It sets the base DC.
 | Colossal | +4 | 2 to 4 hours |
 | Titanic | +5 | 4 hours or more |
 
-DM Note in the appendix: *Use the short end for something quick, like one tooth, and the long end for something slow, like a whole hide. Characters can work on different parts at the same time, or help each other with one.*
+*DM Note: Time and Teamwork* covers quick and slow parts, working side by side, and helping each other.
 
 - **Before:** Gargantuan was +4 and Colossal was +8.
 - **Why it changed:** CR already makes big monsters harder. Bigger mostly means more work, which time and helpers can cover.
@@ -90,7 +90,7 @@ Notes:
 
 ### Spells and features that help
 
-DM Note in the appendix: *Spells and features that boost ability checks can help here. Decide what makes sense for the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.*
+*DM Note: Other Skills and Magic* lets the DM decide what fits the time the work takes. *DM Note: Buffed Parties* says to rate Handling by the part, not the party.
 
 - **The DCs don't account for these:** A party that stacks everything can make almost any DC, and a party with none of it can't. No single number fits both. If strong parties succeed often, control it through what parts are worth.
 - **Turned down:** Counting only bonuses that last for the whole job, and allowing advantage plus one bonus die. Both turn into arguments (*Guidance* can simply be recast), and the DM can judge this.
@@ -106,7 +106,7 @@ DM Note in the appendix: *Spells and features that boost ability checks can help
 
 ### Rolls
 
-**One roll covers everything of that Anatomy.** A dragon's claws, horns and teeth are a single Appendage roll, so most carcasses take six rolls at most. Each roll has its own DC, and there is **one try for each**. If a monster has something special, like a beholder's eye stalks, the DM can split it off as its own part.
+**One roll covers everything of that Anatomy.** A dragon's claws, horns and teeth are a single Appendage roll, so most carcasses take six rolls at most. Each roll has its own DC, and there is **one try for each**. If a monster has something special, like a beholder's eye stalks or an unlaid egg, the DM can split it off as its own part.
 
 In these rules, a "part" means everything that one roll covers.
 
@@ -114,7 +114,7 @@ In these rules, a "part" means everything that one roll covers.
 
 ### Skills
 
-Pick **one** skill from **either** table, then roll once. Nothing stacks.
+Each roll is **one skill check**. Pick **one** skill from **either** table, not both, and add your bonus for that skill. Nothing stacks.
 
 **Knowledge table: you know the creature.** Roll the skill with its usual ability. A Best Fit skill gives +2 to the roll if you are proficient in it.
 
@@ -143,7 +143,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 | Fluid | CON | Medicine, alchemist's supplies | Fumes, stench and splatter |
 | Integument | STR | Athletics, leatherworker's tools | Hauling off a heavy hide |
 | Internal Organ | CON | Medicine, poisoner's kit | Elbow-deep, without losing your lunch |
-| Fundamentum | - | Creature table only | You have to understand the monster |
+| Fundamentum | - | Knowledge table only | You have to understand the monster |
 
 - **Before:** Skills went by creature type only, so every roll was INT or WIS.
 - **Aim:** Offer as many skills as possible without being too generous, and list enough of them that the DM can see what else would be reasonable.
@@ -192,7 +192,7 @@ A permanent bonus to harvesting rolls, set by the character's best pristine harv
 - **Keep only the highest.** The bonuses don't add together.
 - **Meat can earn the +1, but nothing higher.** It is by far the easiest pristine harvest. A new character can get started by dressing a boar well, but carving a good Tarrasque steak shouldn't make anyone a master.
 - **Only the character who rolled earns it,** not helpers.
-- **What it is:** Not a skill or a feat. It is a permanent reward earned through play, like an Ability Point. Record it with the character's features.
+- **What it is:** The appendix calls it a special ability. It is not a skill or a feat. It is a permanent reward earned through play, like an Ability Point. Record it with the character's features.
 - **Top of the scale:** A level 20 expert with Best Fit (+19) can't make the DC 42 Tarrasque heart without buffs. With +5, they have a 15% chance.
 - **Known quirk:** Rarity measures price, not difficulty, so a pristine claw from a Legendary monster earns as much as its heart. That's fine: the DM decides what is Legendary.
 
@@ -213,7 +213,7 @@ When a mishap or catastrophe does damage, the monster's CR sets how much. A DC 1
 | 11 to 16 | 4d10 | 10d10 |
 | 17 or higher | 10d10 | 18d10 |
 
-DM Note in the appendix: *Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else: the smell attracts company, or the harvester reeks until they find a bath.*
+*DM Note: Keep It Light* covers the tone. A table of mishaps replaced an earlier note about matching the mishap to the part.
 
 - **Damage type:** Whatever the monster does with that part. An ordinary part does slashing damage from a slipped blade, or no damage at all and something else goes wrong. The appendix has a table of examples.
 - **Why there are tiers:** Every part gets its own roll, so without real risk the party would try for everything. Easy parts are safe, and the best part is a gamble.
@@ -222,9 +222,9 @@ DM Note in the appendix: *Match the mishap to the part. A dragon's breath organ 
 
 ### Value
 
-**Value = the monster's XP x the Anatomy's percentage x Rarity**
+**Value = Monster's XP x Anatomy % x Rarity**
 
-| Anatomy | Share of XP |
+| Anatomy | Anatomy % |
 |---|--:|
 | Meat | 1% |
 | Appendage | 2% |
@@ -238,7 +238,8 @@ That makes a whole carcass worth 26% of its XP, if every roll succeeds and nothi
 - **Before:** XP x base DC x CON x (Misc Mod + 5) squared / 50,000. At Medium, that was XP x 5, 10, 15 or 20%, x CON / 20.
 - **CON dropped:** Tougher monsters already have more XP, so it mostly counted the same thing twice.
 - **The square dropped:** It made prices climb too fast. Rarity does that job now.
-- **Turned down:** Shares twice as big (52% for a whole carcass), which was close to the old formula. The world is gritty and low magic, parts come on top of normal treasure, and Rarity and pristine both push prices up. It's easier to raise prices later than to take money away.
+- **Name:** The percentage was called the "share," which was hard to follow once it was mentioned away from its table.
+- **Turned down:** Percentages twice as big (52% for a whole carcass), which was close to the old formula. The world is gritty and low magic, parts are only one piece of an adventure's treasure, and Rarity and pristine both push prices up. It's easier to raise prices later than to take money away.
 
 ### Rarity
 
@@ -252,9 +253,9 @@ Rarity changes only the price.
 | Very Rare | x7 | Most buyers have only heard of it |
 | Legendary | x10 | There may never be another |
 
-DM Note in the appendix: *Use Common unless there's a reason not to. The Anatomy's share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.*
+*DM Note: Choosing a Rarity* says to start at Common, and that being a Fundamentum isn't a reason to go up, since it already earns the highest Anatomy %.
 
-| Part | XP | Share | Rarity | Value |
+| Part | XP | Anatomy % | Rarity | Value |
 |---|--:|--:|--:|--:|
 | Gorgon breath organ (Rare) | 1,800 | 10% | x4 | 720 gp |
 | Beholder main eye (Rare) | 10,000 | 10% | x4 | 4,000 gp |
@@ -267,7 +268,7 @@ DM Note in the appendix: *Use Common unless there's a reason not to. The Anatomy
 
 ### Spoilage
 
-These are narrative notes, not rules. In the appendix they can be a column in the Anatomy table.
+These are narrative notes, not rules. The appendix has the "Keeps for" column in its Anatomy table, and leaves out how to make each one last.
 
 | Anatomy | Keeps for | To make it last |
 |---|---|---|
@@ -280,7 +281,7 @@ These are narrative notes, not rules. In the appendix they can be a column in th
 
 Preserving a part takes the right supplies and a long rest, with no roll. Keep this loose in the appendix: don't list which tools go with which part.
 
-DM Note in the appendix: *These times assume mild weather and a party that takes some care. Heat shortens them, and cold or magic like Gentle Repose extends them. If spoilage doesn't add anything to the story, skip it.*
+*DM Note: Spoilage* covers heat, cold and magic, and says to skip spoilage if it doesn't add to the story.
 
 - **Unlaid eggs:** Left to the DM. Keeping one warm enough to hatch is an adventure of its own.
 
@@ -290,11 +291,12 @@ A guideline. Full price needs the right buyer.
 
 | Where | Who's buying | Roughly the most they can pay |
 |---|---|--:|
-| Village | Butcher, tanner, hedge witch | 50 gp |
-| Town | Alchemist, armorer, temple | 500 gp |
-| City | Guild, noble, wizard, collector | 5,000 gp |
+| Village | Butcher, tanner, hedge witch | ~50 gp |
+| Town | Alchemist, armorer, temple | ~500 gp |
+| City | Guild, noble, wizard, collector | ~5,000 gp |
 | Beyond that | One particular buyer, somewhere | Finding them is an adventure |
 
+- **Tildes:** The limits are approximate on purpose.
 - **Why:** There are no magic shops in this world, so a 155,000 gp heart shouldn't sell at the first counter. It might be paid for in land, a title, a ship or a favor, and the wrong people may hear about it.
 - **Quartermaster:** The title's extra 10% applies, since it covers selling treasure.
 
@@ -307,7 +309,7 @@ A guideline. Full price needs the right buyer.
 
 A full crafting system is its own project and doesn't belong in this appendix.
 
-DM Note in the appendix: *Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.*
+*DM Note: Treasure Balance* says harvested parts are part of the adventure's treasure, not extra on top.
 
 ### What shouldn't be harvested
 
@@ -319,12 +321,10 @@ DM Note in the appendix: *Harvested parts are part of the adventure's treasure, 
 - **Turned down:** An exception for parts a good creature gives freely. A gift isn't harvesting.
 - **Undead who used to be people:** Left out of the appendix, and the DM can rule on it. The idea was that the body gets a burial, and what the curse left behind is fair game.
 
-DM Note in the appendix: *Keep the descriptions light. "You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.*
-
 ## Layout
 
 - Every DM Note has its own topic heading, so someone skimming can find the one they want. This now goes for the whole document. Avoid stacking two notes when the other column has room.
-- The summary is the bare minimum: a bolded label for each step, so a player who knows the process can play from it.
+- The summary is the bare minimum: a bolded label for each step, so a player who knows the process can play from it. Success and Failure are 3a and 3b, because they are the two outcomes of the roll. The kit is step 0, because you need it before you start.
 - Examples shouldn't use good creatures, so no example needs a "but you shouldn't."
 - The two formulas use the `formula` style, a highlighted line. It and the tighter DM Note spacing are in the style block at the top of the house rules.
 - The Anatomy, Handling and mishap tables span both columns, so they have room for thorough examples.

@@ -1837,10 +1837,10 @@ Harvesting isn't a casual activity. It takes time, the right gear, and a strong 
 > **0. Kit:** Bring one, or DC +5<br>
 > **1. Anatomy:** Choose a part<br>
 > **2. DC:** Anatomy + CR/4 + Size + Handling<br>
-> **3. Skill:** One skill, one roll<br>
-> **4. Success:** You get it. By 10+, **pristine**<br>
-> **5. Failure:** Ruined. By 6+, **mishap**. By 11+, **catastrophe**<br>
-> **6. Value:** XP × Share × Rarity
+> **3. Roll:** Make a skill check
+> <span style='display:block;padding-left:2.2em;text-indent:-1.1em;'><strong>3a. Success:</strong> You get it. By 10+, <strong>pristine</strong></span>
+> <span style='display:block;padding-left:2.2em;text-indent:-1.1em;'><strong>3b. Failure:</strong> Ruined. By 6+, <strong>mishap</strong>. By 11+, <strong>catastrophe</strong></span>
+> **4. Value:** XP × Anatomy % × Rarity
 
 <div class='wide'>
 
@@ -1886,6 +1886,8 @@ Ask what makes this monster *this monster*. The part its magic comes from is the
 </div>
 
 Round CR/4 to the nearest whole number. Size and Handling are in the tables on this page.
+
+**This is a starting point.** The DM is free to raise or lower any DC to suit the monster, the moment, or the story.
 
 <div class='descriptive'>
 
@@ -1959,7 +1961,7 @@ Don't add up your way to Mythic. Stop at Very Hard, and save Mythic for the few 
 
 ### Choose Your Skill
 
-Pick **one** skill from **either** the Knowledge table **or** the Labor table, not both. Then roll **once**.
+Harvesting a part takes **one skill check**. Pick **one** skill from **either** the Knowledge table **or** the Labor table, not both. Roll a d20 and add your bonus for that skill.
 
 ##### Knowledge Table: You Know the Creature
 
@@ -2004,7 +2006,7 @@ Rate Handling by the part, not the party. Good preparation should make the job e
 | Internal Organ | CON | Medicine, poisoner's kit |
 | Fundamentum | — | *Use the Knowledge table* |
 
-Roll with the ability shown, and add your proficiency bonus if you have the skill or the tool. This number isn't on your character sheet.
+This is a skill check with a different ability than usual, so the bonus isn't on your character sheet. Add the ability shown, plus your proficiency bonus if you're proficient in the skill or the tool.
 
 <div class='descriptive'>
 
@@ -2101,11 +2103,13 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 
 <div class='formula'>
 
-**Value = Monster's XP × Share × Rarity**
+**Value = Monster's XP × Anatomy % × Rarity**
 
 </div>
 
-| Anatomy | Share of XP |
+These prices are a starting point too. The DM can adjust them to suit the buyer, the market, or the campaign.
+
+| Anatomy | Anatomy % |
 |:---|:---:|
 | Meat | 1% |
 | Appendage | 2% |
@@ -2126,7 +2130,7 @@ Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only
 
 ##### DM Note: Choosing a Rarity
 
-Use Common unless there's a reason not to. The share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.
+Use Common unless there's a reason not to. A Fundamentum already earns the highest Anatomy %, so being a Fundamentum isn't a reason by itself. Raise the Rarity when the monster is hard to find, or when buyers badly want the part.
 
 </div>
 
@@ -2138,9 +2142,9 @@ Full price takes the right buyer. There are no magic shops, and nobody in a vill
 
 | Where | Who's Buying | Up To |
 |:---|:---|---:|
-| Village | Butcher, tanner, hedge witch | 50 gp |
-| Town | Alchemist, armorer, temple | 500 gp |
-| City | Guild, noble, wizard, collector | 5,000 gp |
+| Village | Butcher, tanner, hedge witch | ~50 gp |
+| Town | Alchemist, armorer, temple | ~500 gp |
+| City | Guild, noble, wizard, collector | ~5,000 gp |
 
 Above that, finding the one right buyer is an adventure of its own. They might pay with land, a title, a ship, or a favor. The wrong people may hear about it too.
 
@@ -2350,7 +2354,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.40.0
+  Version 1.41.0
 
  </div>
  
