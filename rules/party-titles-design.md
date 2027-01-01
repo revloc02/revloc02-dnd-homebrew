@@ -27,6 +27,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** An Action gave one ally a free melee attack.
 - **Why it changed:** The best choice was almost always the hardest hitter, and it cost that ally nothing. A Rogue could Sneak Attack twice a round.
 - **Why this version:** Good positioning turns one attack into a chain. Everyone who joins pays a Reaction.
+- **The push:** Away from the attacker, so where everyone stands decides whether the chain continues. Any direction would make long chains too easy.
 - **Turned down:** Giving up one of your own attacks from the Fight Action, because it shut out most casters. A smaller version every round (one attack, one push, no chain), because a big moment suits the Captain.
 - **Watch for:** If attacks hit two times in three, three officers in place average about two attacks. That is why it is once per combat.
 
@@ -130,6 +131,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** Ten portions, each eaten as an Action to regain hit points equal to your proficiency bonus.
 - **Why it changed:** The balance was fine, but there was little to decide.
 - **Mixed batch:** A whole batch of one kind made anything but healing a bad deal. With a mix, each kind only has to be worth one snack.
+- **Six at a time:** Snacks last 24 hours, so two batches could otherwise overlap for twelve.
 - **Six at double strength:** About the same total healing as ten, in fewer and better snacks. Potions cost money and snacks don't, so there should be fewer of them.
 - **Bonus Action to eat, Action to feed:** The same as our potion rule.
 - **Turned down:** Making a Dying character spend an Action to eat. The Dying rules already handle it. Dropping to 0 hit points still costs a degree of Exhaustion each time after the one fall prone, so snacks can't keep someone going forever. Speed for a full minute was too strong, and advantage lasting an hour was too long.
@@ -177,6 +179,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why it changed:** It gave nothing to a character without spells, left out casters who don't prepare spells, and "any Rank" didn't fit Epic 10.
 - **Why this version:** The research can be for anyone in the company, so any class can hold the title. The company needs at least one spellcaster.
 - **Balance:** It gives more choice and not more spells, because the caster spends their own slot.
+- **During a long rest:** So the search can't happen in the middle of a fight.
 - **Rank 5 ceiling:** In an Epic 10 world, a library wouldn't hold anything higher.
 - **Name:** "Staff" sounded like a magic staff.
 
@@ -194,6 +197,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** During a long rest, you prepared a number of mounts equal to your WIS. They had +10 feet of speed and +1 to attack rolls the next day.
 - **Why it changed:** It did nothing unless the party was riding, gave nothing at +0 WIS, and had no decision in it.
 - **Why this version:** The mule comes along everywhere, so the title works underground. It is a new piece on the board, and a character the party can get attached to.
+- **Moving in combat:** Only on the Stable Master's Bonus Action. If the rider could direct it too, it might move twice a round.
 - **Carrying officers:** The normal rules need a mount to be larger than its rider, and a mule is Medium. The mule is an exception on purpose, so it can carry most characters.
 - **Hit points:** Enough to survive at higher levels without making it a good shield.
 

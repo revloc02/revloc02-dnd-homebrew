@@ -1609,8 +1609,10 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 * Each character holds **one title**, and no two characters hold the same one.
 * The party decides together who holds which title, subject to DM approval.
 * Titles can be traded or changed during an [Extended Rest](#sundry-house-rules-resting-extended-rest).
-* An **officer** is any player character who holds a title.
+* An **officer** is any player character who holds a title. You count as an officer for your own title, unless it says *another officer*.
 * An ability with no limit listed can be used as often as you can pay its cost. An ability with no cost listed is free to use whenever it applies.
+* You can't use your title's ability while incapacitated.
+* A title can't move an officer whose speed is 0.
 
 <div class='descriptive'>
 
@@ -1626,7 +1628,7 @@ Titles are not a chain of command. A Captain can call for an attack, but every p
 
 *"On my mark. Not before, and gods help you, not after."*
 
-Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers.
+Once per combat, as an Action, choose an enemy you can see. One officer next to it can use their Reaction to make a melee attack against it. On a hit, the attacker can also push it 5 feet away from them if it is Large or smaller, which doesn't provoke opportunity attacks. If it is now next to an officer who hasn't attacked in this chain, that officer can use their Reaction to do the same. The chain ends when an attack misses or nobody can continue it. You can be one of the attackers.
 
 ##### Commander
 
@@ -1644,7 +1646,7 @@ Once per social encounter, when an ally you can see fails a Charisma check, you 
 
 *"The plan changed. You're first now."*
 
-At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts until someone trades again.
+At the start of any round, you can use your Reaction to have two willing officers trade places in the initiative order, wherever they are. You can be one of them. The trade lasts for the rest of the combat, unless a later trade moves one of those officers again.
 
 \pagebreakNum
 
@@ -1654,7 +1656,7 @@ At the start of any round, you can use your Reaction to have two willing officer
 
 *"Three ways out. Two of them are bad."*
 
-When you move on your turn, the spaces you move through become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail.
+When you move on your turn, the spaces you move through, including where you started and stopped, become your trail until the start of your next turn. While other officers move from one trail space to another, they ignore difficult terrain and don't provoke opportunity attacks. This includes any movement from Dig Deep, yours on your turn or theirs at any time. Teleporting doesn't leave a trail.
 
 ##### Sentry
 
@@ -1666,7 +1668,7 @@ Once per combat, when an enemy you can see moves to within 5 feet of another off
 
 *"Shoulders in. Nobody dies in my line."*
 
-Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it.
+Your line is any unbroken chain of adjacent officers that includes you. It can bend, and diagonals count. When an attack damages an officer in your line, you can use your Reaction to split that damage among willing officers in the line, however you all agree. Work out the final damage first, including the target's own resistances, then split it. Nobody can reduce their share, and each share counts as taking damage. A **Dying** officer can be helped this way but can't take a share. If they take none of the damage, they don't gain Exhaustion from it.
 
 ##### Standard-bearer
 
@@ -1710,7 +1712,7 @@ When you finish a long rest, choose a Rank 1 spell from the Cleric or Paladin li
 
 *"Eat. You can die on a full stomach like a civilized person."*
 
-Once per long rest, you can spend 1 hour making six snacks, in any mix of the kinds below. They stay good for 24 hours. Eating one is a Bonus Action. Feeding one to a creature within 5 feet is an Action.
+Once per long rest, you can spend 1 hour making six snacks, in any mix of the kinds below. They stay good for 24 hours, and you can't have more than six at a time. Eating one is a Bonus Action. Feeding one to a creature within 5 feet is an Action.
 
 * **Hearty:** regain hit points equal to twice the Chef's proficiency bonus.
 * **Spicy:** your speed increases by 10 feet until the end of your next turn.
@@ -1732,7 +1734,7 @@ In combat, as a Bonus Action, you can make a Medicine check to treat an ally wit
 
 *"Look at me, soldier. What's your name? Good. What's mine?"*
 
-As a Bonus Action, you can snap an officer within 5 feet of you out of it. Choose one effect on them that began with a failed Wisdom saving throw. They immediately repeat the save with advantage, and the effect ends for them on a success. You can try this only once for each effect on each officer.
+As a Bonus Action, you can snap another officer within 5 feet of you out of it. Choose one effect on them that began with a failed Wisdom saving throw. They immediately repeat the save with advantage, and the effect ends for them on a success. You can try this only once for each effect on each officer.
 
 ##### Surgeon
 
@@ -1762,7 +1764,7 @@ As an Action, search the company's records for the weakness of an enemy you can 
 
 *"It's not in your book. It was in somebody's."*
 
-Once per long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook.
+During a long rest, you can search the company's library for a Sorcerer, Warlock, or Wizard spell of Rank 5 or lower. Make an Arcana check with a DC of 15 + the spell's Rank. On a success, choose an officer who has spell slots of that Rank or higher, which can be you. Until their next long rest, they can cast the spell using their own spell slots and spellcasting ability. It can't be copied into a spellbook.
 
 ##### Navigator
 
@@ -1796,7 +1798,7 @@ A number of times equal to your proficiency bonus per long rest, you can say tha
 
 The company's mounts have +10 feet of speed.
 
-You also keep the company's mule, which follows you anywhere, even underground. It uses the normal statistics for a mule, but its hit point maximum is 5 times your level if that's higher. As a Bonus Action, you can have it move up to its speed. It can carry one officer of its own size or smaller, who climbs on or off using 5 feet of movement. It never attacks. If it dies, you can train another during an Extended Rest.
+You also keep the company's mule, which follows you anywhere, even underground. It uses the normal statistics for a mule, but its hit point maximum is 5 times your level if that's higher. As a Bonus Action, you can have it move up to its speed. In combat, it moves only when you use this Bonus Action, even if someone is riding it. It can carry one officer of its own size or smaller, who climbs on or off using 5 feet of movement. It never attacks. It regains all its hit points when you finish a long rest. If it dies, you can train another during an Extended Rest.
 
 \pagebreakNum
 
@@ -1975,7 +1977,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.35.0
+  Version 1.36.0
 
  </div>
  
