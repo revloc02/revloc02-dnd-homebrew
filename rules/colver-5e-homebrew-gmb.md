@@ -2060,9 +2060,9 @@ If a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 
 
 \columnbreak
 
-### Clean Cut
+### Carving
 
-Clean Cut is a special ability that gives you a **permanent bonus** to every harvesting roll. You earn it with exceptional work: harvest a pristine part, and its Rarity sets your bonus.
+Carving is a special ability that gives you a **permanent bonus** to every harvesting roll. You earn it with exceptional work: harvest a pristine part, and its Rarity sets your bonus.
 
 | Pristine Part | Bonus |
 |:---|:---:|
@@ -2177,7 +2177,7 @@ Don't add up your way to Legendary. Save it for a part that may never be sold ag
 
 ### Selling Parts
 
-Full price takes the right buyer. There are no magic shops, and nobody in a village can afford a dragon's heart.
+There are no magic shops, so what you can sell depends on where you are: each place has its own buyers, and they can only pay so much for one part.
 
 | Where | Who's Buying | Up To |
 |:---|:---|---:|
@@ -2185,7 +2185,12 @@ Full price takes the right buyer. There are no magic shops, and nobody in a vill
 | Town | Alchemist, armorer, temple | ~500 gp |
 | City | Guild, noble, wizard, collector | ~5,000 gp |
 
-Above that, finding the one right buyer is an adventure of its own. They might pay with land, a title, a ship, or a favor. The wrong people may hear about it too.
+<div class='wide-box'>
+
+> #### The Hunt for a Buyer
+> Some parts are worth more than any city can pay. Finding the one right buyer is an adventure of its own. They might pay with land, a title, a ship, or a favor. The wrong people may hear about it too.
+
+</div>
 
 \columnbreak
 
@@ -2208,7 +2213,7 @@ Harvested parts are part of the adventure's treasure, not extra on top. If the p
 
 ### Example: Brok and the Black Dragon
 
-*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Labor table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Clean Cut +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
+*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses the Labor table: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Carving +1. It's worth 2% of the dragon's 11,500 XP, or 230 gp. Being Common doesn't change that, and pristine adds 50%, for 345 gp.*
 
 *Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. She uses the Knowledge table, and her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
 
@@ -2395,7 +2400,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.42.0
+  Version 1.43.0
 
  </div>
  

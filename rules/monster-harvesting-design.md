@@ -177,7 +177,7 @@ Each roll is **one skill check**. Pick **one** skill from **either** table, not 
 - **Turned down:** Worth double. Strong parties will get pristine results often, and what parts are worth is where we keep those parties in check.
 - **Other uses:** A quest or a recipe can ask for a pristine part.
 
-### Clean Cut
+### Carving
 
 A permanent bonus to harvesting rolls, set by the character's best pristine harvest.
 
@@ -189,7 +189,7 @@ A permanent bonus to harvesting rolls, set by the character's best pristine harv
 | Very Rare | +4 |
 | Legendary | +5 |
 
-- **Name:** Was "Harvester's Eye." An eye is a body part, which is confusing in these rules, and we avoid apostrophes in ability names. Clean Cut also says how you earn it.
+- **Name:** Was "Harvester's Eye," then briefly "Clean Cut." An eye is a body part, which is confusing in these rules, and we avoid apostrophes in ability names. Carving is the simplest word for it.
 - **Keep only the highest.** The bonuses don't add together.
 - **Meat can earn the +1, but nothing higher.** It is by far the easiest pristine harvest. A new character can get started by dressing a boar well, but carving a good Tarrasque steak shouldn't make anyone a master.
 - **Only the character who rolled earns it,** not helpers.
@@ -307,6 +307,7 @@ A guideline. Full price needs the right buyer.
 | City | Guild, noble, wizard, collector | ~5,000 gp |
 | Beyond that | One particular buyer, somewhere | Finding them is an adventure |
 
+- **The Hunt for a Buyer:** Parts above the city limit get their own sidebar, because finding that buyer is an adventure and not a table entry.
 - **Tildes:** The limits are approximate on purpose.
 - **Why:** There are no magic shops in this world, so a 155,000 gp heart shouldn't sell at the first counter. It might be paid for in land, a title, a ship or a favor, and the wrong people may hear about it.
 - **Quartermaster:** The title's extra 10% applies, since it covers selling treasure.
@@ -337,6 +338,6 @@ A full crafting system is its own project and doesn't belong in this appendix.
 - Every DM Note has its own topic heading, so someone skimming can find the one they want. This now goes for the whole document. Avoid stacking two notes when the other column has room.
 - The summary is the bare minimum: a bolded label for each step, so a player who knows the process can play from it. Success and Failure are 3a and 3b, because they are the two outcomes of the roll. The kit is step 0, because you need it before you start.
 - Examples shouldn't use good creatures, so no example needs a "but you shouldn't."
-- The summary box is as wide as its column. That is the `wide-box` style, and it only affects this box.
+- The summary box is as wide as its column. That is the `wide-box` style. Only the summary and "The Hunt for a Buyer" use it.
 - The two formulas use the `formula` style, a highlighted line. It and the tighter DM Note spacing are in the style block at the top of the house rules.
 - The Anatomy, Handling, mishap and Rarity tables span both columns, so they have room for thorough examples.
