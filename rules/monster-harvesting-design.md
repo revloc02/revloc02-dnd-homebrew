@@ -95,6 +95,7 @@ Notes:
 
 - **The DCs don't account for these:** A party that stacks everything can make almost any DC, and a party with none of it can't. No single number fits both. If strong parties succeed often, control it through what parts are worth.
 - **Turned down:** Counting only bonuses that last for the whole job, and allowing advantage plus one bonus die. Both turn into arguments (*Guidance* can simply be recast), and the DM can judge this.
+- **Dig Deep:** Left to the DM like any other boost, so the appendix doesn't mention it. It is a strong one: at +8 against DC 27, one Hit Die raises the chance from 10% to about 55%.
 
 ### Worked examples
 
@@ -112,6 +113,7 @@ Notes:
 In these rules, a "part" means everything that one roll covers.
 
 - **Turned down:** Each character picks one part per carcass. One roll for the whole carcass, compared to every part's DC.
+- **Packs:** Left to the DM, with no rule for harvesting many carcasses at once. The parts are usually cheap, and a DM can group the rolls in seconds.
 
 ### Skills
 
