@@ -114,7 +114,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why this version:** The smith chooses whose weapon gets the edge, and the wielder chooses when to spend it.
 - **Turned down:** Making the weapon dull afterward, so it couldn't score critical hits. It should just go back to normal. Counting only the weapon's own dice, because a Rogue using it with Sneak Attack is fine.
 - **How many:** Weapons equal to your proficiency bonus, one edge each. Over 6 to 8 fights a day, that is less than one critical hit per fight. A single weapon per rest was more cautious than it needed to be.
-- **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice. If one character carries several honed weapons, allow one per officer.
+- **Watch for:** Large piles of dice. Our critical hits add the maximum of every damage die, so an 11th level Rogue's Sneak Attack with a shortsword gains 42 damage. If that is too strong, count only the weapon's own dice. The rules don't stop one character from carrying several honed weapons. We left that to the DM, who can allow one per officer if it becomes a problem.
 
 ### Chaplain
 
