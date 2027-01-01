@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes, success, failure, value, spoilage, the kit and Harvester's Eye are settled. Nothing has been added to the house rules yet.
+**Status:** everything is settled except what shouldn't be harvested. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -282,7 +282,31 @@ DM Note for the appendix: *These times assume mild weather and a party that take
 
 - **Unlaid eggs:** Left to the DM. Keeping one warm enough to hatch is an adventure of its own.
 
+### Selling parts
+
+A guideline. Full price needs the right buyer.
+
+| Where | Who's buying | Roughly the most they can pay |
+|---|---|--:|
+| Village | Butcher, tanner, hedge witch | 50 gp |
+| Town | Alchemist, armorer, temple | 500 gp |
+| City | Guild, noble, wizard, collector | 5,000 gp |
+| Beyond that | One particular buyer, somewhere | Finding them is an adventure |
+
+- **Why:** There are no magic shops in this world, so a 155,000 gp heart shouldn't sell at the first counter. It might be paid for in land, a title, a ship or a favor, and the wrong people may hear about it.
+- **Quartermaster:** The title's extra 10% applies, since it covers selling treasure.
+
+### Using parts
+
+- **Crafting:** A part counts at its full value toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword, and a wolf hide doesn't.
+- **Higher Rank Magic:** Spells above Rank 5 already take a whole coven or order. Rare parts are natural materials for that work.
+- **Trophies:** A skull over the mantel tells people who they're dealing with.
+- **Dinner:** Sometimes it's just owlbear stew.
+
+A full crafting system is its own project and doesn't belong in this appendix.
+
+DM Note for the appendix: *Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.*
+
 ## Still open
 
-- Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
