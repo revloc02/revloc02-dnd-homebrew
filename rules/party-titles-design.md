@@ -92,6 +92,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why it changed:** It was free and always on, and close to an existing Fighter feature.
 - **Why this version:** You pay only when it works. Each attack you hinder gives a later attack against you advantage.
 - **Turned down:** Giving the enemy advantage against you up front, because it could walk away and you had paid for nothing. An effect that lasted wherever the enemy went, because position stopped mattering. Using a Reaction to follow the enemy, because fast and flying enemies escaped it.
+- **No other advantage:** Advantage doesn't stack, so a Barbarian using Reckless Attack would pay nothing. They choose each turn between attacking recklessly and protecting a friend. Charging a Reaction was turned down, because it would limit the title to one attack a round and make it much like an existing Fighter feature.
 - **Within your reach:** Usually 5 feet, but it rewards reach weapons.
 - **Name:** An armorist mends armor.
 

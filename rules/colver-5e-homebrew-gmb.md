@@ -1682,7 +1682,7 @@ Once per combat, you can raise the banner as an Action. Each officer within 60 f
 
 *"Better me than them."*
 
-When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage.
+When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. You can't do this while something else gives enemies advantage on attacks against you.
 
 ##### Weaponmaster
 
@@ -1975,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.31.0
+  Version 1.32.0
 
  </div>
  
