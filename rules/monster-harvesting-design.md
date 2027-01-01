@@ -84,9 +84,15 @@ Notes:
 | Tarrasque (Colossal), claw | 8 | 8 | 4 | 0 | 20 |
 | Tarrasque (Colossal), heart | 20 | 8 | 4 | 8 | 40 |
 
+### Rolls
+
+Each part the party goes after is its own roll, against its own DC.
+
+- **Turned down:** Each character picks one part per carcass. One roll for the whole carcass, compared to every part's DC.
+
 ## Still open
 
-- Who rolls, how many tries, and how others can help
+- Whether a part can be tried more than once, and how others can help
 - Which skill goes with which creature type
 - What happens on a failure, and by how much
 - Whether to keep a quality roll
