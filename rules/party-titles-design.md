@@ -37,6 +37,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why this version:** The cost is your own movement, so every foot you give is one you don't use. Commander handles position and Captain handles attacks.
 - **Turned down:** A Bonus Action that let an officer spend their Reaction to move. Too close to existing features, and it cost the Commander little.
 - **Dig Deep:** That movement can't be given away, because the Dig Deep rule says it never moves an ally.
+- **Mounted:** A mounted Commander can give away all of their own movement and still ride. We left this alone: it will be rare, and an extra 30 feet in a fight is helpful but not game breaking.
 - **Watch for:** An archer or caster who never needs to move and gives away full speed every round. If that is too strong, cap it at half speed.
 
 ### Envoy
