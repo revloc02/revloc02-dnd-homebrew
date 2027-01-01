@@ -48,7 +48,8 @@
 ## [Appendix E: Stunt Examples](#appendix-e-stunt-examples)
 ## [Appendix F: House Rule Summaries](#appendix-f-house-rule-summaries)
 ## [Appendix G: Party Titles](#appendix-g-party-titles)
-## [Appendix H: Dynamic Initiative](#appendix-h-dynamic-initiative)
+## [Appendix H: Monster Harvesting](#appendix-h-monster-harvesting)
+## [Appendix I: Dynamic Initiative](#appendix-i-dynamic-initiative)
 ####    [Credits](#dynamic-initiative-lifecycle-credits)
 
 </div>
@@ -1802,7 +1803,250 @@ You also keep the company's mule, which follows you anywhere, even underground. 
 
 \pagebreakNum
 
-# Appendix H: Dynamic Initiative
+# Appendix H: Monster Harvesting
+
+A dead monster can be worth more than its treasure. These **optional** rules cover cutting useful parts from a carcass. They are guidelines, and the DM rules on anything they don't cover.
+
+Harvesting isn't a casual activity. It takes time, the right gear, and a strong stomach.
+
+**Monsters, not people.** You can harvest beasts and monsters, but never people. Good creatures generally shouldn't be harvested either, and anyone who does it should expect consequences.
+
+> #### Monster Harvesting Summary
+> 1. Choose an **Anatomy**, such as Fluid or Internal Organ
+> 2. The DM sets the DC: **Anatomy + CR/4 + size + Handling**
+> 3. Pick **one** skill and roll **once**
+> 4. Beat the DC by **10**: the part is **pristine**
+> 5. Miss by **6** or more: something goes wrong
+
+### Anatomy
+
+Anatomy is the kind of part you're after. One roll covers everything of that Anatomy, so a dragon's claws, horns, and teeth are a single roll. You get **one try** for each. If a monster has something special, like a beholder's eye stalks, the DM can make it a separate roll.
+
+| Anatomy | DC | Examples | Keeps for |
+|:---|:---:|:---|:---|
+| Meat | 5 | Anything edible | 1–2 days |
+| Appendage | 10 | Claw, horn, bone | Indefinitely |
+| Fluid | 13 | Blood, venom, slime | A week, sealed |
+| Integument | 16 | Hide, scales, bark | A week |
+| Internal Organ | 19 | Heart, eye, gland | 2–3 days |
+| Fundamentum | 22 | See below | It varies |
+
+The **Fundamentum** is the part that holds the monster's magic, such as a dragon's breath organ, even if it's also an eye or a horn. An unlaid egg counts too. A monster usually has one, and ordinary animals have none.
+
+\columnbreak
+
+### Setting the DC
+
+Start with the Anatomy's DC. Add the monster's **CR divided by 4**, rounded to the nearest whole number, then add its size and the part's Handling.
+
+| Size | DC | Time per roll |
+|:---|:---:|:---|
+| Tiny | +2 | Up to 5 minutes |
+| Small | +1 | 5–10 minutes |
+| Medium | +0 | 10–15 minutes |
+| Large | +1 | 15–30 minutes |
+| Huge | +2 | 30–60 minutes |
+| Gargantuan | +3 | 1–2 hours |
+| Colossal | +4 | 2–4 hours |
+| Titanic | +5 | 4 hours or more |
+
+**Handling** is how hard this particular part is to take whole.
+
+| Handling | DC |
+|:---|:---:|
+| Very Easy | −4 |
+| Easy | −2 |
+| Normal | +0 |
+| Hard | +2 |
+| Very Hard | +4 |
+| Mythic | +8 |
+
+Use Normal unless there's a good reason not to. Move one step for each reason:
+
+* It's unusually fragile, or unusually sturdy.
+* It's dangerous to handle.
+* The way the monster died damaged it, like a hide burned by *Fireball*.
+* The monster is a fiend. Its body starts to dissolve at death, so you're racing the clock.
+
+<div class='descriptive'>
+
+**DM Note:** Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
+
+</div>
+
+\pagebreakNum
+
+### Choose Your Skill
+
+Pick **one** skill from **either** table, then roll **once**. Nothing stacks.
+
+##### Use Your Head: What Is the Creature?
+
+| Creature | Fits | Best Fit: +2 to your roll |
+|:---|:---|:---|
+| Aberration | Medicine | **Arcana** |
+| Beast | Animal Handling, Survival | **Nature** |
+| Celestial | Medicine | **Religion** |
+| Construct | Arcana | **Investigation** |
+| Dragon | Arcana | **Survival** |
+| Elemental | Nature | **Arcana** |
+| Fey | Arcana | **Nature** |
+| Fiend | Arcana | **Religion** |
+| Giant, monstrous Humanoid | Survival | **Medicine** |
+| Monstrosity | Nature | **Survival** |
+| Ooze | Nature | **Arcana** |
+| Plant | Survival | **Nature** |
+| Undead | Medicine | **Religion** |
+
+You only get the +2 if you're **proficient** in the Best Fit skill.
+
+\columnbreak
+
+### — OR —
+
+##### Use Your Body: What Is the Part?
+
+| Anatomy | Roll | Fits |
+|:---|:---:|:---|
+| Meat | CON | Survival, cook's utensils |
+| Appendage | STR | Athletics, carpenter's tools |
+| Fluid | CON | Medicine, alchemist's supplies |
+| Integument | STR | Athletics, leatherworker's tools |
+| Internal Organ | CON | Medicine, poisoner's kit |
+| Fundamentum | — | *Use the creature table* |
+
+Roll with the ability shown, and add your proficiency bonus if you have the skill or the tool. This number isn't on your character sheet.
+
+<div class='descriptive'>
+
+**DM Note:** Allow other skills when they make sense. Spells and features that boost ability checks can help too. Decide what fits the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.
+
+</div>
+
+### Harvesting Kit
+
+**50 gp, 10 lb.** Saws, knives, hooks, jars, salt, and spirits. It includes the tools in the table above.
+
+Without a kit, add **5 to the DC** for everything except Meat, where a dagger will do. One kit serves one roll at a time.
+
+With a kit and a long rest, you can preserve a part so that it keeps. An untreated part spoils and becomes worthless.
+
+<div class='descriptive'>
+
+**DM Note:** Heat makes parts spoil faster. Cold, or magic like *Gentle Repose*, slows it down. If spoilage doesn't add anything to the story, skip it.
+
+</div>
+
+\pagebreakNum
+
+### Results
+
+| Your Roll | Result |
+|:---|:---|
+| Beats the DC by 10 or more | The part is **pristine**, worth 50% more |
+| Meets or beats the DC | You get the part |
+| Misses by 1–5 | The part is ruined |
+| Misses by 6–10 | Ruined, and there's a **mishap** |
+| Misses by 11 or more | Ruined, and there's a **catastrophe** |
+
+If a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 saving throw halves it. The DM chooses DEX or CON.
+
+| Monster's CR | Mishap | Catastrophe |
+|:---:|:---:|:---:|
+| 0–4 | 1d10 | 2d10 |
+| 5–10 | 2d10 | 4d10 |
+| 11–16 | 4d10 | 10d10 |
+| 17+ | 10d10 | 18d10 |
+
+<div class='descriptive'>
+
+**DM Note:** Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else. Maybe the smell attracts company, or the harvester reeks until they find a bath.
+
+Keep the descriptions light. "You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.
+
+</div>
+
+\columnbreak
+
+### Harvester's Eye
+
+Great work sharpens your eye. When you harvest a pristine part, you gain a **permanent bonus** to your harvesting rolls, based on the part's Rarity.
+
+| Pristine Part | Bonus |
+|:---|:---:|
+| Common | +1 |
+| Uncommon | +2 |
+| Rare | +3 |
+| Very Rare | +4 |
+| Legendary | +5 |
+
+Keep only your **highest** bonus. Meat can earn the +1, but nothing higher. Only the character who rolled earns it. Record it with your character's features.
+
+### Example: Brok and the Black Dragon
+
+*The party has slain an adult black dragon (CR 14, Huge), which adds 6 to every DC. Brok the Brutal Barbarian wants the horns and claws. They're an Appendage with Normal Handling, so the DC is 16. He uses his body: STR (Athletics), for a total of 28. That beats the DC by 12. The set is pristine, and Brok gains Harvester's Eye +1.*
+
+*Wyndra the Wily Wizard goes for the breath organ. It's a Fundamentum, and the acid makes it Hard: DC 30. Her Arcana check totals 21. She misses by 9, which is a mishap. The organ bursts, and she takes 4d10 acid damage, or half if she makes the save.*
+
+*An hour later they have one fine set of horns, and one wizard who needs a new robe.*
+
+\pagebreakNum
+
+### What It's Worth
+
+**Value = the monster's XP × the Anatomy's share × Rarity**
+
+| Anatomy | Share of XP |
+|:---|:---:|
+| Meat | 1% |
+| Appendage | 2% |
+| Fluid | 3% |
+| Integument | 4% |
+| Internal Organ | 6% |
+| Fundamentum | 10% |
+
+| Rarity | Price | When to Use It |
+|:---|:---:|:---|
+| Common | ×1 | Most parts, most of the time |
+| Uncommon | ×2 | Hard to find, or often asked for |
+| Rare | ×4 | Few of these monsters exist |
+| Very Rare | ×7 | Most buyers have only heard of it |
+| Legendary | ×10 | There may never be another |
+
+*__Example:__ Brok's horns and claws are 2% of the dragon's 11,500 XP, or 230 gp. They're Common, so that doesn't change. Pristine adds 50%, for 345 gp.*
+
+<div class='descriptive'>
+
+**DM Note:** Use Common unless there's a reason not to. The share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.
+
+Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.
+
+</div>
+
+\columnbreak
+
+### Selling Parts
+
+Full price takes the right buyer. There are no magic shops, and nobody in a village can afford a dragon's heart.
+
+| Where | Who's Buying | Up To |
+|:---|:---|---:|
+| Village | Butcher, tanner, hedge witch | 50 gp |
+| Town | Alchemist, armorer, temple | 500 gp |
+| City | Guild, noble, wizard, collector | 5,000 gp |
+
+Above that, finding the one right buyer is an adventure of its own. They might pay with land, a title, a ship, or a favor. The wrong people may hear about it too.
+
+### Using Parts
+
+* **Crafting:** A part counts at full value toward the cost of making an item it suits. A fire-breather's organ helps make a flaming sword. A wolf hide doesn't.
+* **Higher Rank Magic:** A coven or order working a spell above Rank 5 may ask for rare parts. See [Higher Rank Magic](#campaign-world-setting-epic-10-higher-rank-magic).
+* **Trophies:** A skull over the mantel tells people who they're dealing with.
+* **Dinner:** Sometimes it's just owlbear stew.
+
+\pagebreakNum
+
+# Appendix I: Dynamic Initiative
 
 <div class='descriptive'>
 
@@ -1939,7 +2183,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 \pagebreakNum
 
 <style>
-  .phb#p42:after{display:none;}
+  .phb#p46:after{display:none;}
 </style>
 
 <img src='https://www.gmbinder.com/images/wZLir6p.png' style='position:absolute;top:60px;right:0px;width:820px; mix-blend-mode:multiply;' />
@@ -1950,7 +2194,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
 
  <style>
    /** Change the pg to whatever page number is the one that you want no footer design **/
-   .phb#p43:after { display:none; }
+   .phb#p47:after { display:none; }
  </style>
  
  <div class='back-cover-image'></div>
@@ -1977,7 +2221,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.37.0
+  Version 1.38.0
 
  </div>
  

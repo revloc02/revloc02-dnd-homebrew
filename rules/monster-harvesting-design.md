@@ -1,8 +1,6 @@
 # Monster Harvesting: Design Notes
 
-Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
-
-**Status:** everything is settled except what shouldn't be harvested. Nothing has been added to the house rules yet.
+Why the rules in Appendix H of the [house rules](colver-5e-homebrew-gmb.md) work the way they do. The appendix holds the rules. This file holds the reasons and the versions we turned down. If the two disagree, the appendix is right.
 
 ## Principles
 
@@ -58,7 +56,7 @@ Anatomy is the kind of part. It sets the base DC.
 | Colossal | +4 | 2 to 4 hours |
 | Titanic | +5 | 4 hours or more |
 
-DM Note for the appendix: *Use the short end for something quick, like one tooth, and the long end for something slow, like a whole hide. Characters can work on different parts at the same time, or help each other with one.*
+DM Note in the appendix: *Use the short end for something quick, like one tooth, and the long end for something slow, like a whole hide. Characters can work on different parts at the same time, or help each other with one.*
 
 - **Before:** Gargantuan was +4 and Colossal was +8.
 - **Why it changed:** CR already makes big monsters harder. Bigger mostly means more work, which time and helpers can cover.
@@ -89,7 +87,7 @@ Notes:
 
 ### Spells and features that help
 
-DM Note for the appendix: *Spells and features that boost ability checks can help here. Decide what makes sense for the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.*
+DM Note in the appendix: *Spells and features that boost ability checks can help here. Decide what makes sense for the time the work takes. Rate a part's Handling by how hard the part is, not by how well prepared the party is.*
 
 - **The DCs don't account for these:** A party that stacks everything can make almost any DC, and a party with none of it can't. No single number fits both. If strong parties succeed often, control it through what parts are worth.
 - **Turned down:** Counting only bonuses that last for the whole job, and allowing advantage plus one bonus die. Both turn into arguments (*Guidance* can simply be recast), and the DM can judge this.
@@ -127,7 +125,7 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 | Elemental | Nature | Arcana |
 | Fey | Arcana | Nature |
 | Fiend | Arcana | Religion |
-| Giant, Humanoid | Survival | Medicine |
+| Giant, monstrous Humanoid | Survival | Medicine |
 | Monstrosity | Nature | Survival |
 | Ooze | Nature | Arcana |
 | Plant | Survival | Nature |
@@ -212,7 +210,7 @@ When a mishap or catastrophe does damage, the monster's CR sets how much. A DC 1
 | 11 to 16 | 4d10 | 10d10 |
 | 17 or higher | 10d10 | 18d10 |
 
-DM Note for the appendix: *Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else: the smell attracts company, or the harvester reeks until they find a bath.*
+DM Note in the appendix: *Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else: the smell attracts company, or the harvester reeks until they find a bath.*
 
 - **Why there are tiers:** Every part gets its own roll, so without real risk the party would try for everything. Easy parts are safe, and the best part is a gamble.
 - **Before:** A catastrophe did 2d12 for every point past -10, with no save. The harder the part, the faster it grew: one bad roll on a dragon egg could do over 100 damage.
@@ -250,11 +248,11 @@ Rarity changes only the price.
 | Very Rare | x7 | Most buyers have only heard of it |
 | Legendary | x10 | There may never be another |
 
-DM Note for the appendix: *Use Common unless there's a reason not to. The Anatomy's share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.*
+DM Note in the appendix: *Use Common unless there's a reason not to. The Anatomy's share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.*
 
 | Part | XP | Share | Rarity | Value |
 |---|--:|--:|--:|--:|
-| Unicorn horn (Rare) | 1,800 | 10% | x4 | 720 gp |
+| Gorgon breath organ (Rare) | 1,800 | 10% | x4 | 720 gp |
 | Beholder main eye (Rare) | 10,000 | 10% | x4 | 4,000 gp |
 | Adult black dragon egg (Legendary) | 11,500 | 10% | x10 | 11,500 gp |
 | Tarrasque heart (Legendary) | 155,000 | 10% | x10 | 155,000 gp |
@@ -274,11 +272,11 @@ These are narrative notes, not rules. In the appendix they can be a column in th
 | Fluid | About a week, sealed | A proper container |
 | Integument | About a week | Cure or tan it |
 | Internal Organ | 2 to 3 days | Put it in a jar of strong spirits |
-| Fundamentum | Same as the kind of part it is | A unicorn's horn keeps, and a breath organ doesn't |
+| Fundamentum | Same as the kind of part it is | A horn keeps, and a breath organ doesn't |
 
 Preserving a part takes the right supplies and a long rest, with no roll. Keep this loose in the appendix: don't list which tools go with which part.
 
-DM Note for the appendix: *These times assume mild weather and a party that takes some care. Heat shortens them, and cold or magic like Gentle Repose extends them. If spoilage doesn't add anything to the story, skip it.*
+DM Note in the appendix: *These times assume mild weather and a party that takes some care. Heat shortens them, and cold or magic like Gentle Repose extends them. If spoilage doesn't add anything to the story, skip it.*
 
 - **Unlaid eggs:** Left to the DM. Keeping one warm enough to hatch is an adventure of its own.
 
@@ -305,8 +303,16 @@ A guideline. Full price needs the right buyer.
 
 A full crafting system is its own project and doesn't belong in this appendix.
 
-DM Note for the appendix: *Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.*
+DM Note in the appendix: *Harvested parts are part of the adventure's treasure, not extra on top. If the party is likely to harvest a lot, put a little less gold in the hoard.*
 
-## Still open
+### What shouldn't be harvested
 
-- What shouldn't be harvested: people, good creatures
+**Monsters, not people.** You can harvest beasts and monsters, but never people. Good creatures generally shouldn't be harvested either.
+
+- **Why:** The house rules say players should never have to wonder if they did the wrong thing, and kids will be at the table.
+- **Monstrous Humanoids:** They stay in the skill table, labeled "monstrous." We don't encourage it, but we don't forbid it.
+- **Good creatures:** Killing one for its parts has consequences, like killing bandits for loot.
+- **Turned down:** An exception for parts a good creature gives freely. A gift isn't harvesting.
+- **Undead who used to be people:** Left out of the appendix, and the DM can rule on it. The idea was that the body gets a burial, and what the curse left behind is fair game.
+
+DM Note in the appendix: *Keep the descriptions light. "You work the gland free and cork the jar" is plenty. If anyone at the table isn't enjoying it, roll the dice and move on.*
