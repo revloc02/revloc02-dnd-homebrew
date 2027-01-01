@@ -1894,14 +1894,6 @@ Round CR/4 to the nearest whole number. Size and Handling are in the tables on t
 
 **This is a starting point.** The DM is free to raise or lower any DC to suit the monster, the moment, or the story.
 
-<div class='descriptive'>
-
-##### DM Note: Time and Teamwork
-
-Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
-
-</div>
-
 \columnbreak
 
 | Size | DC | Time per roll |
@@ -1934,11 +1926,11 @@ Handling is how hard this particular part is to take whole. Two parts with the s
 | **Mythic** | +8 | A dragon's unlaid egg | It's fragile, buried deep, and alive |
 | | | The Tarrasque's heart | Nobody has ever done it |
 
-</div>
-
 ##### Finding the Right Handling
 
 **Start at Normal.** Most parts stay there. Use these questions to judge whether a part should be harder or easier, and by how much. Don't count them up: one strong answer can be enough, and a few weak ones may not be.
+
+</div>
 
 **Harder:**
 
@@ -1988,6 +1980,14 @@ Harvesting a part takes **one skill check**. Pick **one** skill from **either** 
 | Undead | Medicine | **Religion** |
 
 \* **Best Fit:** +2 to your roll if you're proficient in that skill.
+
+<div class='descriptive'>
+
+##### DM Note: Time and Teamwork
+
+Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
+
+</div>
 
 <div class='descriptive'>
 
@@ -2146,11 +2146,11 @@ Rarity is how hard a part is to come by, and how much people want it. Think like
 | **Legendary** | ×10 | A dragon's unlaid egg | Most kings have never seen one |
 | | | The Tarrasque's heart | There's only one Tarrasque |
 
-</div>
-
 ##### Finding the Right Rarity
 
 **Start at Common.** Most parts stay there. Use these questions to judge whether a part belongs higher, and how far. Don't count them up: one strong answer can be enough, and a few weak ones may not be.
+
+</div>
 
 * Is this kind of monster hard to find?
 * Does the part do something almost nothing else can?
@@ -2403,7 +2403,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.0
+  Version 1.44.1
 
  </div>
  

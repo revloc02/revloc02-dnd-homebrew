@@ -350,3 +350,4 @@ A full crafting system is its own project and doesn't belong in this appendix.
 - The summary box is as wide as its column. That is the `wide-box` style. Only the summary and "The Hunt for a Buyer" use it.
 - The two formulas use the `formula` style, a highlighted line. It and the tighter DM Note spacing are in the style block at the top of the house rules.
 - The Anatomy, Handling, mishap and Rarity tables span both columns, so they have room for thorough examples.
+- The Setting the DC page is the fullest. Adding even a few lines to Handling can push its last column off the page. That is why *Time and Teamwork* sits on the next page, and why the "Finding the Right..." intros span both columns.
