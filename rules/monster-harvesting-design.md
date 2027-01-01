@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills and the time it takes are settled. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes and failure are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -104,7 +104,7 @@ DM Note for the appendix: *Spells and features that boost ability checks can hel
 
 ### Rolls
 
-Each part the party goes after is its own roll, against its own DC.
+Each part the party goes after is its own roll, against its own DC. There is **one try per part**.
 
 - **Turned down:** Each character picks one part per carcass. One roll for the whole carcass, compared to every part's DC.
 
@@ -150,10 +150,31 @@ Pick **one** skill from **either** table, then roll once. Nothing stacks.
 - **Proficiency:** The +2 means "I've studied this kind of monster." Without this limit, anyone could claim it by picking the right row.
 - **Layout:** People skim. Say "pick one" before the tables, put a big OR between them, and keep Best Fit on the right.
 
+### Failure
+
+| Miss by | Result |
+|---|---|
+| 1 to 5 | The part is ruined |
+| 6 to 10 | The part is ruined, and there is a mishap |
+| 11 or more | The part is ruined, and there is a catastrophe |
+
+When a mishap or catastrophe does damage, the monster's CR sets how much. A DC 15 saving throw halves it, DEX or CON as the DM decides.
+
+| Monster's CR | Mishap | Catastrophe |
+|---|--:|--:|
+| 0 to 4 | 1d10 | 2d10 |
+| 5 to 10 | 2d10 | 4d10 |
+| 11 to 16 | 4d10 | 10d10 |
+| 17 or higher | 10d10 | 18d10 |
+
+DM Note for the appendix: *Match the mishap to the part. A dragon's breath organ explodes, and a venom gland sprays poison. If nothing about the part is dangerous, pick something else: the smell attracts company, or the harvester reeks until they find a bath.*
+
+- **Why there are tiers:** Every part gets its own roll, so without real risk the party would try for everything. Easy parts are safe, and the best part is a gamble.
+- **Before:** A catastrophe did 2d12 for every point past -10, with no save. The harder the part, the faster it grew: one bad roll on a dragon egg could do over 100 damage.
+- **Why this table:** The numbers are the two lower columns of the DMG's damage table for hazards (p. 249), read by the monster's CR.
+
 ## Still open
 
-- Whether a part can be tried more than once, and how others can help
-- What happens on a failure, and by how much
 - Whether to keep a quality roll
 - How soon parts spoil
 - Value: the formula, and the numbers for Rarity
