@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes, success and failure are settled. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes, success, failure and the value formula are settled. Rarity is next. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -104,7 +104,9 @@ DM Note for the appendix: *Spells and features that boost ability checks can hel
 
 ### Rolls
 
-Each part the party goes after is its own roll, against its own DC. There is **one try per part**.
+**One roll covers everything of that Anatomy.** A dragon's claws, horns and teeth are a single Appendage roll, so most carcasses take six rolls at most. Each roll has its own DC, and there is **one try for each**. If a monster has something special, like a beholder's eye stalks, the DM can split it off as its own part.
+
+In these rules, a "part" means everything that one roll covers.
 
 - **Turned down:** Each character picks one part per carcass. One roll for the whole carcass, compared to every part's DC.
 
@@ -185,9 +187,29 @@ DM Note for the appendix: *Match the mishap to the part. A dragon's breath organ
 - **Before:** A catastrophe did 2d12 for every point past -10, with no save. The harder the part, the faster it grew: one bad roll on a dragon egg could do over 100 damage.
 - **Why this table:** The numbers are the two lower columns of the DMG's damage table for hazards (p. 249), read by the monster's CR.
 
+### Value
+
+**Value = the monster's XP x the Anatomy's percentage**
+
+| Anatomy | Share of XP |
+|---|--:|
+| Meat | 1% |
+| Appendage | 2% |
+| Fluid | 3% |
+| Integument | 4% |
+| Internal Organ | 6% |
+| Fundamentum | 10% |
+
+That makes a whole carcass worth 26% of its XP, if every roll succeeds and nothing is rare or pristine. For example, an adult black dragon (11,500 XP) is worth 2,990 gp.
+
+- **Before:** XP x base DC x CON x (Misc Mod + 5) squared / 50,000. At Medium, that was XP x 5, 10, 15 or 20%, x CON / 20.
+- **CON dropped:** Tougher monsters already have more XP, so it mostly counted the same thing twice.
+- **The square dropped:** It made prices climb too fast. Rarity does that job now.
+- **Turned down:** Shares twice as big (52% for a whole carcass), which was close to the old formula. The world is gritty and low magic, parts come on top of normal treasure, and Rarity and pristine both push prices up. It's easier to raise prices later than to take money away.
+
 ## Still open
 
 - How soon parts spoil
-- Value: the formula, and the numbers for Rarity
+- The numbers for Rarity
 - Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
