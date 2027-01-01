@@ -2,7 +2,7 @@
 
 Working notes for an optional appendix on harvesting parts from a monster's carcass. It will go in the [house rules](colver-5e-homebrew-gmb.md) as Appendix H, just before Dynamic Initiative, which becomes Appendix I. This file holds the decisions, the reasons, and what is still open. Once the appendix is written, the appendix is right if the two disagree.
 
-**Status:** the DC, the skills, the time it takes, success, failure and the value formula are settled. Rarity is next. Nothing has been added to the house rules yet.
+**Status:** the DC, the skills, the time it takes, success, failure and value are settled. Nothing has been added to the house rules yet.
 
 ## Principles
 
@@ -189,7 +189,7 @@ DM Note for the appendix: *Match the mishap to the part. A dragon's breath organ
 
 ### Value
 
-**Value = the monster's XP x the Anatomy's percentage**
+**Value = the monster's XP x the Anatomy's percentage x Rarity**
 
 | Anatomy | Share of XP |
 |---|--:|
@@ -207,9 +207,33 @@ That makes a whole carcass worth 26% of its XP, if every roll succeeds and nothi
 - **The square dropped:** It made prices climb too fast. Rarity does that job now.
 - **Turned down:** Shares twice as big (52% for a whole carcass), which was close to the old formula. The world is gritty and low magic, parts come on top of normal treasure, and Rarity and pristine both push prices up. It's easier to raise prices later than to take money away.
 
+### Rarity
+
+Rarity changes only the price.
+
+| Rarity | Price | When to use it |
+|---|--:|---|
+| Common | x1 | Most parts, most of the time |
+| Uncommon | x2 | Hard to find, or often asked for |
+| Rare | x4 | Few of these monsters exist, or only a specialist would know what to do with it |
+| Very Rare | x7 | Most buyers have only heard of it |
+| Legendary | x10 | There may never be another |
+
+DM Note for the appendix: *Use Common unless there's a reason not to. The Anatomy's share already covers a Fundamentum being the best part, so don't raise its Rarity for that alone.*
+
+| Part | XP | Share | Rarity | Value |
+|---|--:|--:|--:|--:|
+| Unicorn horn (Rare) | 1,800 | 10% | x4 | 720 gp |
+| Beholder main eye (Rare) | 10,000 | 10% | x4 | 4,000 gp |
+| Adult black dragon egg (Legendary) | 11,500 | 10% | x10 | 11,500 gp |
+| Tarrasque heart (Legendary) | 155,000 | 10% | x10 | 155,000 gp |
+
+- **Handy shortcut:** A Legendary Fundamentum is worth the monster's XP in gold.
+- **Names:** The five magic item rarities, because players already know them. "Ubiquitous" was dropped, since a weak monster's low XP already makes its parts nearly worthless.
+- **Turned down:** x1 to x5 (the top was too cheap), doubling each step up to x16 (too much), and x1, x2, x3, x4, x10 (the last jump was too big).
+
 ## Still open
 
 - How soon parts spoil
-- The numbers for Rarity
 - Who buys parts, and what they are good for
 - What shouldn't be harvested: people, good creatures
