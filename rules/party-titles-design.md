@@ -70,6 +70,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** Nothing. This is a new title, because nothing covered seeing trouble first.
 - **Why this version:** A sentry sees it coming and shouts, and that happens in every fight. The other movement titles move people on the company's terms. This one answers the enemy's movement. You can only warn about what you can see, so a clear view is worth finding.
 - **Turned down:** An alarm that ended surprise in an ambush (see Prototypes). It came up too rarely to carry the title, and having both made the rules too long.
+- **Close enough to hit:** It used to trigger when an enemy came within 5 feet. An enemy with a 10-foot reach could stop at 10 feet and attack without ever setting it off.
 - **Once per combat:** The warning comes before the enemy attacks, so it can waste a melee monster's whole turn. Without a limit, a single big monster might never reach anyone. Now it saves someone once, and then the company has to do something else. It also gives the Sentry a reason to wait for the right enemy.
 - **Limits turned down:** Charging the moving officer a Reaction too, because it was still too good every round. Once per short rest, because the title would do nothing in many fights. Cutting the move to 5 feet, because one step still gets out of a normal reach.
 
@@ -95,6 +96,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** Called Armorist. A chosen enemy next to you had disadvantage on attacks that didn't include you.
 - **Why it changed:** It was free and always on, and close to an existing Fighter feature.
 - **Why this version:** You pay only when it works. Each attack you hinder gives a later attack against you advantage.
+- **Until the end of the next round:** It used to last until the end of your next turn. You always have a turn between two turns of the same enemy, so a lone boss almost never got to use its advantage. Now the boss's next turn always falls inside the time limit.
 - **Turned down:** Giving the enemy advantage against you up front, because it could walk away and you had paid for nothing. An effect that lasted wherever the enemy went, because position stopped mattering. Using a Reaction to follow the enemy, because fast and flying enemies escaped it.
 - **No other advantage:** Advantage doesn't stack, so a Barbarian using Reckless Attack would pay nothing. They choose each turn between attacking recklessly and protecting a friend. Charging a Reaction was turned down, because it would limit the title to one attack a round and make it much like an existing Fighter feature.
 - **Within your reach:** Usually 5 feet, but it rewards reach weapons.
@@ -163,7 +165,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Why it changed:** It was never worse than Medic.
 - **Why this version:** In our rules Exhaustion is the wound that lasts, and the ordinary check to remove it (DC 23 + the Degree) almost never succeeds. The patient decides how much to give up for a better chance.
 - **Short rest:** Hit Dice come back after a long rest, so spending them during one would cost nothing. The operation takes the whole rest, so it can't happen in the middle of a fight.
-- **Dice cap:** Up to the Surgeon's proficiency bonus. Without a cap, a patient of 8th level or higher could spend enough dice to make the check certain. For a proficient Surgeon with WIS +3 and a patient at Degree 1, the best odds are now about 40% at 3rd level, 60% at 5th, and 85% at 10th.
+- **Dice cap:** Up to the Surgeon's proficiency bonus. Without a cap, a patient of 8th level or higher could spend enough dice to make the check certain. For a proficient Surgeon with WIS +3 and a patient at Degree 1, the best odds are now about 40% at 3rd level, 60% at 5th, and 80% at 10th.
 - **Watch for:** Exhaustion is meant to linger after a brush with death. If this removes it too easily, make it once per long rest. The Healer Feat can also remove a degree on a short rest, so the two together could remove two.
 
 ### Annalist

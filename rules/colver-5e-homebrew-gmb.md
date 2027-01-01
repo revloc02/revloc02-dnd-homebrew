@@ -1662,7 +1662,7 @@ When you move on your turn, the spaces you move through, including where you sta
 
 *"Behind you! No, your other behind you!"*
 
-Once per combat, when an enemy you can see moves to within 5 feet of another officer, you can use your Reaction to shout a warning. If the officer is within 60 feet and can hear you, they can immediately move up to 10 feet without provoking opportunity attacks.
+Once per combat, when an enemy you can see moves close enough to hit another officer in melee, you can use your Reaction to shout a warning. If the officer is within 60 feet and can hear you, they can immediately move up to 10 feet without provoking opportunity attacks.
 
 ##### Sergeant
 
@@ -1684,7 +1684,7 @@ Once per combat, you can raise the banner as an Action. Each officer within 60 f
 
 *"Better me than them."*
 
-When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of your next turn has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. You can't do this while something else gives enemies advantage on attacks against you.
+When an enemy within your reach attacks someone else, you can throw yourself in the way before the roll. That attack has disadvantage, but the next attack against you before the end of the next round has advantage, no matter who makes it. You can do this for as many attacks as you like. Each one adds another attack against you with advantage. You can't do this while something else gives enemies advantage on attacks against you.
 
 ##### Weaponmaster
 
@@ -1977,7 +1977,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.36.0
+  Version 1.37.0
 
  </div>
  
