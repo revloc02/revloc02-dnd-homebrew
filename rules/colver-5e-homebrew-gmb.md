@@ -1660,7 +1660,7 @@ When you move on your turn, the spaces you move through become your trail until 
 
 *"Behind you! No, your other behind you!"*
 
-When an enemy you can see moves to within 5 feet of another officer, you can use your Reaction to shout a warning. If the officer is within 60 feet and can hear you, they can immediately move up to 10 feet without provoking opportunity attacks.
+Once per combat, when an enemy you can see moves to within 5 feet of another officer, you can use your Reaction to shout a warning. If the officer is within 60 feet and can hear you, they can immediately move up to 10 feet without provoking opportunity attacks.
 
 ##### Sergeant
 
@@ -1975,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.33.0
+  Version 1.34.0
 
  </div>
  

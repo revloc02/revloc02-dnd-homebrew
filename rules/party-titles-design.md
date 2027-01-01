@@ -69,7 +69,8 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** Nothing. This is a new title, because nothing covered seeing trouble first.
 - **Why this version:** A sentry sees it coming and shouts, and that happens in every fight. The other movement titles move people on the company's terms. This one answers the enemy's movement. You can only warn about what you can see, so a clear view is worth finding.
 - **Turned down:** An alarm that ended surprise in an ambush (see Prototypes). It came up too rarely to carry the title, and having both made the rules too long.
-- **Watch for:** Monsters that can never reach anyone. If so, cut the move to 5 feet.
+- **Once per combat:** The warning comes before the enemy attacks, so it can waste a melee monster's whole turn. Without a limit, a single big monster might never reach anyone. Now it saves someone once, and then the company has to do something else. It also gives the Sentry a reason to wait for the right enemy.
+- **Limits turned down:** Charging the moving officer a Reaction too, because it was still too good every round. Once per short rest, because the title would do nothing in many fights. Cutting the move to 5 feet, because one step still gets out of a normal reach.
 
 ### Sergeant
 
