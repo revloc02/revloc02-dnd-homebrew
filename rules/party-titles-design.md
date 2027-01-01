@@ -151,6 +151,9 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **The enemy penalty:** It asks a good question: treat them here, or drag them clear first?
 - **DC 15:** Raised from 13. It now matches the base DC for stabilizing someone who is Dying, though the patient's Exhaustion doesn't raise it.
 - **The cost:** The patient's own Hit Die, which could have gone to Dig Deep or a rest.
+- **Bonus Action and proficiency bonus:** As an Action with no bonus, a 5th level Medic healed about 4 hit points a try, which wasn't worth a turn. Now it is about 6, and the Medic can still act.
+- **Only in combat:** Outside a fight a failed check costs nothing, so treating everyone this way would always beat spending Hit Dice during a rest.
+- **Turned down:** Keeping the Action and letting the patient spend two Hit Dice.
 
 ### Surgeon
 

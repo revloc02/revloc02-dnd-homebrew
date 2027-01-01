@@ -1722,7 +1722,7 @@ Eating two of the same kind doesn't add their speed or advantage together.
 
 *"Stop squirming. You've got more of these than you think."*
 
-As an Action, make a Medicine check to treat an ally within 5 feet. The DC is 15, plus 2 for each enemy within 5 feet of you or your patient. On a success, the ally spends one of their Hit Dice, and you roll it to heal them.
+In combat, as a Bonus Action, you can make a Medicine check to treat an ally within 5 feet. The DC is 15, plus 2 for each enemy within 5 feet of you or your patient. On a success, the ally spends one of their Hit Dice. You roll it and add your proficiency bonus to heal them.
 
 \columnbreak
 
@@ -1975,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.34.0
+  Version 1.35.0
 
  </div>
  
