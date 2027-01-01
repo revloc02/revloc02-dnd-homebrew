@@ -45,6 +45,7 @@ The rules say "officer" and not "mercenary" because they need a word for someone
 - **Before:** Called Wingman. A Reaction gave an ally advantage on a Charisma check, a number of times equal to your CHA.
 - **Why it changed:** The Help action already gives advantage, and a character with +0 CHA got no uses.
 - **Why this version:** You step in after a failure and take the blame if it gets worse, so using it is a risk. It is social on purpose.
+- **Social encounter:** An earlier version counted a whole fight as one conversation, so it also worked on a failed *Counterspell*, which is a Charisma check for some casters. Talking in the middle of a fight can still count if the DM says so.
 - **Name:** Wingman sounded like a fighter pilot.
 
 ### Lieutenant

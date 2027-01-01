@@ -1638,7 +1638,7 @@ On your turn, you can give any of your movement to officers within 60 feet who c
 
 *"What my friend is trying to say is..."*
 
-Once per conversation, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is. In combat, the whole fight counts as one conversation.
+Once per social encounter, when an ally you can see fails a Charisma check, you can step in. Say what your character does to save the moment, and the ally rerolls the check and must use the new result. If the second roll also fails, whatever trouble follows lands on you instead of them. The DM decides what the trouble is.
 
 ##### Lieutenant
 
@@ -1975,7 +1975,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.32.0
+  Version 1.33.0
 
  </div>
  
