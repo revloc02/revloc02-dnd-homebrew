@@ -236,3 +236,50 @@ Once per combat, right after initiative is rolled, you can give one willing offi
 
 - **For it:** It builds on Heroic Favor and sends people into danger on the map.
 - **Against it:** The Chaplain's original spell already works and is about the right strength.
+
+### Trade Places (written for Bodyguard)
+
+When an enemy within your reach attacks a willing ally within 5 feet of you, you can swap places with that ally before the roll. You become the target, and that attack has advantage. Swapping doesn't provoke opportunity attacks. You can do this for as many attacks as you like, but not when the enemy would already have advantage against you.
+
+- **For it:** The price is paid on the spot, so there is nothing to track. It is the strongest candidate to playtest.
+- **Against it:** It only protects allies next to you. The current title protects anyone the enemy attacks.
+
+### Hit the Dirt (written for Sentry)
+
+Once per combat, when an enemy you can see attacks another officer, you can use your Reaction to shout before the roll. If the officer is within 60 feet and can hear you, they can drop prone, and that attack misses. They can't do this if they are already prone.
+
+- **For it:** Simple to teach, and it works at any reach or range. Timing matters, because an enemy with attacks left has advantage against someone prone.
+- **Against it:** Nobody moves, so it loses the feeling of seeing trouble coming.
+
+### Tripwire (written for Sentry)
+
+Once per combat, on your turn, you can put a marker on an empty space within 60 feet that you can see. When an enemy you can see moves to within 10 feet of it, you can use your Reaction to shout, or let that enemy pass and wait for another. When you shout, each officer within 10 feet of the marker who can hear you can immediately move up to 10 feet without provoking opportunity attacks. Then remove the marker.
+
+- **For it:** It rewards planning, and it can save several officers at once.
+- **Against it:** It does nothing until the Sentry has had a turn, and the DM has to play monsters fairly around a marker they can see.
+
+### Blood Drive (written for Surgeon)
+
+Once per short rest, you can operate on one creature with Exhaustion, using one use of a Healer's Kit. One at a time, each willing officer present, including the patient, can spend one Hit Die. They roll just the die and lose that many hit points, to a minimum of 1. If the total reaches 10 + twice the patient's Exhaustion Degree, the patient loses one degree. If any die shows a 1, the operation fails.
+
+- **For it:** The whole company shares the cost and the suspense, and Dig Deep can't help. Four officers with a d10, two d8s and a d6 succeed about 71% of the time at Degree 1 and 57% at Degree 3.
+- **Against it:** The Surgeon's own skill doesn't matter, and small parties do worse.
+
+### Stitches (written for Surgeon)
+
+Once per short rest, you can spend the rest stitching up one creature with Exhaustion, using one use of a Healer's Kit. The patient spends Hit Dice equal to your proficiency bonus, without healing from them, and loses one degree. If they are Bloodied when their next combat ends, the stitches tear and the degree returns, though this can't kill them. A patient can't be stitched again until that combat ends.
+
+- **For it:** The next fight becomes about protecting the patient. There is no check, so Dig Deep can't help.
+- **Against it:** Too easy for someone in the back who rarely gets hit.
+
+### Throw the Banner (written for Standard-bearer)
+
+Once per combat, on your turn, you can throw the banner into an empty space within 30 feet that is next to an enemy. This costs no action. Until the end of your next turn, each Bloodied officer who ends their turn within 5 feet of it gains temporary hit points equal to twice your proficiency bonus, once each. If you drop to 0 hit points and haven't thrown it, it falls beside you and does the same.
+
+- **For it:** The wounded have to decide whether to step toward the enemy, and the bearer has a reason to wait.
+- **Against it:** Its strength depends on how often officers are Bloodied. Without that word it gave several times the Chef's healing. It also needs a ruling on whether a hit absorbed by temporary hit points still gives a Dying character Exhaustion.
+
+### Loose ideas
+
+- **Diving over a friend:** Fall prone on top of an ally to protect them. It didn't work as a Bodyguard title, but it could be a Stunt.
+- **Holding the banner:** The banner falls if an enemy ends its turn within 5 feet of it and no officer is that close.
