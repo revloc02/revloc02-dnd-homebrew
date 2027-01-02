@@ -572,7 +572,7 @@ As an incentive to push through more encounters in a single day, the DM can rewa
 >   * DM's decision
 > * Heroic Favor can be used to:
 >   * Get **Advantage** (1), or on a saving throw (3)
->   * Do a **Stunt** (1+)
+>   * Do a **Stunt** (1)
 >   * **Reroll** an attack or ability check (2)
 >   * **Act Out of Turn** (2)
 >   * Get a **Revelation** (2)
@@ -603,7 +603,7 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 | Option | Cost |
 |:---|:---:|
 | **Advantage** on an attack roll or ability check | 1 |
-| **Stunt** | 1+ |
+| **Stunt** | 1 |
 | **Reroll** an attack roll or ability check | 2 |
 | **Act Out of Turn** | 2 |
 | **Revelation** | 2 |
@@ -619,7 +619,8 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 	- Must be declared before attempting the action.
 	- Heroic Favor is spent regardless of success.
 	- If part of a Fight Action and the attack hits, apply **one additional effect** (e.g., trip, disarm, daze).
-	- Multiple Stunts may be applied to a single action (1 point each).
+	- One Stunt per action. Movement, bonus actions, and reactions each count separately.
+	- When a Stunt calls for a saving throw, the DC is 8 + your proficiency bonus + the modifier you used. Being blinded, deafened, or the like lasts until the end of the creature's next turn.
 	- Final outcome is subject to DM approval. See [Appendix E](#appendix-e-stunt-examples) for examples.
 	- An **exceptional success** (e.g., natural 20 + high damage) may result in a **refunded point** at the DM's discretion.
 * **Act Out of Turn:** Take your turn now instead of waiting for your place in the initiative order. You can do this only between turns, and only if you haven't acted yet this round.
@@ -645,13 +646,13 @@ Regain the ability to cast a spell you've already used:
 - May also be used to regain a **daily-limited class feature**. The DM determines its equivalent Spell Rank.
 - Cannot be used for short-rest abilities.
 
-### Special (Variable Cost)
+### Special (DM Decides)
 
 Attempt something extraordinary. Petition the DM to try something wild and powerful:
 
-- Examples: cast a spell above your normal limit, make an attack that **blinds** or **bypasses resistance**, or attempt to persuade a raging dragon.
+- Examples: cast a spell above your normal limit, strike through a creature's resistance, bring down a stone bridge with one blow, or talk down a raging dragon.
 - The DM decides feasibility, difficulty, and cost.
-- Only **one Special Action** may be attempted per scenario per character (or party), regardless of how much Heroic Favor is available.
+- Each character can attempt one Special between long rests, regardless of how much Heroic Favor is available.
 
 \pagebreakNum
 
@@ -1503,25 +1504,22 @@ The following are not so much a menu to choose from as they are guidelines to in
 ##### Attack:
 
 * **Sweep** – Sweep an enemy's legs out from under them with one end of your weapon. If the attack hits the creature must make a Dexterity saving throw or be knocked prone.
-* **Cleave** – When you make an attack with some sort of slashing weapon you can choose to target two creatures within your reach. This attack uses the same attack roll for each target and deals damage to each.
-* **Kick** – Make an additional attack roll for 1d6+STR damage if it hits.
+* **Cleave** – When you hit with a slashing weapon, the blow carries into a second creature within your reach for half the damage.
+* **Kick** – When you hit, follow up with a kick for an extra 1d6 damage.
 * **Cripple** – The enemy creature must make a Constitution saving throw or its speed is reduced by half until the end of their next turn.
 * **Maim** - Whenever a creature crippled by this technique moves willingly, it takes 1 damage for every 5 feet it moves.
 * **Overrun** – Make a successful attack against a creature and move through the space it occupies into space on the other side of it.
 * **Stun** – The creature must make a Constitution saving throw, if the creature fails the save, it is stunned until the start of its next turn.
 * **Target** – an enemies weak point
-* **Blind** – an enemy by throwing sand
-* **Deafen** – a foe by throwing that gong you found in the giant's bag at them
+* **Blind** – an enemy by throwing sand. The creature must make a Constitution saving throw or be blinded.
+* **Deafen** – a foe by throwing that gong you found in the giant's bag at them. The creature must make a Constitution saving throw or be deafened.
 
 ##### Other:
 
 * **Shove / Juke** – a creature up to 5 feet in a direction
 * **Sunder** – You can attempt to break an item in your foe’s possession with your strike. If the attack hits, it damages the item instead of your enemy.
-* **Guard** – You enter a guarded stance (until the start of your next turn), the next attack against you has disadvantage.
 * **Disarm** – Make an attack roll with advantage contested by the target's Strength (Athletics) check or Dexterity (Acrobatics) check. If you win the contest the target drops the item.
-* **Extend** – the range of a spell by a small amount
-* **Shape** – a spell or an effect
-* **Metamagic** – apply a metamagic effect to a spell (make it wider, longer, sticky, silent, loud, distracting, impressive, etc.)
+* **Shape a spell** – make it reach a little farther, spread wider, last longer, or turn sticky, silent, loud, distracting, or impressive
 * **Lasso** – a creature with a rope or similar rope-like object
 
 <img src='https://www.gmbinder.com/images/swRk6c8.jpg' style='position:absolute;bottom:30px;left:0px;width:220px; mix-blend-mode:multiply;filter:brightness(120%)saturate(120%);transform:rotate(-10deg)scaleX(-1)scaleY(1);' />
@@ -1549,7 +1547,7 @@ ___
 >   * DM's decision
 > * Heroic Favor can be used to:
 >   * Get **Advantage** (1), or on a saving throw (3)
->   * Do a **Stunt** (1+)
+>   * Do a **Stunt** (1)
 >   * **Reroll** an attack or ability check (2)
 >   * **Act Out of Turn** (2)
 >   * Get a **Revelation** (2)
@@ -2414,7 +2412,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.47.0
+  Version 1.48.0
 
  </div>
  
