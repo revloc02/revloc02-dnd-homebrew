@@ -1089,6 +1089,10 @@ Give your players plenty of downtime between adventures, and allow that downtime
 
 When characters take a long rest while out in the wilderness it often should get disrupted because the world is dangerous. This can make long journeys tense, and a real drain on resources. Consider making perilous journeys part of your game.
 
+#### Legendary Actions Belong to the DM
+
+**Never give a player Legendary Actions**, not even while they control an NPC or monster that normally has them. Legendary Actions exist so that one creature can stand against a whole party. In a player's hands they do the reverse: one player acts again and again between turns, and everyone else waits to be part of the story. When a player takes control of such a creature, its Legendary Actions fall silent until it is back in the DM's hands.
+
 \columnbreak
 
 #### Player Housekeeping
@@ -2398,7 +2402,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.5
+  Version 1.45.0
 
  </div>
  
