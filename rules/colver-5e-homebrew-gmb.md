@@ -534,7 +534,7 @@ Heroic Favor points in the pool should be represented by a physical object at th
 
 ##### DM Note: Pool Size
 
-The pool's maximum size is up to the DM. A good rule of thumb is 1 to 3 times the number of characters in the party.
+The pool's maximum size is up to the DM. A good rule of thumb is 3 points per character in the party. A much smaller pool puts the costlier options out of reach.
 
 </div>
 
@@ -2414,7 +2414,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.49.0
+  Version 1.50.0
 
  </div>
  
