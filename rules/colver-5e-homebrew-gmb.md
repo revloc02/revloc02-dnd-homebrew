@@ -1105,7 +1105,7 @@ There are several housekeeping tasks that a DM normally handles that actually co
 * Recording treasure
 * Scribing names, places, and clues that need to be remembered
 * Recording the play session sometime before the next session
-* Collecting and redeeming Feature Cards (printed cards for limited-use features: a player hands one in to use the feature, and gets it back when it recharges)
+* Collecting and redeeming Feature Cards (cards a player hands in to use a limited-use feature)
 * Tracking game time or limited resources (food, ammo, etc.) if it is relevant to the current situation
 
 A perk could be a discount when making a purchase, or a greater potential when rolling for down-time research successes. It could possibly be a redo or adjustment on a declared character action. A perk could be approximately equal to 1/3 of a Heroic Favor point.
@@ -1129,7 +1129,7 @@ You decide which monsters reach these two sizes.
 
 Ancient dragons stay Gargantuan. Only a monster's space changes, and the rest of its stat block stays as printed. Rules that compare sizes treat these as the next two steps up.
 
-<img src='https://www.gmbinder.com/images/N4eBls4.png' style='position:absolute;bottom:-135px;right:40px;width:730px; mix-blend-mode:multiply;filter:brightness(120%)saturate(110%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
+<img src='https://www.gmbinder.com/images/N4eBls4.png' style='position:absolute;bottom:-145px;right:40px;width:730px; mix-blend-mode:multiply;filter:brightness(120%)saturate(110%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 
 
@@ -2416,7 +2416,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.50.1
+  Version 1.50.2
 
  </div>
  
