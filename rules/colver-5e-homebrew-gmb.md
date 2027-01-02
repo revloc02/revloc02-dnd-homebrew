@@ -4,6 +4,9 @@
     font-weight: bold;
     color:#000080;
 }
+  .phb#p2 .wide h2{ font-size:0.56cm; margin-top:0; margin-bottom:7px; }
+  .phb#p2 .wide h4{ margin-top:0; margin-bottom:5px; }
+  .phb#p13 li{ break-inside:auto; -webkit-column-break-inside:auto; }
   .phb .descriptive h5{ margin-top:0; margin-bottom:3px; }
   .phb .descriptive p{ margin-top:0; margin-bottom:0; }
   .phb .wide-box blockquote{ margin-left:0; margin-right:0; }
@@ -626,8 +629,6 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 * **5 Heroic Favor**
 	* **Remove Exhaustion:** When a long rest or *Greater Restoration* reduces your Exhaustion or another creature's, remove **one additional degree of Exhaustion** from that creature. This can be done only once per long rest or casting for each creature. Heroic Favor can't remove Exhaustion on its own.
 
----
-
 ### Cheat Death (6+ Heroic Favor)
 
 Escape certain death. When your character would die, they survive against all odds instead:
@@ -638,8 +639,6 @@ Escape certain death. When your character would die, they survive against all od
 
 *__Example:__ A fatal arrow strikes your chest. Spending 6 Heroic Favor, the DM rules it pierces your holy symbol instead, deflecting the killing blow. You go down hard — but you're alive.*
 
----
-
 ### Recall (Spell Rank × 2 Heroic Favor)
 
 Regain the ability to cast a spell you've already used:
@@ -648,8 +647,6 @@ Regain the ability to cast a spell you've already used:
 - May also be used to regain a **daily-limited class feature**. The DM determines its equivalent Spell Rank.
 - Cannot be used for short-rest abilities.
 
----
-
 ### Special (Variable Cost)
 
 Attempt something extraordinary. Petition the DM to try something wild and powerful:
@@ -657,8 +654,6 @@ Attempt something extraordinary. Petition the DM to try something wild and power
 - Examples: cast a spell above your normal limit, make an attack that **blinds** or **bypasses resistance**, or attempt to persuade a raging dragon.
 - The DM decides feasibility, difficulty, and cost.
 - Only **one Special Action** may be attempted per scenario per character (or party), regardless of how much Heroic Favor is available.
-
----
 
 <img src='https://www.gmbinder.com/images/kGJBrmw.jpg' style='position:absolute;bottom:45px;right:137px;width:180px; mix-blend-mode:multiply;filter:brightness(105%)saturate(120%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
@@ -1894,6 +1889,14 @@ Round CR/4 to the nearest whole number. Size and Handling are in the tables on t
 
 **This is a starting point.** The DM is free to raise or lower any DC to suit the monster, the moment, or the story.
 
+<div class='descriptive'>
+
+##### DM Note: Time and Teamwork
+
+Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
+
+</div>
+
 \columnbreak
 
 | Size | DC | Time per roll |
@@ -1980,14 +1983,6 @@ Harvesting a part takes **one skill check**. Pick **one** skill from **either** 
 | Undead | Medicine | **Religion** |
 
 \* **Best Fit:** +2 to your roll if you're proficient in that skill.
-
-<div class='descriptive'>
-
-##### DM Note: Time and Teamwork
-
-Use the short end of the time for something quick, like a single tooth, and the long end for a whole hide. Characters can work on different parts at the same time, or help each other with one.
-
-</div>
 
 <div class='descriptive'>
 
@@ -2403,7 +2398,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.1
+  Version 1.44.2
 
  </div>
  
