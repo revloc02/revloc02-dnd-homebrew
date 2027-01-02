@@ -2219,6 +2219,8 @@ Harvested parts are part of the adventure's treasure, not extra on top. If the p
 
 </div>
 
+<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:410px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
+
 \pagebreakNum
 
 # Appendix I: Dynamic Initiative
@@ -2355,8 +2357,6 @@ Creatures **take their turns** in order from lowest initiative to highest. The D
 
 Any effects that resolve at the **end of a round** are handled here, including status effects and spell durations.
 
-<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:800px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
-
 \pagebreakNum
 
 <style>
@@ -2398,7 +2398,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.3
+  Version 1.44.4
 
  </div>
  
