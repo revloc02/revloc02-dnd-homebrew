@@ -1115,7 +1115,18 @@ If one or more of these Housekeeping items is important to you as the DM you can
 
 </div>
 
-<img src='https://www.gmbinder.com/images/N4eBls4.png' style='position:absolute;bottom:0px;right:40px;width:730px; mix-blend-mode:multiply;filter:brightness(120%)saturate(110%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
+#### Bigger Than Gargantuan
+
+You decide which monsters reach these two sizes.
+
+| Size | Space | Examples |
+|:---|:---|:---|
+| Colossal | 30 ft. | Tarrasque, kraken, most great wyrms |
+| Titanic | 40+ ft. | Kaiju, the mightiest great wyrms |
+
+Ancient dragons stay Gargantuan. Only a monster's space changes, and the rest of its stat block stays as printed. Rules that compare sizes treat these as the next two steps up.
+
+<img src='https://www.gmbinder.com/images/N4eBls4.png' style='position:absolute;bottom:-135px;right:40px;width:730px; mix-blend-mode:multiply;filter:brightness(120%)saturate(110%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 
 
@@ -1172,6 +1183,7 @@ ___
 * **Bloodied:** When a creature reaches half its hit points or less it is in the Bloodied state. *Narratively this means that the creature has more than battle fatigue and superficial cuts and bruises, they are wounded in a way that is serious and their life blood is beginning to flow out.*
 * **Broken:** When a creature reaches one quarter of its hit points or less it is in the Broken state. *Narratively this means that the creature has serious injuries, broken bones, and internal damage.*
 * **Bruised:** When a creature reaches three quarters of its hit points or less it is in the Bruised state. *Narratively this means that the creature has cuts and bruises. The damage is mostly just fatigue from the strain of battle.*
+* **Colossal:** The size above Gargantuan. See [DM Notes](#dm-notes-guidelines-for-play).
 * **Degree:** Exhaustion Degree, 1 to 6. The books call it exhaustion level.
 * **DMG:** Dungeon Master's Guide (2014).
 
@@ -1188,6 +1200,7 @@ ___
 * **PHB:** Player's Handbook (2014).
 * **Rank:** Spell Rank, 1 to 9, for spells and spell slots. The books call it spell level. A *Fireball* is a Rank 3 spell and uses a Rank 3 slot or higher.
 * **RAW:** Rules As Written. This refers to the standard 2014 gameplay rules precisely as they were written.
+* **Titanic:** The size above Colossal. See [DM Notes](#dm-notes-guidelines-for-play).
 
 <img src='https://www.gmbinder.com/images/LAr328o.jpg' style='position:absolute;bottom:38px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(1)scaleY(1);' />
  
@@ -2401,7 +2414,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.46.0
+  Version 1.47.0
 
  </div>
  

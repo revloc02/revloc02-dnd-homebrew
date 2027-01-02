@@ -62,7 +62,11 @@ Anatomy is the kind of part. It sets the base DC.
 - **Why it changed:** CR already makes big monsters harder. Bigger mostly means more work, which time and helpers can cover.
 - **Time goes here:** Size affects it most, and the DM is already looking at this table for the DC. Putting some of it in the Anatomy table would mean two lookups.
 - **Small creatures:** They are harder because everything is tiny and delicate.
-- **Colossal and Titanic:** They aren't defined in the house rules yet. See [issue 15](https://github.com/revloc02/revloc02-dnd-homebrew/issues/15).
+- **Colossal and Titanic:** They are defined in the house rules under DM Notes, *Bigger Than Gargantuan*.
+  - **Where they come from:** D&D 3.5e and Pathfinder 1e are the guide. Titanic is our name for 3.5e's "Colossal+".
+  - **Titanic's space is ours:** *Draconomicon* (3.5e, p. 100) gives Colossal+ a longer reach but the same 30 ft. space as Colossal. We change only the space, so Titanic needed a bigger one.
+  - **Only the space changes:** 5e has no Hit Die above Gargantuan's d20, and more hit points or reach would throw off the CR.
+  - **Kraken:** Gargantuan in 3.5e, growing to Colossal as it gains Hit Dice. The 5e kraken is far stronger than that one, so it starts at Colossal. A one-of-a-kind kraken could be Titanic.
 
 ### Handling
 
