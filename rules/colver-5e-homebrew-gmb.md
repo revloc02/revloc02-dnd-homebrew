@@ -2219,7 +2219,7 @@ Harvested parts are part of the adventure's treasure, not extra on top. If the p
 
 </div>
 
-<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:410px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
+<img src='http://dndspeak.com/wp-content/uploads/2017/12/basic-dnd.jpg' style='position:absolute;bottom:40px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
 
 \pagebreakNum
 
@@ -2321,8 +2321,6 @@ For an AD&D-style flavor, this optional rule can be added. Note that it signific
 
 If a creature intending to cast a spell takes damage before it can act, it must make a **Constitution saving throw**. The DC is 10 or half the damage taken, whichever is higher. On a failure, the creature is restricted to casting cantrips on its turn. If the creature takes damage from multiple sources — such as an arrow and a dragon's breath — it makes a separate saving throw for each.
 
-<img src='http://dndspeak.com/wp-content/uploads/2017/12/basic-dnd.jpg' style='position:absolute;bottom:40px;right:0px;width:820px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
-
 \pagebreakNum
 
 # Dynamic Initiative: Lifecycle
@@ -2356,6 +2354,8 @@ Creatures **take their turns** in order from lowest initiative to highest. The D
 ### End Phase
 
 Any effects that resolve at the **end of a round** are handled here, including status effects and spell durations.
+
+<img src='https://www.gmbinder.com/images/I1dFekv.png' style='position:absolute;bottom:0px;right:0px;width:800px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);' />
 
 \pagebreakNum
 
@@ -2398,7 +2398,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.4
+  Version 1.44.5
 
  </div>
  
