@@ -655,8 +655,6 @@ Attempt something extraordinary. Petition the DM to try something wild and power
 - The DM decides feasibility, difficulty, and cost.
 - Only **one Special Action** may be attempted per scenario per character (or party), regardless of how much Heroic Favor is available.
 
-<img src='https://www.gmbinder.com/images/kGJBrmw.jpg' style='position:absolute;bottom:45px;right:137px;width:180px; mix-blend-mode:multiply;filter:brightness(105%)saturate(120%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
-
 \pagebreakNum
 
 
@@ -716,6 +714,8 @@ The following is a review of the standard Personal Characteristics.
 * **Ideals** are the fundamental moral and ethical principles that drive your character. They encompass life goals, core beliefs, and the values you would never betray. What compels you to act? What would move you to sacrifice? What is the single most important thing you strive for?
 * **Bonds** are your character's connections to people, places, and events in the world. They tie you to your background and can inspire acts of great heroism — or lead you to act against your own interests when threatened. Whom do you care most about? What place holds special meaning? What is your most treasured possession?
 * **Flaws** are vices, compulsions, fears, or weaknesses — anything that could be exploited to bring you to ruin or cause you to act against your own interests. What enrages you? What are you terrified of? What are your vices?
+
+<img src='https://www.gmbinder.com/images/kGJBrmw.jpg' style='position:absolute;top:85px;right:76px;width:300px; mix-blend-mode:multiply;filter:brightness(105%)saturate(120%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
 <img src='https://www.gmbinder.com/images/DT40zzU.jpg' style='position:absolute;bottom:38px;left:-15px;width:896px; mix-blend-mode:multiply;filter:brightness(110%)saturate(130%);transform:rotate(0deg)scaleX(-1)scaleY(1);' />
 
@@ -2398,7 +2398,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.44.2
+  Version 1.44.3
 
  </div>
  
