@@ -554,6 +554,8 @@ When a player does one of these things, they **announce their intent to receive 
 
 As an incentive to push through more encounters in a single day, the DM can reward the party after each encounter with Heroic Favor equal to that encounter's number for the day. For example: 1 point after the first encounter, 2 after the second, 3 after the third, and so on.
 
+The pool carries over after a long rest, but the encounter count starts over. If Momentum proves too generous at your table, cap it at 3 points per encounter.
+
 ### DM Decision
 
 * The DM should freely encourage players to invoke their Personal Characteristics or Aspects when appropriate.
@@ -2412,7 +2414,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.48.0
+  Version 1.49.0
 
  </div>
  
