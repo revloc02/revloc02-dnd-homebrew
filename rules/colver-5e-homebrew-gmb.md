@@ -573,8 +573,9 @@ As an incentive to push through more encounters in a single day, the DM can rewa
 > * Heroic Favor can be used to:
 >   * Get **Advantage** (1), or on a saving throw (3)
 >   * Do a **Stunt** (1+)
+>   * **Reroll** an attack or ability check (2)
 >   * **Act Out of Turn** (2)
->   * Get **Revelation** (2+)
+>   * Get a **Revelation** (2)
 >   * Take an **Extra Action** (4)
 >   * **Remove Extra Exhaustion** with a long rest or *Greater Restoration* (5)
 >   * **Cheat Death** (6+)
@@ -595,39 +596,36 @@ These rules let players bend the limits of reality through inspired, heroic, or 
 
 - **Spending Heroic Favor:** Points are drawn from the shared party pool.
 - **Narration:** Each use should be accompanied by a short, thematic description that fits the moment.
-- **Timing:** Unless otherwise stated, Heroic Favor must be spent before the result of a roll is known.
+- **Timing:** Spend Heroic Favor before you roll. The one exception is a reroll, which you buy after you see the result.
 
 ### Heroic Favor Options
 
-* **1 Heroic Favor**
-	* **Advantage:** Gain Advantage on any attack roll or ability check. A saving throw costs 3.
-	* **Reroll:** Reroll a damage roll using **1 or 2 dice** (e.g., 1d8, 2d6). You must keep the new result, even if it's worse.
-	* **Stunt (1+ Heroic Favor):** Declare a **Stunt** to modify any action with flair or extraordinary effect.
-		- Must be declared before attempting the action.
-		- Heroic Favor is spent regardless of success.
-		- If part of a Fight Action and the attack hits, apply **one additional effect** (e.g., trip, disarm, daze).
-		- Multiple Stunts may be applied to a single action (1 point each).
-		- Final outcome is subject to DM approval. See [Appendix E](#appendix-e-stunt-examples) for examples.
-		- An **exceptional success** (e.g., natural 20 + high damage) may result in a **refunded point** at the DM's discretion.
+| Option | Cost |
+|:---|:---:|
+| **Advantage** on an attack roll or ability check | 1 |
+| **Stunt** | 1+ |
+| **Reroll** an attack roll or ability check | 2 |
+| **Act Out of Turn** | 2 |
+| **Revelation** | 2 |
+| **Advantage** on a saving throw | 3 |
+| **Extra Action** | 4 |
+| **Remove Exhaustion** | 5 |
+| **Cheat Death** | 6+ |
+| **Recall** a spell or daily feature | Rank × 2 |
+| **Special** | DM decides |
 
-* **2 Heroic Favor**
-	* **Act Out of Turn:** Take your turn immediately, outside of normal initiative order, for this round only.
-	* **Reroll:** Reroll a single **Attack Roll**, **Skill Check**, or a damage roll using up to **6 dice**. You must keep the new result.
-	* **Impose Skill Check Disadvantage:** Before a creature makes a **Skill Check**, impose **Disadvantage** on their roll.
-	* **Revelation (2+ Heroic Favor):** If the party is stuck, spend **2 or more Heroic Favor** to request a helpful clue or hint from the DM. If no clue is available, some or all points may be refunded. Intended for significant narrative moments.
-
-* **3 Heroic Favor**
-	* **Saving Throw Advantage:** Gain Advantage on a **Saving Throw**.
-	* **Reroll 7+ Damage Dice:** Reroll a damage roll using **7 or more dice**. You must keep the new result.
-	* **Impose Attack Roll Disadvantage:** Before a creature makes an **Attack Roll**, impose **Disadvantage**.
-
-* **4 Heroic Favor**
-	* **Reroll Saving Throw:** Reroll a **Saving Throw**. You must keep the new result.
-	* **Extra Action:** Gain an extra **Move, Action, Bonus Action, Interaction, or Reaction** during your turn. May not be used to cast an additional spell.
-	* **Impose Saving Throw Disadvantage:** Before a creature makes a **Saving Throw**, impose **Disadvantage**.
-
-* **5 Heroic Favor**
-	* **Remove Exhaustion:** When a long rest or *Greater Restoration* reduces your Exhaustion or another creature's, remove **one additional degree of Exhaustion** from that creature. This can be done only once per long rest or casting for each creature. Heroic Favor can't remove Exhaustion on its own.
+* **Advantage and Reroll:** These are for your own character's rolls. When you reroll, you must keep the new result, even if it's worse.
+* **Stunt:** Modify any action with flair or extraordinary effect.
+	- Must be declared before attempting the action.
+	- Heroic Favor is spent regardless of success.
+	- If part of a Fight Action and the attack hits, apply **one additional effect** (e.g., trip, disarm, daze).
+	- Multiple Stunts may be applied to a single action (1 point each).
+	- Final outcome is subject to DM approval. See [Appendix E](#appendix-e-stunt-examples) for examples.
+	- An **exceptional success** (e.g., natural 20 + high damage) may result in a **refunded point** at the DM's discretion.
+* **Act Out of Turn:** Take your turn now instead of waiting for your place in the initiative order. You can do this only between turns, and only if you haven't acted yet this round.
+* **Revelation:** When the party is stuck, ask the DM for a hint. Your character notices a detail everyone missed, or connects things the party already knows. It can't foretell the future or uncover what your characters have no way of knowing. That takes magic. If the DM has no hint to give, the points aren't spent.
+* **Extra Action:** Take one extra **Action, Bonus Action, Move, Interaction, or Reaction**. Once per turn, and not to cast an additional spell.
+* **Remove Exhaustion:** When a long rest or *Greater Restoration* reduces your Exhaustion or another creature's, remove **one additional degree of Exhaustion** from that creature. This can be done only once per long rest or casting for each creature. Heroic Favor can't remove Exhaustion on its own.
 
 ### Cheat Death (6+ Heroic Favor)
 
@@ -1539,8 +1537,9 @@ ___
 > * Heroic Favor can be used to:
 >   * Get **Advantage** (1), or on a saving throw (3)
 >   * Do a **Stunt** (1+)
+>   * **Reroll** an attack or ability check (2)
 >   * **Act Out of Turn** (2)
->   * Get **Revelation** (2+)
+>   * Get a **Revelation** (2)
 >   * Take an **Extra Action** (4)
 >   * **Remove Extra Exhaustion** with a long rest or *Greater Restoration* (5)
 >   * **Cheat Death** (6+)
@@ -2402,7 +2401,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.45.0
+  Version 1.46.0
 
  </div>
  
