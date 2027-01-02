@@ -206,9 +206,9 @@ Some NPCs have class levels, but they tend to be leaders, veterans, or people sh
 * **Levels 4–6** are uncommon. Most leaders fall here — Captains of the Guard, Guild Leaders, Temple Priests, and minor feudal lords.
 * **Levels 7–8** are rare. The greatest heroes, generals, high priests, and prominent rulers.
 * **Levels 9–10** are very rare. Only the most powerful kings and arch-mages reach this height.
-* **Levels 10+** exist only in legend. No humanoid NPC in this campaign will exceed level 10 — at high levels, the PCs' adversaries will be powerful monsters, not rival characters.
+* **Levels 11+** exist only in legend. No humanoid NPC in this campaign will exceed level 10 — at high levels, the PCs' adversaries will be powerful monsters, not rival characters.
 
-To put it in concrete terms: a town militia is a group of farmers led by a 1st or 2nd level Fighter. City guards top out around 3rd level, with a Captain between 3rd and 5th. Renowned heroes and feudal lords might reach 8th level, with a rare few hitting 10th. Think Achilles, Aragorn, Conan, or Drizzt — powerful, competent, and heroic, but not invincible. Most people are simply ordinary folk, and class levels are the exception.
+To put it in concrete terms: a town militia is a group of farmers led by a 1st or 2nd level Fighter. City guards top out around 3rd level, with a Captain between 4th and 5th. Renowned heroes and feudal lords might reach 8th level, with a rare few hitting 10th. Think Achilles, Aragorn, Conan, or Drizzt — powerful, competent, and heroic, but not invincible. Most people are simply ordinary folk, and class levels are the exception.
 
 None of this limits the players. Player characters can reach level 20 or beyond — and as they do, they will have no equals in the world.
 
@@ -526,7 +526,7 @@ When spending Hit Dice to restore hit points during a rest, you may only benefit
 
 # Heroic Favor
 
-Heroic Favor — also known as Hero Points — works like Inspiration, except points can accumulate beyond one. Heroic Favor is a **shared party resource**: when a character earns a point, it goes into a communal pool that any player can draw from at any time, or as agreed upon by the group. This encourages the party to function as a team rather than a collection of individuals.
+Heroic Favor — also known as Hero Points — works like Inspiration, except points can accumulate beyond one. It replaces Inspiration. Heroic Favor is a **shared party resource**: when a character earns a point, it goes into a communal pool that any player can draw from at any time, or as agreed upon by the group. This encourages the party to function as a team rather than a collection of individuals.
 
 Heroic Favor points in the pool should be represented by a physical object at the table — poker chips, tokens, or beads work well — kept somewhere visible to all players.
 
@@ -1030,13 +1030,13 @@ See [Long Rest](#hit-dice-hit-dice-summary-long-rest) in the Hit Dice rules.
 
 An extended rest is a period of extended downtime, at least 24 hours long, which can only be taken in a safe location, where characters have access to plentiful food, water, and comfort. An extended rest cannot be attempted while in the wilderness, while sleeping on dirt or stone, or while wearing armor. Characters must be in a location where they do not feel the need to keep watch or constantly be on guard. Level Advancement Training, and other downtime training and activities may be performed during an Extended Rest.
 
-For each consecutive 24 hours of extended rest the character takes he can cumulatively add 1d12 to any healing. For example the first 24 hours the character gets 1d12 extra healing. The second consecutive 24 hours (so 48 hours of straight resting) they get 2d12 extra healing for that day (in addition to the 1d12 from the first day), and so forth.
+For each consecutive 24 hours of extended rest the character takes, they can cumulatively add 1d12 to any healing. For example the first 24 hours the character gets 1d12 extra healing. The second consecutive 24 hours (so 48 hours of straight resting) they get 2d12 extra healing for that day (in addition to the 1d12 from the first day), and so forth.
 
 \columnbreak
 
 ### Level Advancement Training
 
-In order to advance a level a character must spend a extended period of downtime training. Level Advancement Training can only be done in a place where the character can have an [Extended Rest](#sundry-house-rules-resting-extended-rest).
+In order to advance a level a character must spend an extended period of downtime training. Level Advancement Training can only be done in a place where the character can have an [Extended Rest](#sundry-house-rules-resting-extended-rest).
 
 If a character cannot rest appropriately to level up they may still gain experience points. A character can only advance one level per downtime training.
 
@@ -1098,17 +1098,17 @@ When characters take a long rest while out in the wilderness it often should get
 
 #### Player Housekeeping
 
-There are several housekeeping tasks that a DM normally handles that actually could be delegated to players during a play session. The DM should do this and can reward players for helping by giving favors for doing the following tasks:
+There are several housekeeping tasks that a DM normally handles that actually could be delegated to players during a play session. The DM should do this and can reward players for helping by giving perks for doing the following tasks:
 
 * Tracking initiative
 * Playing the ambiance music
 * Recording treasure
 * Scribing names, places, and clues that need to be remembered
 * Recording the play session sometime before the next session
-* Collecting and redeeming Feature Cards
+* Collecting and redeeming Feature Cards (printed cards for limited-use features: a player hands one in to use the feature, and gets it back when it recharges)
 * Tracking game time or limited resources (food, ammo, etc.) if it is relevant to the current situation
 
-A favor could be a discount when making a purchase, or a greater potential when rolling for down-time research successes. It could possibly be a redo or adjustment on a declared character action. A favor could be approximately equal to 1/3 of a Heroic Favor point.
+A perk could be a discount when making a purchase, or a greater potential when rolling for down-time research successes. It could possibly be a redo or adjustment on a declared character action. A perk could be approximately equal to 1/3 of a Heroic Favor point.
 
 <div class='descriptive'>
 
@@ -1142,11 +1142,11 @@ Ancient dragons stay Gargantuan. Only a monster's space changes, and the rest of
 ##### During the session:
 
 * Frequently **compel characters to invoke Personal Characteristics** and give them Heroic Favor for doing so.
-* Encourage the players be **clever** and/or creative.
+* Encourage the players to be **clever** and/or creative.
 * As often as possible describe additional **senses** besides sight (hearing, smell, taste, touch, and inner-feelings).
 * Delegate **housekeeping tasks to players**
 * Constantly **create interesting choices**, even menial ones, i.e. "From the descending stairs you smell a rank, musty odor and from the east corridor your torches are beginning to flicker from a slight breeze, which way do you go?"
-* Frequently ask the **players describe** what happened, especially for extreme (1s or 20s, min or max) dice rolls.
+* Frequently ask the **players to describe** what happened, especially for extreme (1s or 20s, min or max) dice rolls.
 * Look for opportunities to have characters **build character** and have them write it down. (Whenever there is more than one crit or fail in a row, this is an opportunity to start an aspect.)
 * Often **narrate** enemy or player actions, again use the six senses (Matt Mercer).
 * Do **cut scenes** where you tell the players (not the characters) what the bad guys are doing even though their characters realistically couldn’t know this. It makes for a great story (Matt Colville). This should _**never**_ be something that takes away player or character agency.
@@ -1605,11 +1605,11 @@ ___
 
 ___
 > #### Medicine Skill
-> * Diagnose an illnesses, this is typically a role playing check (RAW).
+> * Diagnose an illness, this is typically a role playing check (RAW).
 > * As an action on a creature you can touch, a Medicine check, DC 15 + Exhaustion Degree, will **stabilize** a dying character thus granting them 1 hp (HBR).
 > * Evaluate others wounds, this is typically a role playing check (HBR).
 > * Examine corpses in order determine the cause of death, this is typically a role playing check (HBR).
-> * Provide long-term care to poisoned or diseased creatures.  When a poisoned or diseased creature is cared for by > someone proficient in the Medicine skill (see _Downtime: Recuperating_, PHB, p. 187), they make their recuperation saving throws with advantage (HBR).
+> * Provide long-term care to poisoned or diseased creatures.  When a poisoned or diseased creature is cared for by someone proficient in the Medicine skill (see _Downtime: Recuperating_, PHB, p. 187), they make their recuperation saving throws with advantage (HBR).
 
 ___
 > #### Healer’s Kit
@@ -1622,6 +1622,8 @@ ___
 > #### Sundry House Rules
 > - Entertainment = +1 bonus to dice roll
 > - Crit = Max damage + additional damage dice roll
+> - Potions: **quaff** = Bonus Action, **administer** = Action, hand over = Interaction
+> - **Nursed** potion (1 minute, out of combat) = maximum HP
 
 <img src='https://www.gmbinder.com/images/CmAsyUa.png' style='position:absolute;top:180px;right:10px;width:440px; mix-blend-mode:multiply;filter:brightness(110%)saturate(110%);transform:rotate(10deg)scaleX(-1)scaleY(1);' />
  
@@ -2401,7 +2403,7 @@ Any effects that resolve at the **end of a round** are handled here, including s
  
  <div class='back-cover-text'>
  
-A rules compendium designed to create a mechanical framework for 5e that is more suited to player driven action, giving players more interesting storytelling options and mechanical choices both in combat and out. These rules work best in for a slightly grittier more realistic game, and where players use their wits, creativity, and ingenuity. 
+A rules compendium designed to create a mechanical framework for 5e that is more suited to player driven action, giving players more interesting storytelling options and mechanical choices both in combat and out. These rules work best in a slightly grittier more realistic game, and where players use their wits, creativity, and ingenuity. 
 
 All copyrights reserved for WotC and various artists. 
 
@@ -2414,7 +2416,7 @@ Contact: https://github.com/revloc02
  
  <div class='back-cover-close'> 
  
-  Version 1.50.0
+  Version 1.50.1
 
  </div>
  
